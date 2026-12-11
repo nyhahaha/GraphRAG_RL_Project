@@ -1,0 +1,13 @@
+C:\Users\nyha\Documents\Codex\2026-12-11\jie\work\GraphRAG_RL_Project-main\.venv\lib\site-packages\torch\_utils.py:776: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+RawAgent False 37 0 ndcg 0.7324 false 0.0 reads 5.456
+RawAgent False 37 1 ndcg 0.5365 false 0.0 reads 5.111
+RawAgent False 37 2 ndcg 0.4797 false 0.0 reads 5.589
+RawAgent False 37 3 ndcg 0.5263 false 0.0 reads 5.206
+RawAgent False 37 4 ndcg 0.5882 false 0.0 reads 5.7
+RawAgent False 37 5 ndcg 0.4363 false 0.0 reads 4.317
+RawAgent False 37 6 ndcg 0.3941 false 0.0 reads 5.072
+RawAgent False 37 7 ndcg 0.4893 false 0.0056 reads 4.906
+RawAgent False 37 8 ndcg 0.5771 false 0.0 reads 4.478
+RawAgent False 37 9 ndcg 0.5945 false 0.0 reads 4.294
+RawAgent False 37 10 ndcg 0.4304 false 0.0056 reads 5.489

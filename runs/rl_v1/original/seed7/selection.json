@@ -1,0 +1,23 @@
+{
+  "seed": 7,
+  "selected_epoch": 11,
+  "stop_margin": 0.03,
+  "updates": 640,
+  "parameter_l2": 2.325544834136963,
+  "validation": {
+    "ndcg": 0.9729152132915801,
+    "recall": 0.95,
+    "false_fraction": 0.0,
+    "reward": 2.247147093249827,
+    "outputs": 1.5666666666666667,
+    "reads": 5.683333333333334,
+    "lookups": 3.95,
+    "steps": 10.633333333333333,
+    "chars": 299.48333333333335,
+    "cost": 0.1736833333333333,
+    "episodes": 60,
+    "feasible_episodes": 50,
+    "feasible_ndcg": 0.967498255949896,
+    "any_hit": 1.0
+  }
+}

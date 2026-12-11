@@ -1,0 +1,47 @@
+{
+  "version": "FV-Graph-2+budget-planner-1",
+  "date": "2026-12-08",
+  "source_sync": {
+    "README.md": "97be87f558664e6fac23580a988bebb4d6e1a651601decced333a49f35f5e950",
+    "docs/OPTIMIZATION.txt": "6271214319f8bcb226bb986a090dba49511e81a9791d2a85bb4f19001715df5c",
+    "scripts/benchmark_planner.py": "cc6c9fb11644fd5330d94076c6e64f36e173d852a67c6158ec74faec6a17ac29",
+    "scripts/check_release.py": "6299edcccfb77422a642f0bea25bac6508fc478284f254182249ac91aab54093",
+    "scripts/replay_public_benchmark.py": "c7ea916a246e6a091087a7ebf60e437a489ad0e2359ba28c19c65b6202c30eff",
+    "scripts/train_public.py": "8d56f6e215b48eafb7fc06dda2bf1b491757e04daaffc7058cb90467375c1e61",
+    "src/fvgraph/__init__.py": "3bb689a390ec2fa3e218a63d486be52b4beb5ee7b125f789a72df7a3d2bf7a20",
+    "src/fvgraph/advantage.py": "6e11a764b2a42d2cbfcfe15ef8134661aa3b6750cbab4d95bbaa80d5b5c154bf",
+    "src/fvgraph/controller.py": "d6983370ae610975911b39a4fa9f734440b22c2c4f52f2ec83496cf21aa982ee",
+    "src/fvgraph/dataset.py": "d26da307adf3b499268f458ec20fd6be327c3994116e451350301a17032bea1a",
+    "src/fvgraph/environment.py": "73285eb51cd5caf3f9eebcfdba04e54f31cd8b4b4ed6807598c63cbfd75b32c3",
+    "src/fvgraph/evidence.py": "d1cbc481e8af8ac96195b5638e15496e7426a4b0dc186404cfbf26b1295a29f7",
+    "src/fvgraph/experiment.py": "d7b6a8e7388a3ef77f0fd981e601786d97833442e52200265e502693095bccad",
+    "src/fvgraph/infer.py": "446b5c4bd5d3779597b57db4ae5392aa411fb45850fd697546dc72bc66e93922",
+    "src/fvgraph/integration.py": "a01b9aabaf8fa12bf287ab7d754cc7a1ea704129cf30018103fc0c8e0451bcf1",
+    "src/fvgraph/iterate.py": "ce6500c03f1aa1b5d123532da4b7fbb0e39b94026e8d8086648c2658ce388aeb",
+    "src/fvgraph/learning.py": "d3b9c4dcf37ca47104972e362b648c082310ccb58bef04a6e7c698f8d4014cea",
+    "src/fvgraph/planning.py": "247df148bd973ad48c312be6d1fe87249c29f00d5d3228bb6a6da4c9f28a7c7e",
+    "src/fvgraph/verify.py": "edc31bd50468e076847008c548e1ec18164fd8d05dcc9ed286f7cda4d645b255",
+    "src/techmatch_graphrl_a/__init__.py": "30cc1f2e4c5bb705d9ec43938884295cd902b97cd36aae403069cc75a573266d",
+    "src/techmatch_graphrl_a/pilot.py": "1afccfd13d64991c0dc0b2266c068c457b082800d9c7d0516694cd0ec96eea00",
+    "src/techmatch_graphrl_a/search.py": "cd414ebcef1a4b0bb15772379662bb6bd7d41a178a85dceccfa0cf6ad5166cbf",
+    "tests/test_fvgraph.py": "d80fdc620a3da9643c15d0b62c7611e6d083868abf5fb94187c585ca2d12d7f6",
+    "tests/test_planning.py": "0a40937112cfb73ae399103b41abe8e5922d4b034977b7d2f7fb05c4ad4bf2d8"
+  },
+  "data": {
+    "private.jsonl": "eb50229eb18d4c4d4695800b606713fc29635677fafbc76725e620a45ea5dd29",
+    "public.jsonl": "c9065d33eb1fa690b68689e31ec5df97b4db4b3544f39bb2f7e9fd46adcee5cb"
+  },
+  "checkpoints": {
+    "checkpoints/no_feedback/value.pt": "42e3ec86347e40a6384abaca279cba4d2a21561473c0f00257793324575fcf31",
+    "checkpoints/seed19/value.pt": "30f6a925c5716b5648fe85fceb89968064da17403bf1f9f1a4e0b9cbbfc1bb60",
+    "checkpoints/seed37/value.pt": "4880752e5daadbea23a82c6da4cb6eaf3177bc942489056b6ac348e529324dc2",
+    "checkpoints/seed7/value.pt": "835e8aed8e65a86cf235462164392a70273e864090b9bdc3da999249cb89babc"
+  },
+  "published_scope": "Latest code, generated synthetic inputs, small research checkpoints and aggregate reports. Original real-paper corpora, host logs/config and full mixed-input data excluded.",
+  "line_endings": "Tracked text is canonical LF; hashes describe published repository bytes.",
+  "optimization": {
+    "date": "2026-12-11",
+    "scope": "Train-only annotated condition priors and budget-aware scheduling; original weights unchanged",
+    "upstream_manifest": "reports/historical/upstream_REPRODUCIBILITY.json"
+  }
+}

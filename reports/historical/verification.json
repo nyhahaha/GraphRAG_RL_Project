@@ -1,0 +1,15 @@
+{
+  "trajectory_replays": 2160,
+  "total_trajectories": 2160,
+  "source_reads_checked": 10150,
+  "source_facts_checked": 13885,
+  "original_abstract_author_reads_checked": 1763,
+  "aggregate_groups_checked": 30,
+  "max_independent_metric_error": 0.0,
+  "training_feedback_targets_checked": 1094,
+  "positive_delayed_bridge_runs": 0,
+  "checkpoint_hash_changes": [],
+  "protected_file_changes": [],
+  "errors": [],
+  "scope": "Independent software/rubric audit; no expert semantic or industry guarantee"
+}

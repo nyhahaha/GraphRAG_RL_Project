@@ -1,0 +1,5 @@
+{
+  "context_cap_rejected_without_truncation": true,
+  "single_source_allowlist_preserved": true,
+  "mismatched_original_source_tree_rejected": true
+}

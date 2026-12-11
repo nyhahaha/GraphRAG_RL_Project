@@ -1,0 +1,15 @@
+{
+  "source_id": "s82f17fe0811",
+  "text": "strength: 650 MPa; context: default.\n",
+  "facts": [
+    {
+      "candidate": "c82f17fe080",
+      "key": "strength",
+      "value": 650,
+      "unit": "MPa",
+      "start": 0,
+      "end": 37,
+      "context": "default"
+    }
+  ]
+}

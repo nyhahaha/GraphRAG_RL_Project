@@ -1,0 +1,103 @@
+{
+  "standalone_process_exit": 0,
+  "standalone_recommendations": [
+    "c82f17fe081",
+    "c82f17fe080"
+  ],
+  "standalone_source_reads": 6,
+  "standalone_grade_file_required": false,
+  "original_retriever_cases": 8,
+  "original_source_queries": 48,
+  "original_nonempty_cases": 4,
+  "cases": [
+    {
+      "request_id": "real-53f318d6dabfae9a84428185-012",
+      "source_reads": 6,
+      "returned_sources": [
+        "leaf_15",
+        "leaf_175",
+        "leaf_29",
+        "leaf_46"
+      ],
+      "recommendations": [
+        "ZhigangDong_5611cdf245ce1e596299176a"
+      ],
+      "status": "completed",
+      "original_method": "Unmodified Retriever.query AST, NLP extraction stub only"
+    },
+    {
+      "request_id": "real-53f318d6dabfae9a84428185-013",
+      "source_reads": 6,
+      "returned_sources": [],
+      "recommendations": [],
+      "status": "completed",
+      "original_method": "Unmodified Retriever.query AST, NLP extraction stub only"
+    },
+    {
+      "request_id": "real-53f318d6dabfae9a84428185-014",
+      "source_reads": 6,
+      "returned_sources": [
+        "leaf_41",
+        "leaf_9"
+      ],
+      "recommendations": [
+        "ZhigangDong_5611cdf245ce1e596299176a"
+      ],
+      "status": "completed",
+      "original_method": "Unmodified Retriever.query AST, NLP extraction stub only"
+    },
+    {
+      "request_id": "real-53f318d6dabfae9a84428185-020",
+      "source_reads": 6,
+      "returned_sources": [],
+      "recommendations": [],
+      "status": "completed",
+      "original_method": "Unmodified Retriever.query AST, NLP extraction stub only"
+    },
+    {
+      "request_id": "real-53f318d6dabfae9a84428185-021",
+      "source_reads": 6,
+      "returned_sources": [],
+      "recommendations": [],
+      "status": "completed",
+      "original_method": "Unmodified Retriever.query AST, NLP extraction stub only"
+    },
+    {
+      "request_id": "real-53f31905dabfae9a8442928f-015",
+      "source_reads": 6,
+      "returned_sources": [
+        "leaf_33",
+        "leaf_42",
+        "leaf_61"
+      ],
+      "recommendations": [
+        "ShengzhouXiong_6177d44160a9653c6b9cbbb8",
+        "YuanTai_637219f3ec88d95668cac3a8"
+      ],
+      "status": "completed",
+      "original_method": "Unmodified Retriever.query AST, NLP extraction stub only"
+    },
+    {
+      "request_id": "real-53f319fddabfae9a8442ee1b-013",
+      "source_reads": 6,
+      "returned_sources": [],
+      "recommendations": [],
+      "status": "completed",
+      "original_method": "Unmodified Retriever.query AST, NLP extraction stub only"
+    },
+    {
+      "request_id": "real-53f319fddabfae9a8442ee1b-015",
+      "source_reads": 6,
+      "returned_sources": [
+        "leaf_161",
+        "leaf_179"
+      ],
+      "recommendations": [
+        "XiaojunWang_560f40aa45ce1e5961a78a46"
+      ],
+      "status": "completed",
+      "original_method": "Unmodified Retriever.query AST, NLP extraction stub only"
+    }
+  ],
+  "deployment": "Local inference and original method hook verified; no online server deployment"
+}

@@ -1,0 +1,367 @@
+{
+  "request_id": "syn-82f17fe08",
+  "recommendation": [
+    "c82f17fe081",
+    "c82f17fe080"
+  ],
+  "evidence": [
+    {
+      "source_id": "s82f17fe0801",
+      "group": "s82f17fe0801",
+      "candidate": "c82f17fe081",
+      "key": "strength",
+      "status": "support",
+      "quote": "strength: 650 MPa; context: default.\n",
+      "start": 0,
+      "end": 37,
+      "context": "default",
+      "value": 650,
+      "unit": "MPa"
+    },
+    {
+      "source_id": "s82f17fe0800",
+      "group": "s82f17fe0800",
+      "candidate": "c82f17fe081",
+      "key": "material",
+      "status": "support",
+      "quote": "material: alloy_A ; context: default.\n",
+      "start": 0,
+      "end": 38,
+      "context": "default",
+      "value": "alloy_A",
+      "unit": ""
+    },
+    {
+      "source_id": "s82f17fe0800",
+      "group": "s82f17fe0800",
+      "candidate": "c82f17fe081",
+      "key": "temperature",
+      "status": "support",
+      "quote": "temperature: 160 C; context: default.\n",
+      "start": 38,
+      "end": 76,
+      "context": "default",
+      "value": 160,
+      "unit": "C"
+    },
+    {
+      "source_id": "s82f17fe0811",
+      "group": "s82f17fe0811",
+      "candidate": "c82f17fe080",
+      "key": "strength",
+      "status": "support",
+      "quote": "strength: 650 MPa; context: default.\n",
+      "start": 0,
+      "end": 37,
+      "context": "default",
+      "value": 650,
+      "unit": "MPa"
+    },
+    {
+      "source_id": "s82f17fe0810",
+      "group": "s82f17fe0810",
+      "candidate": "c82f17fe080",
+      "key": "material",
+      "status": "support",
+      "quote": "material: alloy_A ; context: default.\n",
+      "start": 0,
+      "end": 38,
+      "context": "default",
+      "value": "alloy_A",
+      "unit": ""
+    },
+    {
+      "source_id": "s82f17fe0810",
+      "group": "s82f17fe0810",
+      "candidate": "c82f17fe080",
+      "key": "temperature",
+      "status": "support",
+      "quote": "temperature: 160 C; context: default.\n",
+      "start": 38,
+      "end": 76,
+      "context": "default",
+      "value": 160,
+      "unit": "C"
+    }
+  ],
+  "states": {
+    "c82f17fe081": {
+      "material": "support",
+      "temperature": "support",
+      "strength": "support"
+    },
+    "c82f17fe080": {
+      "material": "support",
+      "temperature": "support",
+      "strength": "support"
+    },
+    "c82f17fe082": {
+      "material": "unknown",
+      "temperature": "unknown",
+      "strength": "unknown"
+    },
+    "c82f17fe083": {
+      "material": "unknown",
+      "temperature": "unknown",
+      "strength": "unknown"
+    }
+  },
+  "trace": [
+    {
+      "action": "SEARCH:strength",
+      "read_sources": [],
+      "revealed": [
+        "s82f17fe0801",
+        "s82f17fe0811"
+      ],
+      "recommendation_before": [],
+      "recommendation_after": [],
+      "reads": 0,
+      "lookups": 1,
+      "cost": 0.008,
+      "chars": 0,
+      "evidence": {
+        "c82f17fe081": {
+          "material": "unknown",
+          "temperature": "unknown",
+          "strength": "unknown"
+        },
+        "c82f17fe080": {
+          "material": "unknown",
+          "temperature": "unknown",
+          "strength": "unknown"
+        },
+        "c82f17fe082": {
+          "material": "unknown",
+          "temperature": "unknown",
+          "strength": "unknown"
+        },
+        "c82f17fe083": {
+          "material": "unknown",
+          "temperature": "unknown",
+          "strength": "unknown"
+        }
+      }
+    },
+    {
+      "action": "READ:s82f17fe0801",
+      "read_sources": [
+        "s82f17fe0801"
+      ],
+      "revealed": [
+        "s82f17fe0801"
+      ],
+      "recommendation_before": [],
+      "recommendation_after": [],
+      "reads": 1,
+      "lookups": 1,
+      "cost": 0.025,
+      "chars": 37,
+      "evidence": {
+        "c82f17fe081": {
+          "material": "unknown",
+          "temperature": "unknown",
+          "strength": "support"
+        },
+        "c82f17fe080": {
+          "material": "unknown",
+          "temperature": "unknown",
+          "strength": "unknown"
+        },
+        "c82f17fe082": {
+          "material": "unknown",
+          "temperature": "unknown",
+          "strength": "unknown"
+        },
+        "c82f17fe083": {
+          "material": "unknown",
+          "temperature": "unknown",
+          "strength": "unknown"
+        }
+      }
+    },
+    {
+      "action": "READ:s82f17fe0800",
+      "read_sources": [
+        "s82f17fe0800",
+        "s82f17fe0801"
+      ],
+      "revealed": [
+        "s82f17fe0800"
+      ],
+      "recommendation_before": [],
+      "recommendation_after": [
+        "c82f17fe081"
+      ],
+      "reads": 2,
+      "lookups": 1,
+      "cost": 0.025,
+      "chars": 113,
+      "evidence": {
+        "c82f17fe081": {
+          "material": "support",
+          "temperature": "support",
+          "strength": "support"
+        },
+        "c82f17fe080": {
+          "material": "unknown",
+          "temperature": "unknown",
+          "strength": "unknown"
+        },
+        "c82f17fe082": {
+          "material": "unknown",
+          "temperature": "unknown",
+          "strength": "unknown"
+        },
+        "c82f17fe083": {
+          "material": "unknown",
+          "temperature": "unknown",
+          "strength": "unknown"
+        }
+      }
+    },
+    {
+      "action": "READ:s82f17fe0811",
+      "read_sources": [
+        "s82f17fe0800",
+        "s82f17fe0801",
+        "s82f17fe0811"
+      ],
+      "revealed": [
+        "s82f17fe0811"
+      ],
+      "recommendation_before": [
+        "c82f17fe081"
+      ],
+      "recommendation_after": [
+        "c82f17fe081"
+      ],
+      "reads": 3,
+      "lookups": 1,
+      "cost": 0.025,
+      "chars": 150,
+      "evidence": {
+        "c82f17fe081": {
+          "material": "support",
+          "temperature": "support",
+          "strength": "support"
+        },
+        "c82f17fe080": {
+          "material": "unknown",
+          "temperature": "unknown",
+          "strength": "support"
+        },
+        "c82f17fe082": {
+          "material": "unknown",
+          "temperature": "unknown",
+          "strength": "unknown"
+        },
+        "c82f17fe083": {
+          "material": "unknown",
+          "temperature": "unknown",
+          "strength": "unknown"
+        }
+      }
+    },
+    {
+      "action": "READ:s82f17fe0810",
+      "read_sources": [
+        "s82f17fe0800",
+        "s82f17fe0801",
+        "s82f17fe0810",
+        "s82f17fe0811"
+      ],
+      "revealed": [
+        "s82f17fe0810"
+      ],
+      "recommendation_before": [
+        "c82f17fe081"
+      ],
+      "recommendation_after": [
+        "c82f17fe081",
+        "c82f17fe080"
+      ],
+      "reads": 4,
+      "lookups": 1,
+      "cost": 0.025,
+      "chars": 226,
+      "evidence": {
+        "c82f17fe081": {
+          "material": "support",
+          "temperature": "support",
+          "strength": "support"
+        },
+        "c82f17fe080": {
+          "material": "support",
+          "temperature": "support",
+          "strength": "support"
+        },
+        "c82f17fe082": {
+          "material": "unknown",
+          "temperature": "unknown",
+          "strength": "unknown"
+        },
+        "c82f17fe083": {
+          "material": "unknown",
+          "temperature": "unknown",
+          "strength": "unknown"
+        }
+      }
+    },
+    {
+      "action": "STOP",
+      "read_sources": [
+        "s82f17fe0800",
+        "s82f17fe0801",
+        "s82f17fe0810",
+        "s82f17fe0811"
+      ],
+      "revealed": [],
+      "recommendation_before": [
+        "c82f17fe081",
+        "c82f17fe080"
+      ],
+      "recommendation_after": [
+        "c82f17fe081",
+        "c82f17fe080"
+      ],
+      "reads": 4,
+      "lookups": 1,
+      "cost": 0.0,
+      "chars": 226,
+      "evidence": {
+        "c82f17fe081": {
+          "material": "support",
+          "temperature": "support",
+          "strength": "support"
+        },
+        "c82f17fe080": {
+          "material": "support",
+          "temperature": "support",
+          "strength": "support"
+        },
+        "c82f17fe082": {
+          "material": "unknown",
+          "temperature": "unknown",
+          "strength": "unknown"
+        },
+        "c82f17fe083": {
+          "material": "unknown",
+          "temperature": "unknown",
+          "strength": "unknown"
+        }
+      }
+    }
+  ],
+  "reads": 4,
+  "lookups": 1,
+  "steps": 6,
+  "chars": 226,
+  "cost": 0.10800000000000001,
+  "source_callback_ids": [
+    "s82f17fe0801",
+    "s82f17fe0800",
+    "s82f17fe0811",
+    "s82f17fe0810"
+  ]
+}

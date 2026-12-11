@@ -1,0 +1,2407 @@
+{
+  "runs/raw_agent_v1/attention/seed7": {
+    "status": "pilot/interrupted, not a completed final experiment",
+    "epochs_completed": 2,
+    "history": [
+      {
+        "epoch": 0,
+        "validation": {
+          "reads": 0.5,
+          "lookups": 5.5,
+          "steps": 13.333333333333334,
+          "cost": 0.056499999999999995,
+          "ndcg": 0.16666666666666666,
+          "recall": 0.16666666666666666,
+          "false_fraction": 0.6666666666666666,
+          "reward": -1.6398333333333335,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 60
+        },
+        "updates": 0,
+        "steps_seen": 0,
+        "loss": null
+      },
+      {
+        "epoch": 1,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 0.0,
+          "steps": 2.0,
+          "cost": 0.02499999999999999,
+          "ndcg": 0.16666666666666666,
+          "recall": 0.16666666666666666,
+          "false_fraction": 0.0,
+          "reward": 0.3916666666666668,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 60
+        },
+        "updates": 92,
+        "steps_seen": 1773,
+        "loss": 0.6981226069771725
+      },
+      {
+        "epoch": 2,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 0.0,
+          "steps": 2.0,
+          "cost": 0.02499999999999999,
+          "ndcg": 0.16666666666666666,
+          "recall": 0.16666666666666666,
+          "false_fraction": 0.0,
+          "reward": 0.3916666666666668,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 60
+        },
+        "updates": 188,
+        "steps_seen": 3548,
+        "loss": 0.5766038252040744
+      }
+    ]
+  },
+  "runs/raw_agent_v2/attention/seed19": {
+    "status": "pilot/interrupted, not a completed final experiment",
+    "epochs_completed": 3,
+    "history": [
+      {
+        "epoch": 0,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 2.6666666666666665,
+          "steps": 4.666666666666667,
+          "cost": 0.04633333333333334,
+          "ndcg": 0.16666666666666666,
+          "recall": 0.16666666666666666,
+          "false_fraction": 0.0,
+          "reward": 0.3703333333333333,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 60
+        },
+        "updates": 0,
+        "steps_seen": 0,
+        "loss": null
+      },
+      {
+        "epoch": 1,
+        "validation": {
+          "reads": 1.7166666666666666,
+          "lookups": 2.0,
+          "steps": 4.716666666666667,
+          "cost": 0.05891666666666666,
+          "ndcg": 0.16666666666666666,
+          "recall": 0.16666666666666666,
+          "false_fraction": 0.0,
+          "reward": 0.35775,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 60
+        },
+        "updates": 88,
+        "steps_seen": 903,
+        "loss": 0.6723985809155486
+      },
+      {
+        "epoch": 2,
+        "validation": {
+          "reads": 1.05,
+          "lookups": 4.0,
+          "steps": 6.05,
+          "cost": 0.058249999999999996,
+          "ndcg": 0.16666666666666666,
+          "recall": 0.16666666666666666,
+          "false_fraction": 0.0,
+          "reward": 0.35841666666666677,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 60
+        },
+        "updates": 184,
+        "steps_seen": 1766,
+        "loss": 0.5196699028213819
+      },
+      {
+        "epoch": 3,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 4.0,
+          "steps": 6.0,
+          "cost": 0.057,
+          "ndcg": 0.16666666666666666,
+          "recall": 0.16666666666666666,
+          "false_fraction": 0.0,
+          "reward": 0.35966666666666675,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 60
+        },
+        "updates": 280,
+        "steps_seen": 2679,
+        "loss": 0.4729853868484497
+      }
+    ]
+  },
+  "runs/raw_agent_v2/attention/seed37": {
+    "status": "pilot/interrupted, not a completed final experiment",
+    "epochs_completed": 3,
+    "history": [
+      {
+        "epoch": 0,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 5.5,
+          "steps": 7.5,
+          "cost": 0.069,
+          "ndcg": 0.16666666666666666,
+          "recall": 0.16666666666666666,
+          "false_fraction": 0.0,
+          "reward": 0.3476666666666665,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 60
+        },
+        "updates": 0,
+        "steps_seen": 0,
+        "loss": null
+      },
+      {
+        "epoch": 1,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 0.0,
+          "steps": 2.0,
+          "cost": 0.02499999999999999,
+          "ndcg": 0.16666666666666666,
+          "recall": 0.16666666666666666,
+          "false_fraction": 0.0,
+          "reward": 0.3916666666666668,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 60
+        },
+        "updates": 88,
+        "steps_seen": 874,
+        "loss": 0.590418912639672
+      },
+      {
+        "epoch": 2,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 3.0,
+          "steps": 5.0,
+          "cost": 0.048999999999999995,
+          "ndcg": 0.16666666666666666,
+          "recall": 0.16666666666666666,
+          "false_fraction": 0.0,
+          "reward": 0.3676666666666667,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 60
+        },
+        "updates": 184,
+        "steps_seen": 1663,
+        "loss": 0.5421288839230934
+      },
+      {
+        "epoch": 3,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 3.8333333333333335,
+          "steps": 5.833333333333333,
+          "cost": 0.05566666666666666,
+          "ndcg": 0.16666666666666666,
+          "recall": 0.16666666666666666,
+          "false_fraction": 0.0,
+          "reward": 0.36100000000000004,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 60
+        },
+        "updates": 280,
+        "steps_seen": 2540,
+        "loss": 0.5488200701462725
+      }
+    ]
+  },
+  "runs/raw_agent_v2/attention/seed7": {
+    "status": "pilot/interrupted, not a completed final experiment",
+    "epochs_completed": 2,
+    "history": [
+      {
+        "epoch": 0,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 5.5,
+          "steps": 7.5,
+          "cost": 0.069,
+          "ndcg": 0.16666666666666666,
+          "recall": 0.16666666666666666,
+          "false_fraction": 0.0,
+          "reward": 0.3476666666666665,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 60
+        },
+        "updates": 0,
+        "steps_seen": 0,
+        "loss": null
+      },
+      {
+        "epoch": 1,
+        "validation": {
+          "reads": 3.183333333333333,
+          "lookups": 2.316666666666667,
+          "steps": 6.5,
+          "cost": 0.09811666666666669,
+          "ndcg": 0.3233867307488204,
+          "recall": 0.3333333333333333,
+          "false_fraction": 0.0,
+          "reward": 0.7153234614976406,
+          "feasible_ndcg": 0.18806407689858443,
+          "any_hit": 0.4,
+          "episodes": 60
+        },
+        "updates": 88,
+        "steps_seen": 864,
+        "loss": 0.6948456012389876
+      },
+      {
+        "epoch": 2,
+        "validation": {
+          "reads": 1.1666666666666667,
+          "lookups": 5.0,
+          "steps": 7.166666666666667,
+          "cost": 0.06916666666666668,
+          "ndcg": 0.16666666666666666,
+          "recall": 0.16666666666666666,
+          "false_fraction": 0.0,
+          "reward": 0.3475,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 60
+        },
+        "updates": 184,
+        "steps_seen": 1745,
+        "loss": 0.6159492544829845
+      }
+    ]
+  },
+  "runs/raw_agent_v2/pooling/seed7": {
+    "status": "pilot/interrupted, not a completed final experiment",
+    "epochs_completed": 3,
+    "history": [
+      {
+        "epoch": 0,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 0.0,
+          "steps": 2.0,
+          "cost": 0.02499999999999999,
+          "ndcg": 0.16666666666666666,
+          "recall": 0.16666666666666666,
+          "false_fraction": 0.0,
+          "reward": 0.3916666666666668,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 60
+        },
+        "updates": 0,
+        "steps_seen": 0,
+        "loss": null
+      },
+      {
+        "epoch": 1,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 0.0,
+          "steps": 2.0,
+          "cost": 0.02499999999999999,
+          "ndcg": 0.16666666666666666,
+          "recall": 0.16666666666666666,
+          "false_fraction": 0.0,
+          "reward": 0.3916666666666668,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 60
+        },
+        "updates": 86,
+        "steps_seen": 933,
+        "loss": 0.6145257624082787
+      },
+      {
+        "epoch": 2,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 5.5,
+          "steps": 7.5,
+          "cost": 0.069,
+          "ndcg": 0.16666666666666666,
+          "recall": 0.16666666666666666,
+          "false_fraction": 0.0,
+          "reward": 0.3476666666666665,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 60
+        },
+        "updates": 182,
+        "steps_seen": 1829,
+        "loss": 0.5642485140512387
+      },
+      {
+        "epoch": 3,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 5.5,
+          "steps": 7.5,
+          "cost": 0.069,
+          "ndcg": 0.16666666666666666,
+          "recall": 0.16666666666666666,
+          "false_fraction": 0.0,
+          "reward": 0.3476666666666665,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 60
+        },
+        "updates": 278,
+        "steps_seen": 2699,
+        "loss": 0.5613634862626592
+      }
+    ]
+  },
+  "runs/raw_agent_v3/attention/seed19": {
+    "status": "pilot/interrupted, not a completed final experiment",
+    "epochs_completed": 4,
+    "history": [
+      {
+        "epoch": 0,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 0.0,
+          "steps": 2.0,
+          "cost": 0.024999999999999994,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9472222222222219,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 0,
+        "steps_seen": 0,
+        "loss": null
+      },
+      {
+        "epoch": 1,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 4.277777777777778,
+          "steps": 6.277777777777778,
+          "cost": 0.059222222222222246,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9129999999999998,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 280,
+        "steps_seen": 2646,
+        "loss": 0.7869102351367474
+      },
+      {
+        "epoch": 2,
+        "validation": {
+          "reads": 1.7944444444444445,
+          "lookups": 4.666666666666667,
+          "steps": 7.461111111111111,
+          "cost": 0.08219444444444446,
+          "ndcg": 0.44884912662747245,
+          "recall": 0.4638888888888889,
+          "false_fraction": 0.0,
+          "reward": 1.0474482532549447,
+          "feasible_ndcg": 0.09811675266313674,
+          "any_hit": 0.24545454545454545,
+          "episodes": 180
+        },
+        "updates": 568,
+        "steps_seen": 5311,
+        "loss": 0.637483933267908
+      },
+      {
+        "epoch": 3,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 3.8722222222222222,
+          "steps": 5.872222222222222,
+          "cost": 0.05597777777777778,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9162444444444443,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 856,
+        "steps_seen": 8075,
+        "loss": 0.568774855747405
+      },
+      {
+        "epoch": 4,
+        "validation": {
+          "reads": 1.0222222222222221,
+          "lookups": 5.333333333333333,
+          "steps": 7.355555555555555,
+          "cost": 0.06822222222222223,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.904,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 1144,
+        "steps_seen": 10789,
+        "loss": 0.5340403328235779
+      }
+    ]
+  },
+  "runs/raw_agent_v3/attention/seed37": {
+    "status": "pilot/interrupted, not a completed final experiment",
+    "epochs_completed": 4,
+    "history": [
+      {
+        "epoch": 0,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 2.5,
+          "steps": 4.5,
+          "cost": 0.045000000000000005,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9272222222222221,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 0,
+        "steps_seen": 0,
+        "loss": null
+      },
+      {
+        "epoch": 1,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 4.566666666666666,
+          "steps": 6.566666666666666,
+          "cost": 0.06153333333333334,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9106888888888888,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 278,
+        "steps_seen": 2696,
+        "loss": 0.753442748416242
+      },
+      {
+        "epoch": 2,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 4.277777777777778,
+          "steps": 6.277777777777778,
+          "cost": 0.05922222222222223,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9129999999999998,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 566,
+        "steps_seen": 5406,
+        "loss": 0.6093126876900593
+      },
+      {
+        "epoch": 3,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 5.111111111111111,
+          "steps": 7.111111111111111,
+          "cost": 0.06588888888888889,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9063333333333332,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 854,
+        "steps_seen": 8167,
+        "loss": 0.5666894121095538
+      },
+      {
+        "epoch": 4,
+        "validation": {
+          "reads": 1.1111111111111112,
+          "lookups": 0.4444444444444444,
+          "steps": 2.5555555555555554,
+          "cost": 0.03133333333333334,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9408888888888887,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 1142,
+        "steps_seen": 10930,
+        "loss": 0.5014774053771462
+      }
+    ]
+  },
+  "runs/raw_agent_v3/attention/seed7": {
+    "status": "pilot/interrupted, not a completed final experiment",
+    "epochs_completed": 4,
+    "history": [
+      {
+        "epoch": 0,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 1.2222222222222223,
+          "steps": 3.2222222222222223,
+          "cost": 0.03477777777777779,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9374444444444442,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 0,
+        "steps_seen": 0,
+        "loss": null
+      },
+      {
+        "epoch": 1,
+        "validation": {
+          "reads": 1.2222222222222223,
+          "lookups": 3.5555555555555554,
+          "steps": 5.777777777777778,
+          "cost": 0.059000000000000004,
+          "ndcg": 0.39764813449982406,
+          "recall": 0.40555555555555556,
+          "false_fraction": 0.0,
+          "reward": 0.9390740467774259,
+          "feasible_ndcg": 0.014333310999712013,
+          "any_hit": 0.05454545454545454,
+          "episodes": 180
+        },
+        "updates": 280,
+        "steps_seen": 2704,
+        "loss": 0.739918963611126
+      },
+      {
+        "epoch": 2,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 5.5,
+          "steps": 7.5,
+          "cost": 0.069,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9032222222222223,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 568,
+        "steps_seen": 5395,
+        "loss": 0.6232851219053069
+      },
+      {
+        "epoch": 3,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 4.666666666666667,
+          "steps": 6.666666666666667,
+          "cost": 0.062333333333333345,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9098888888888887,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 856,
+        "steps_seen": 8130,
+        "loss": 0.5834494915066494
+      },
+      {
+        "epoch": 4,
+        "validation": {
+          "reads": 1.2777777777777777,
+          "lookups": 3.888888888888889,
+          "steps": 6.166666666666667,
+          "cost": 0.06305555555555556,
+          "ndcg": 0.40555555555555556,
+          "recall": 0.40555555555555556,
+          "false_fraction": 0.0,
+          "reward": 0.9508333333333332,
+          "feasible_ndcg": 0.02727272727272727,
+          "any_hit": 0.02727272727272727,
+          "episodes": 180
+        },
+        "updates": 1144,
+        "steps_seen": 10766,
+        "loss": 0.5129293503964113
+      }
+    ]
+  },
+  "runs/raw_agent_v3/pooling/seed19": {
+    "status": "pilot/interrupted, not a completed final experiment",
+    "epochs_completed": 2,
+    "history": [
+      {
+        "epoch": 0,
+        "validation": {
+          "reads": 1.7777777777777777,
+          "lookups": 0.0,
+          "steps": 2.7777777777777777,
+          "cost": 0.04444444444444444,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9277777777777778,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 0,
+        "steps_seen": 0,
+        "loss": null
+      },
+      {
+        "epoch": 1,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 5.5,
+          "steps": 7.5,
+          "cost": 0.069,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9032222222222221,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 280,
+        "steps_seen": 2577,
+        "loss": 0.74268062338233
+      },
+      {
+        "epoch": 2,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 4.5,
+          "steps": 6.5,
+          "cost": 0.06100000000000001,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9112222222222222,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 568,
+        "steps_seen": 5254,
+        "loss": 0.6030378035373158
+      }
+    ]
+  },
+  "runs/raw_agent_v3/pooling/seed37": {
+    "status": "pilot/interrupted, not a completed final experiment",
+    "epochs_completed": 2,
+    "history": [
+      {
+        "epoch": 0,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 2.011111111111111,
+          "steps": 4.011111111111111,
+          "cost": 0.04108888888888888,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9311333333333334,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 0,
+        "steps_seen": 0,
+        "loss": null
+      },
+      {
+        "epoch": 1,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 4.666666666666667,
+          "steps": 6.666666666666667,
+          "cost": 0.062333333333333345,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9098888888888887,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 280,
+        "steps_seen": 2640,
+        "loss": 0.7341876634529658
+      },
+      {
+        "epoch": 2,
+        "validation": {
+          "reads": 1.1,
+          "lookups": 2.4055555555555554,
+          "steps": 4.5055555555555555,
+          "cost": 0.04674444444444445,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9254777777777777,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 568,
+        "steps_seen": 5363,
+        "loss": 0.6515660786794292
+      }
+    ]
+  },
+  "runs/raw_agent_v3/pooling/seed7": {
+    "status": "pilot/interrupted, not a completed final experiment",
+    "epochs_completed": 5,
+    "history": [
+      {
+        "epoch": 0,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 0.0,
+          "steps": 2.0,
+          "cost": 0.024999999999999994,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9472222222222219,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 0,
+        "steps_seen": 0,
+        "loss": null
+      },
+      {
+        "epoch": 1,
+        "validation": {
+          "reads": 1.5555555555555556,
+          "lookups": 4.333333333333333,
+          "steps": 6.888888888888889,
+          "cost": 0.07355555555555557,
+          "ndcg": 0.42772692295023074,
+          "recall": 0.4305555555555556,
+          "false_fraction": 0.0,
+          "reward": 0.9971760681226839,
+          "feasible_ndcg": 0.06355314664583218,
+          "any_hit": 0.13636363636363635,
+          "episodes": 180
+        },
+        "updates": 278,
+        "steps_seen": 2704,
+        "loss": 0.7370089578221171
+      },
+      {
+        "epoch": 2,
+        "validation": {
+          "reads": 1.2277777777777779,
+          "lookups": 1.4944444444444445,
+          "steps": 3.7222222222222223,
+          "cost": 0.04265,
+          "ndcg": 0.4175670411138098,
+          "recall": 0.4083333333333333,
+          "false_fraction": 0.0,
+          "reward": 0.9966507488942865,
+          "feasible_ndcg": 0.04692788545896161,
+          "any_hit": 0.06363636363636363,
+          "episodes": 180
+        },
+        "updates": 566,
+        "steps_seen": 5342,
+        "loss": 0.6379413348105218
+      },
+      {
+        "epoch": 3,
+        "validation": {
+          "reads": 1.5277777777777777,
+          "lookups": 4.166666666666667,
+          "steps": 6.694444444444445,
+          "cost": 0.07152777777777779,
+          "ndcg": 0.44175363612499646,
+          "recall": 0.44166666666666665,
+          "false_fraction": 0.0,
+          "reward": 1.0328128278055486,
+          "feasible_ndcg": 0.08650595002272145,
+          "any_hit": 0.17272727272727273,
+          "episodes": 180
+        },
+        "updates": 854,
+        "steps_seen": 8161,
+        "loss": 0.568028915518274
+      },
+      {
+        "epoch": 4,
+        "validation": {
+          "reads": 1.0722222222222222,
+          "lookups": 3.8333333333333335,
+          "steps": 5.905555555555556,
+          "cost": 0.05747222222222224,
+          "ndcg": 0.3945114217673958,
+          "recall": 0.3972222222222222,
+          "false_fraction": 0.0,
+          "reward": 0.9301617324236806,
+          "feasible_ndcg": 0.009200508346647722,
+          "any_hit": 0.02727272727272727,
+          "episodes": 180
+        },
+        "updates": 1142,
+        "steps_seen": 10855,
+        "loss": 0.5412220460259252
+      },
+      {
+        "epoch": 5,
+        "validation": {
+          "reads": 1.0555555555555556,
+          "lookups": 5.0,
+          "steps": 7.055555555555555,
+          "cost": 0.0663888888888889,
+          "ndcg": 0.40348763157378076,
+          "recall": 0.4166666666666667,
+          "false_fraction": 0.0,
+          "reward": 0.9489197075920057,
+          "feasible_ndcg": 0.02388885166618669,
+          "any_hit": 0.09090909090909091,
+          "episodes": 180
+        },
+        "updates": 1430,
+        "steps_seen": 13679,
+        "loss": 0.5208508239852058
+      }
+    ]
+  },
+  "runs/raw_agent_v4/attention/seed7": {
+    "status": "pilot/interrupted, not a completed final experiment",
+    "epochs_completed": 1,
+    "history": [
+      {
+        "epoch": 0,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 1.2222222222222223,
+          "steps": 3.2222222222222223,
+          "cost": 0.03477777777777779,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9374444444444442,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 0,
+        "steps_seen": 0,
+        "loss": null
+      },
+      {
+        "epoch": 1,
+        "validation": {
+          "reads": 3.5388888888888888,
+          "lookups": 2.533333333333333,
+          "steps": 7.072222222222222,
+          "cost": 0.10873888888888888,
+          "ndcg": 0.45456360593768247,
+          "recall": 0.44166666666666665,
+          "false_fraction": 0.0,
+          "reward": 1.0212216563198095,
+          "feasible_ndcg": 0.10746771880711678,
+          "any_hit": 0.17272727272727273,
+          "episodes": 180
+        },
+        "updates": 280,
+        "steps_seen": 2603,
+        "loss": 0.35134757374014175
+      }
+    ]
+  },
+  "runs/raw_agent_v5/attention/seed19": {
+    "status": "pilot/interrupted, not a completed final experiment",
+    "epochs_completed": 6,
+    "history": [
+      {
+        "epoch": 0,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 0.0,
+          "steps": 2.0,
+          "cost": 0.024999999999999994,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9472222222222219,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 0,
+        "steps_seen": 0,
+        "loss": null
+      },
+      {
+        "epoch": 1,
+        "validation": {
+          "reads": 4.838888888888889,
+          "lookups": 3.55,
+          "steps": 9.38888888888889,
+          "cost": 0.1493722222222222,
+          "ndcg": 0.5188406212814566,
+          "recall": 0.5083333333333333,
+          "false_fraction": 0.08611111111111111,
+          "reward": 0.884142353674024,
+          "feasible_ndcg": 0.3399210166423833,
+          "any_hit": 0.4909090909090909,
+          "episodes": 180
+        },
+        "updates": 284,
+        "steps_seen": 4306,
+        "loss": 0.37686937921483754
+      },
+      {
+        "epoch": 2,
+        "validation": {
+          "reads": 4.861111111111111,
+          "lookups": 3.3444444444444446,
+          "steps": 9.205555555555556,
+          "cost": 0.14828333333333332,
+          "ndcg": 0.6026867932987726,
+          "recall": 0.5638888888888889,
+          "false_fraction": 0.1111111111111111,
+          "reward": 1.005701364375323,
+          "feasible_ndcg": 0.5316692981252644,
+          "any_hit": 0.7636363636363637,
+          "episodes": 180
+        },
+        "updates": 572,
+        "steps_seen": 8828,
+        "loss": 0.19725204279853237
+      },
+      {
+        "epoch": 3,
+        "validation": {
+          "reads": 4.6,
+          "lookups": 2.8666666666666667,
+          "steps": 8.466666666666667,
+          "cost": 0.1379333333333333,
+          "ndcg": 0.6993080569933342,
+          "recall": 0.675,
+          "false_fraction": 0.06111111111111111,
+          "reward": 1.414849447320002,
+          "feasible_ndcg": 0.607958638716365,
+          "any_hit": 0.7545454545454545,
+          "episodes": 180
+        },
+        "updates": 860,
+        "steps_seen": 13570,
+        "loss": 0.20027928789042765
+      },
+      {
+        "epoch": 4,
+        "validation": {
+          "reads": 4.872222222222222,
+          "lookups": 3.3333333333333335,
+          "steps": 9.205555555555556,
+          "cost": 0.1484722222222222,
+          "ndcg": 0.5529707635184731,
+          "recall": 0.5138888888888888,
+          "false_fraction": 0.1111111111111111,
+          "reward": 0.8810804159258349,
+          "feasible_ndcg": 0.45031579484841033,
+          "any_hit": 0.6545454545454545,
+          "episodes": 180
+        },
+        "updates": 1148,
+        "steps_seen": 18266,
+        "loss": 0.18711208042481708
+      },
+      {
+        "epoch": 5,
+        "validation": {
+          "reads": 4.166666666666667,
+          "lookups": 3.2777777777777777,
+          "steps": 8.444444444444445,
+          "cost": 0.13038888888888892,
+          "ndcg": 0.6114804555153666,
+          "recall": 0.5666666666666667,
+          "false_fraction": 0.05,
+          "reward": 1.2259053554751773,
+          "feasible_ndcg": 0.44605892720696333,
+          "any_hit": 0.7090909090909091,
+          "episodes": 180
+        },
+        "updates": 1436,
+        "steps_seen": 22944,
+        "loss": 0.19119930634689
+      },
+      {
+        "epoch": 6,
+        "validation": {
+          "reads": 3.1666666666666665,
+          "lookups": 2.6277777777777778,
+          "steps": 6.794444444444444,
+          "cost": 0.1001888888888889,
+          "ndcg": 0.6157458389769599,
+          "recall": 0.5638888888888889,
+          "false_fraction": 0.07777777777777778,
+          "reward": 1.179913900176142,
+          "feasible_ndcg": 0.498493191053207,
+          "any_hit": 0.8272727272727273,
+          "episodes": 180
+        },
+        "updates": 1724,
+        "steps_seen": 27606,
+        "loss": 0.17489122739061713
+      }
+    ]
+  },
+  "runs/raw_agent_v5/attention/seed37": {
+    "status": "pilot/interrupted, not a completed final experiment",
+    "epochs_completed": 6,
+    "history": [
+      {
+        "epoch": 0,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 2.5,
+          "steps": 4.5,
+          "cost": 0.045000000000000005,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9272222222222221,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 0,
+        "steps_seen": 0,
+        "loss": null
+      },
+      {
+        "epoch": 1,
+        "validation": {
+          "reads": 3.1944444444444446,
+          "lookups": 1.761111111111111,
+          "steps": 5.955555555555556,
+          "cost": 0.09395,
+          "ndcg": 0.4762470320038787,
+          "recall": 0.4638888888888889,
+          "false_fraction": 0.1388888888888889,
+          "reward": 0.6738218417855352,
+          "feasible_ndcg": 0.2156769614608924,
+          "any_hit": 0.2727272727272727,
+          "episodes": 180
+        },
+        "updates": 284,
+        "steps_seen": 4404,
+        "loss": 0.3753201846610492
+      },
+      {
+        "epoch": 2,
+        "validation": {
+          "reads": 3.8222222222222224,
+          "lookups": 3.188888888888889,
+          "steps": 8.011111111111111,
+          "cost": 0.12106666666666666,
+          "ndcg": 0.6310237570395215,
+          "recall": 0.6333333333333333,
+          "false_fraction": 0.11666666666666667,
+          "reward": 1.1076475140790432,
+          "feasible_ndcg": 0.4780388751555805,
+          "any_hit": 0.6636363636363637,
+          "episodes": 180
+        },
+        "updates": 572,
+        "steps_seen": 9043,
+        "loss": 0.21229511414033672
+      },
+      {
+        "epoch": 3,
+        "validation": {
+          "reads": 5.038888888888889,
+          "lookups": 3.5166666666666666,
+          "steps": 9.555555555555555,
+          "cost": 0.15410555555555555,
+          "ndcg": 0.7110450013132342,
+          "recall": 0.7166666666666667,
+          "false_fraction": 0.09444444444444444,
+          "reward": 1.342984447070913,
+          "feasible_ndcg": 0.5362554566943833,
+          "any_hit": 0.6545454545454545,
+          "episodes": 180
+        },
+        "updates": 860,
+        "steps_seen": 13646,
+        "loss": 0.19479710921748644
+      },
+      {
+        "epoch": 4,
+        "validation": {
+          "reads": 5.666666666666667,
+          "lookups": 4.894444444444445,
+          "steps": 11.561111111111112,
+          "cost": 0.18082222222222225,
+          "ndcg": 0.6346753735832152,
+          "recall": 0.5666666666666667,
+          "false_fraction": 0.12222222222222222,
+          "reward": 1.0051951916108748,
+          "feasible_ndcg": 0.5658324294998066,
+          "any_hit": 0.8,
+          "episodes": 180
+        },
+        "updates": 1148,
+        "steps_seen": 18568,
+        "loss": 0.19298876255440214
+      },
+      {
+        "epoch": 5,
+        "validation": {
+          "reads": 4.616666666666666,
+          "lookups": 3.5055555555555555,
+          "steps": 9.122222222222222,
+          "cost": 0.14346111111111112,
+          "ndcg": 0.7260806397757026,
+          "recall": 0.6583333333333333,
+          "false_fraction": 0.05555555555555555,
+          "reward": 1.4712001684402938,
+          "feasible_ndcg": 0.6426774105420585,
+          "any_hit": 0.8,
+          "episodes": 180
+        },
+        "updates": 1436,
+        "steps_seen": 23369,
+        "loss": 0.18033631590919363
+      },
+      {
+        "epoch": 6,
+        "validation": {
+          "reads": 5.711111111111111,
+          "lookups": 4.688888888888889,
+          "steps": 11.4,
+          "cost": 0.18028888888888883,
+          "ndcg": 0.6669799043047608,
+          "recall": 0.6666666666666666,
+          "false_fraction": 0.06666666666666667,
+          "reward": 1.2870042530539663,
+          "feasible_ndcg": 0.5641489343168814,
+          "any_hit": 0.7454545454545455,
+          "episodes": 180
+        },
+        "updates": 1724,
+        "steps_seen": 28176,
+        "loss": 0.1765668894060784
+      }
+    ]
+  },
+  "runs/raw_agent_v5/attention/seed7": {
+    "status": "pilot/interrupted, not a completed final experiment",
+    "epochs_completed": 6,
+    "history": [
+      {
+        "epoch": 0,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 1.2222222222222223,
+          "steps": 3.2222222222222223,
+          "cost": 0.03477777777777779,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9374444444444442,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 0,
+        "steps_seen": 0,
+        "loss": null
+      },
+      {
+        "epoch": 1,
+        "validation": {
+          "reads": 2.388888888888889,
+          "lookups": 0.9722222222222222,
+          "steps": 4.361111111111111,
+          "cost": 0.06750000000000002,
+          "ndcg": 0.4334905058190801,
+          "recall": 0.43333333333333335,
+          "false_fraction": 0.0,
+          "reward": 1.0161476783048269,
+          "feasible_ndcg": 0.0729844640675856,
+          "any_hit": 0.11818181818181818,
+          "episodes": 180
+        },
+        "updates": 284,
+        "steps_seen": 4604,
+        "loss": 0.35217792671960846
+      },
+      {
+        "epoch": 2,
+        "validation": {
+          "reads": 4.95,
+          "lookups": 3.327777777777778,
+          "steps": 9.277777777777779,
+          "cost": 0.1503722222222222,
+          "ndcg": 0.5296315040294921,
+          "recall": 0.5611111111111111,
+          "false_fraction": 0.0,
+          "reward": 1.1894463413923175,
+          "feasible_ndcg": 0.2303060975028052,
+          "any_hit": 0.44545454545454544,
+          "episodes": 180
+        },
+        "updates": 572,
+        "steps_seen": 9124,
+        "loss": 0.20109564624726772
+      },
+      {
+        "epoch": 3,
+        "validation": {
+          "reads": 3.566666666666667,
+          "lookups": 3.361111111111111,
+          "steps": 7.927777777777778,
+          "cost": 0.11605555555555556,
+          "ndcg": 0.49904821705861024,
+          "recall": 0.55,
+          "false_fraction": 0.0,
+          "reward": 1.157040878561665,
+          "feasible_ndcg": 0.18026071882318026,
+          "any_hit": 0.37272727272727274,
+          "episodes": 180
+        },
+        "updates": 860,
+        "steps_seen": 14153,
+        "loss": 0.18867279552958077
+      },
+      {
+        "epoch": 4,
+        "validation": {
+          "reads": 4.455555555555556,
+          "lookups": 3.4,
+          "steps": 8.855555555555556,
+          "cost": 0.13858888888888887,
+          "ndcg": 0.5417537263938053,
+          "recall": 0.575,
+          "false_fraction": 0.0,
+          "reward": 1.2324185638987217,
+          "feasible_ndcg": 0.2501424613716812,
+          "any_hit": 0.509090909090909,
+          "episodes": 180
+        },
+        "updates": 1148,
+        "steps_seen": 19040,
+        "loss": 0.17482479955328423
+      },
+      {
+        "epoch": 5,
+        "validation": {
+          "reads": 4.522222222222222,
+          "lookups": 3.683333333333333,
+          "steps": 9.205555555555556,
+          "cost": 0.1425222222222222,
+          "ndcg": 0.6920883833859757,
+          "recall": 0.6722222222222223,
+          "false_fraction": 0.0,
+          "reward": 1.57776565566084,
+          "feasible_ndcg": 0.4961446273588692,
+          "any_hit": 0.6909090909090909,
+          "episodes": 180
+        },
+        "updates": 1436,
+        "steps_seen": 23953,
+        "loss": 0.17768612648877832
+      },
+      {
+        "epoch": 6,
+        "validation": {
+          "reads": 2.922222222222222,
+          "lookups": 2.6166666666666667,
+          "steps": 6.538888888888889,
+          "cost": 0.09398888888888889,
+          "ndcg": 0.6774678584036635,
+          "recall": 0.65,
+          "false_fraction": 0.0,
+          "reward": 1.5859468279184386,
+          "feasible_ndcg": 0.4722201319332677,
+          "any_hit": 0.7272727272727273,
+          "episodes": 180
+        },
+        "updates": 1724,
+        "steps_seen": 28798,
+        "loss": 0.1620666129876756
+      }
+    ]
+  },
+  "runs/raw_agent_v5/pooling/seed19": {
+    "status": "pilot/interrupted, not a completed final experiment",
+    "epochs_completed": 7,
+    "history": [
+      {
+        "epoch": 0,
+        "validation": {
+          "reads": 1.7777777777777777,
+          "lookups": 0.0,
+          "steps": 2.7777777777777777,
+          "cost": 0.04444444444444444,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9277777777777778,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 0,
+        "steps_seen": 0,
+        "loss": null
+      },
+      {
+        "epoch": 1,
+        "validation": {
+          "reads": 3.3055555555555554,
+          "lookups": 2.5166666666666666,
+          "steps": 6.822222222222222,
+          "cost": 0.10277222222222224,
+          "ndcg": 0.599233024663951,
+          "recall": 0.5277777777777778,
+          "false_fraction": 0.05555555555555555,
+          "reward": 1.1929160493279019,
+          "feasible_ndcg": 0.4169267676319199,
+          "any_hit": 0.6,
+          "episodes": 180
+        },
+        "updates": 284,
+        "steps_seen": 4545,
+        "loss": 0.32159674870716015
+      },
+      {
+        "epoch": 2,
+        "validation": {
+          "reads": 3.827777777777778,
+          "lookups": 3.8555555555555556,
+          "steps": 8.683333333333334,
+          "cost": 0.1265388888888889,
+          "ndcg": 0.6188984237820361,
+          "recall": 0.65,
+          "false_fraction": 0.005555555555555556,
+          "reward": 1.4195912920085165,
+          "feasible_ndcg": 0.385470148006968,
+          "any_hit": 0.5,
+          "episodes": 180
+        },
+        "updates": 572,
+        "steps_seen": 9042,
+        "loss": 0.20463159098289907
+      },
+      {
+        "epoch": 3,
+        "validation": {
+          "reads": 2.6777777777777776,
+          "lookups": 2.9555555555555557,
+          "steps": 6.633333333333334,
+          "cost": 0.0905888888888889,
+          "ndcg": 0.5859486889774559,
+          "recall": 0.6472222222222223,
+          "false_fraction": 0.03333333333333333,
+          "reward": 1.304919600177134,
+          "feasible_ndcg": 0.3770069455994731,
+          "any_hit": 0.6454545454545455,
+          "episodes": 180
+        },
+        "updates": 860,
+        "steps_seen": 13585,
+        "loss": 0.19548184145241976
+      },
+      {
+        "epoch": 4,
+        "validation": {
+          "reads": 2.6777777777777776,
+          "lookups": 2.911111111111111,
+          "steps": 6.588888888888889,
+          "cost": 0.09023333333333333,
+          "ndcg": 0.5891292945137488,
+          "recall": 0.6333333333333333,
+          "false_fraction": 0.03333333333333333,
+          "reward": 1.304691922360831,
+          "feasible_ndcg": 0.3822115728406799,
+          "any_hit": 0.6454545454545455,
+          "episodes": 180
+        },
+        "updates": 1148,
+        "steps_seen": 18085,
+        "loss": 0.1755960767623037
+      },
+      {
+        "epoch": 5,
+        "validation": {
+          "reads": 3.65,
+          "lookups": 3.4833333333333334,
+          "steps": 8.133333333333333,
+          "cost": 0.11911666666666668,
+          "ndcg": 0.6628767360286117,
+          "recall": 0.6444444444444445,
+          "false_fraction": 0.016666666666666666,
+          "reward": 1.478859027612779,
+          "feasible_ndcg": 0.4756164771377285,
+          "any_hit": 0.6818181818181818,
+          "episodes": 180
+        },
+        "updates": 1436,
+        "steps_seen": 22597,
+        "loss": 0.17683017859235406
+      },
+      {
+        "epoch": 6,
+        "validation": {
+          "reads": 2.8055555555555554,
+          "lookups": 1.5833333333333333,
+          "steps": 5.388888888888889,
+          "cost": 0.08280555555555556,
+          "ndcg": 0.6549419506597125,
+          "recall": 0.6111111111111112,
+          "false_fraction": 0.005555555555555556,
+          "reward": 1.5159672346527584,
+          "feasible_ndcg": 0.44445046471589317,
+          "any_hit": 0.5727272727272728,
+          "episodes": 180
+        },
+        "updates": 1724,
+        "steps_seen": 27148,
+        "loss": 0.16851185127678844
+      },
+      {
+        "epoch": 7,
+        "validation": {
+          "reads": 3.188888888888889,
+          "lookups": 2.716666666666667,
+          "steps": 6.905555555555556,
+          "cost": 0.10145555555555556,
+          "ndcg": 0.63225477949118,
+          "recall": 0.5861111111111111,
+          "false_fraction": 0.07777777777777778,
+          "reward": 1.2227762256490267,
+          "feasible_ndcg": 0.5255078209855675,
+          "any_hit": 0.8727272727272727,
+          "episodes": 180
+        },
+        "updates": 2012,
+        "steps_seen": 31420,
+        "loss": 0.16173521894961596
+      }
+    ]
+  },
+  "runs/raw_agent_v5/pooling/seed37": {
+    "status": "pilot/interrupted, not a completed final experiment",
+    "epochs_completed": 7,
+    "history": [
+      {
+        "epoch": 0,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 2.011111111111111,
+          "steps": 4.011111111111111,
+          "cost": 0.04108888888888888,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9311333333333334,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 0,
+        "steps_seen": 0,
+        "loss": null
+      },
+      {
+        "epoch": 1,
+        "validation": {
+          "reads": 2.3722222222222222,
+          "lookups": 2.4,
+          "steps": 5.772222222222222,
+          "cost": 0.07850555555555558,
+          "ndcg": 0.7103689859137058,
+          "recall": 0.7,
+          "false_fraction": 0.0,
+          "reward": 1.6922324162718563,
+          "feasible_ndcg": 0.5260583405860642,
+          "any_hit": 0.7636363636363637,
+          "episodes": 180
+        },
+        "updates": 284,
+        "steps_seen": 4478,
+        "loss": 0.3267305489157287
+      },
+      {
+        "epoch": 2,
+        "validation": {
+          "reads": 4.1722222222222225,
+          "lookups": 3.433333333333333,
+          "steps": 8.605555555555556,
+          "cost": 0.13177222222222224,
+          "ndcg": 0.6778135234382929,
+          "recall": 0.6194444444444445,
+          "false_fraction": 0.0,
+          "reward": 1.533577046876586,
+          "feasible_ndcg": 0.4727857656262977,
+          "any_hit": 0.7545454545454545,
+          "episodes": 180
+        },
+        "updates": 572,
+        "steps_seen": 8989,
+        "loss": 0.19916209938108093
+      },
+      {
+        "epoch": 3,
+        "validation": {
+          "reads": 5.333333333333333,
+          "lookups": 4.427777777777778,
+          "steps": 10.761111111111111,
+          "cost": 0.16875555555555555,
+          "ndcg": 0.5494983582137228,
+          "recall": 0.5111111111111111,
+          "false_fraction": 0.0,
+          "reward": 1.1857967164274457,
+          "feasible_ndcg": 0.26281549525881925,
+          "any_hit": 0.37272727272727274,
+          "episodes": 180
+        },
+        "updates": 860,
+        "steps_seen": 13469,
+        "loss": 0.18246070717254448
+      },
+      {
+        "epoch": 4,
+        "validation": {
+          "reads": 4.205555555555556,
+          "lookups": 3.5055555555555555,
+          "steps": 8.71111111111111,
+          "cost": 0.13318333333333332,
+          "ndcg": 0.6713039721426579,
+          "recall": 0.6222222222222222,
+          "false_fraction": 0.0,
+          "reward": 1.520535722063094,
+          "feasible_ndcg": 0.4621337725970767,
+          "any_hit": 0.6181818181818182,
+          "episodes": 180
+        },
+        "updates": 1148,
+        "steps_seen": 18176,
+        "loss": 0.17875947839476997
+      },
+      {
+        "epoch": 5,
+        "validation": {
+          "reads": 4.261111111111111,
+          "lookups": 3.7,
+          "steps": 8.96111111111111,
+          "cost": 0.1361277777777778,
+          "ndcg": 0.5494223393891572,
+          "recall": 0.5611111111111111,
+          "false_fraction": 0.0,
+          "reward": 1.243272456556092,
+          "feasible_ndcg": 0.26269110081862074,
+          "any_hit": 0.4090909090909091,
+          "episodes": 180
+        },
+        "updates": 1436,
+        "steps_seen": 22839,
+        "loss": 0.16636299134956467
+      },
+      {
+        "epoch": 6,
+        "validation": {
+          "reads": 3.5944444444444446,
+          "lookups": 3.0277777777777777,
+          "steps": 7.622222222222222,
+          "cost": 0.11408333333333333,
+          "ndcg": 0.6917645950824866,
+          "recall": 0.625,
+          "false_fraction": 0.0,
+          "reward": 1.58194585683164,
+          "feasible_ndcg": 0.4956147919531597,
+          "any_hit": 0.6454545454545455,
+          "episodes": 180
+        },
+        "updates": 1724,
+        "steps_seen": 27431,
+        "loss": 0.16647366892235974
+      },
+      {
+        "epoch": 7,
+        "validation": {
+          "reads": 4.711111111111111,
+          "lookups": 3.466666666666667,
+          "steps": 9.177777777777777,
+          "cost": 0.14551111111111106,
+          "ndcg": 0.6349266988498344,
+          "recall": 0.6027777777777777,
+          "false_fraction": 0.0,
+          "reward": 1.4257311754774467,
+          "feasible_ndcg": 0.4026073253906381,
+          "any_hit": 0.4636363636363636,
+          "episodes": 180
+        },
+        "updates": 2012,
+        "steps_seen": 32037,
+        "loss": 0.16322222659881744
+      }
+    ]
+  },
+  "runs/raw_agent_v5/pooling/seed7": {
+    "status": "pilot/interrupted, not a completed final experiment",
+    "epochs_completed": 10,
+    "history": [
+      {
+        "epoch": 0,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 0.0,
+          "steps": 2.0,
+          "cost": 0.024999999999999994,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9472222222222219,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 0,
+        "steps_seen": 0,
+        "loss": null
+      },
+      {
+        "epoch": 1,
+        "validation": {
+          "reads": 4.0,
+          "lookups": 2.5,
+          "steps": 7.5,
+          "cost": 0.12000000000000001,
+          "ndcg": 0.582200873041168,
+          "recall": 0.5833333333333334,
+          "false_fraction": 0.0,
+          "reward": 1.3360684127490026,
+          "feasible_ndcg": 0.31632870134009305,
+          "any_hit": 0.37272727272727274,
+          "episodes": 180
+        },
+        "updates": 282,
+        "steps_seen": 4359,
+        "loss": 0.3006461388992925
+      },
+      {
+        "epoch": 2,
+        "validation": {
+          "reads": 3.422222222222222,
+          "lookups": 2.3722222222222222,
+          "steps": 6.794444444444444,
+          "cost": 0.10453333333333335,
+          "ndcg": 0.6969061282725266,
+          "recall": 0.6444444444444445,
+          "false_fraction": 0.0,
+          "reward": 1.6115011454339423,
+          "feasible_ndcg": 0.5040282099004982,
+          "any_hit": 0.7545454545454545,
+          "episodes": 180
+        },
+        "updates": 570,
+        "steps_seen": 8787,
+        "loss": 0.20755611326441997
+      },
+      {
+        "epoch": 3,
+        "validation": {
+          "reads": 4.722222222222222,
+          "lookups": 3.4944444444444445,
+          "steps": 9.216666666666667,
+          "cost": 0.1460111111111111,
+          "ndcg": 0.7237123934562365,
+          "recall": 0.675,
+          "false_fraction": 0.0,
+          "reward": 1.638913675801362,
+          "feasible_ndcg": 0.5478930074738415,
+          "any_hit": 0.7727272727272727,
+          "episodes": 180
+        },
+        "updates": 858,
+        "steps_seen": 13379,
+        "loss": 0.1893407498072419
+      },
+      {
+        "epoch": 4,
+        "validation": {
+          "reads": 4.588888888888889,
+          "lookups": 2.911111111111111,
+          "steps": 8.5,
+          "cost": 0.1380111111111111,
+          "ndcg": 0.663363900100825,
+          "recall": 0.6611111111111111,
+          "false_fraction": 0.0,
+          "reward": 1.519272244646095,
+          "feasible_ndcg": 0.44914092743771367,
+          "any_hit": 0.6272727272727273,
+          "episodes": 180
+        },
+        "updates": 1146,
+        "steps_seen": 17914,
+        "loss": 0.1923160457259251
+      },
+      {
+        "epoch": 5,
+        "validation": {
+          "reads": 3.6166666666666667,
+          "lookups": 3.438888888888889,
+          "steps": 8.055555555555555,
+          "cost": 0.11792777777777778,
+          "ndcg": 0.5434255017743768,
+          "recall": 0.5333333333333333,
+          "false_fraction": 0.0,
+          "reward": 1.2355898924376423,
+          "feasible_ndcg": 0.25287809381261656,
+          "any_hit": 0.4727272727272727,
+          "episodes": 180
+        },
+        "updates": 1434,
+        "steps_seen": 22656,
+        "loss": 0.17350845776187876
+      },
+      {
+        "epoch": 6,
+        "validation": {
+          "reads": 5.144444444444445,
+          "lookups": 3.611111111111111,
+          "steps": 9.755555555555556,
+          "cost": 0.1575,
+          "ndcg": 0.6190120603742416,
+          "recall": 0.6111111111111112,
+          "false_fraction": 0.0,
+          "reward": 1.386079676304039,
+          "feasible_ndcg": 0.3765651897033044,
+          "any_hit": 0.6272727272727273,
+          "episodes": 180
+        },
+        "updates": 1722,
+        "steps_seen": 27271,
+        "loss": 0.163025371872613
+      },
+      {
+        "epoch": 7,
+        "validation": {
+          "reads": 4.6722222222222225,
+          "lookups": 3.6555555555555554,
+          "steps": 9.327777777777778,
+          "cost": 0.14604999999999999,
+          "ndcg": 0.512822737441682,
+          "recall": 0.5388888888888889,
+          "false_fraction": 0.0,
+          "reward": 1.1490399193278085,
+          "feasible_ndcg": 0.20280084308638874,
+          "any_hit": 0.44545454545454544,
+          "episodes": 180
+        },
+        "updates": 2010,
+        "steps_seen": 32177,
+        "loss": 0.1563123242619137
+      },
+      {
+        "epoch": 8,
+        "validation": {
+          "reads": 3.5833333333333335,
+          "lookups": 3.2888888888888888,
+          "steps": 7.872222222222222,
+          "cost": 0.11589444444444442,
+          "ndcg": 0.6945537521575997,
+          "recall": 0.725,
+          "false_fraction": 0.0,
+          "reward": 1.635713059870755,
+          "feasible_ndcg": 0.5001788671669813,
+          "any_hit": 0.9727272727272728,
+          "episodes": 180
+        },
+        "updates": 2298,
+        "steps_seen": 36934,
+        "loss": 0.1390984601392928
+      },
+      {
+        "epoch": 9,
+        "validation": {
+          "reads": 3.6777777777777776,
+          "lookups": 3.6333333333333333,
+          "steps": 8.311111111111112,
+          "cost": 0.1210111111111111,
+          "ndcg": 0.6813447052562646,
+          "recall": 0.6388888888888888,
+          "false_fraction": 0.0,
+          "reward": 1.5611227438458628,
+          "feasible_ndcg": 0.47856406314661476,
+          "any_hit": 0.6545454545454545,
+          "episodes": 180
+        },
+        "updates": 2586,
+        "steps_seen": 41729,
+        "loss": 0.13503068037486324
+      },
+      {
+        "epoch": 10,
+        "validation": {
+          "reads": 3.3444444444444446,
+          "lookups": 2.638888888888889,
+          "steps": 6.983333333333333,
+          "cost": 0.10472222222222222,
+          "ndcg": 0.6603128157119261,
+          "recall": 0.6305555555555555,
+          "false_fraction": 0.0,
+          "reward": 1.5311811869794079,
+          "feasible_ndcg": 0.44414824389224283,
+          "any_hit": 0.7272727272727273,
+          "episodes": 180
+        },
+        "updates": 2874,
+        "steps_seen": 46364,
+        "loss": 0.12804164201952517
+      }
+    ]
+  },
+  "runs/raw_agent_v6/attention/seed19": {
+    "status": "pilot/interrupted, not a completed final experiment",
+    "epochs_completed": 3,
+    "history": [
+      {
+        "epoch": 0,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 0.0,
+          "steps": 2.0,
+          "cost": 0.024999999999999994,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9472222222222219,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 0,
+        "steps_seen": 0,
+        "loss": null
+      },
+      {
+        "epoch": 1,
+        "validation": {
+          "reads": 3.433333333333333,
+          "lookups": 2.7222222222222223,
+          "steps": 7.155555555555556,
+          "cost": 0.1076111111111111,
+          "ndcg": 0.5191073186204044,
+          "recall": 0.4888888888888889,
+          "false_fraction": 0.044444444444444446,
+          "reward": 1.041714637240809,
+          "feasible_ndcg": 0.285811975924298,
+          "any_hit": 0.43636363636363634,
+          "episodes": 180
+        },
+        "updates": 284,
+        "steps_seen": 4318,
+        "loss": 0.2903217471034174
+      },
+      {
+        "epoch": 2,
+        "validation": {
+          "reads": 3.6444444444444444,
+          "lookups": 2.9611111111111112,
+          "steps": 7.605555555555555,
+          "cost": 0.11480000000000001,
+          "ndcg": 0.5100493686199283,
+          "recall": 0.49166666666666664,
+          "false_fraction": 0.0,
+          "reward": 1.15113207057319,
+          "feasible_ndcg": 0.19826260319624636,
+          "any_hit": 0.2909090909090909,
+          "episodes": 180
+        },
+        "updates": 572,
+        "steps_seen": 8952,
+        "loss": 0.12914904697229052
+      },
+      {
+        "epoch": 3,
+        "validation": {
+          "reads": 5.722222222222222,
+          "lookups": 4.905555555555556,
+          "steps": 11.627777777777778,
+          "cost": 0.18229999999999996,
+          "ndcg": 0.5510467194280485,
+          "recall": 0.5416666666666666,
+          "false_fraction": 0.1111111111111111,
+          "reward": 0.8572934388560968,
+          "feasible_ndcg": 0.4471673590640793,
+          "any_hit": 0.6545454545454545,
+          "episodes": 180
+        },
+        "updates": 860,
+        "steps_seen": 13874,
+        "loss": 0.12452992578295784
+      }
+    ]
+  },
+  "runs/raw_agent_v6/attention/seed37": {
+    "status": "pilot/interrupted, not a completed final experiment",
+    "epochs_completed": 3,
+    "history": [
+      {
+        "epoch": 0,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 2.5,
+          "steps": 4.5,
+          "cost": 0.045000000000000005,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9272222222222221,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 0,
+        "steps_seen": 0,
+        "loss": null
+      },
+      {
+        "epoch": 1,
+        "validation": {
+          "reads": 4.472222222222222,
+          "lookups": 2.4555555555555557,
+          "steps": 7.927777777777778,
+          "cost": 0.13145,
+          "ndcg": 0.536310119597166,
+          "recall": 0.5333333333333333,
+          "false_fraction": 0.17222222222222222,
+          "reward": 0.6911702391943322,
+          "feasible_ndcg": 0.36850746843172627,
+          "any_hit": 0.4727272727272727,
+          "episodes": 180
+        },
+        "updates": 284,
+        "steps_seen": 4420,
+        "loss": 0.3063262104988098
+      },
+      {
+        "epoch": 2,
+        "validation": {
+          "reads": 5.383333333333334,
+          "lookups": 2.966666666666667,
+          "steps": 9.35,
+          "cost": 0.15831666666666663,
+          "ndcg": 0.6610517952818395,
+          "recall": 0.6583333333333333,
+          "false_fraction": 0.11666666666666667,
+          "reward": 1.1429535905636792,
+          "feasible_ndcg": 0.572630210461192,
+          "any_hit": 0.8090909090909091,
+          "episodes": 180
+        },
+        "updates": 572,
+        "steps_seen": 9187,
+        "loss": 0.14548626941783974
+      },
+      {
+        "epoch": 3,
+        "validation": {
+          "reads": 5.788888888888889,
+          "lookups": 3.922222222222222,
+          "steps": 10.71111111111111,
+          "cost": 0.17609999999999995,
+          "ndcg": 0.5298761954814536,
+          "recall": 0.6,
+          "false_fraction": 0.1,
+          "reward": 0.8836523909629072,
+          "feasible_ndcg": 0.3943428653332878,
+          "any_hit": 0.7454545454545455,
+          "episodes": 180
+        },
+        "updates": 860,
+        "steps_seen": 13889,
+        "loss": 0.12627357025889474
+      }
+    ]
+  },
+  "runs/raw_agent_v6/attention/seed7": {
+    "status": "pilot/interrupted, not a completed final experiment",
+    "epochs_completed": 3,
+    "history": [
+      {
+        "epoch": 0,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 1.2222222222222223,
+          "steps": 3.2222222222222223,
+          "cost": 0.03477777777777779,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9374444444444442,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 0,
+        "steps_seen": 0,
+        "loss": null
+      },
+      {
+        "epoch": 1,
+        "validation": {
+          "reads": 3.2,
+          "lookups": 1.4277777777777778,
+          "steps": 5.627777777777778,
+          "cost": 0.09142222222222224,
+          "ndcg": 0.5280856713403401,
+          "recall": 0.5,
+          "false_fraction": 0.0,
+          "reward": 1.214749120458458,
+          "feasible_ndcg": 0.2277765531023747,
+          "any_hit": 0.32727272727272727,
+          "episodes": 180
+        },
+        "updates": 284,
+        "steps_seen": 4607,
+        "loss": 0.2834332970456338
+      },
+      {
+        "epoch": 2,
+        "validation": {
+          "reads": 4.138888888888889,
+          "lookups": 3.188888888888889,
+          "steps": 8.327777777777778,
+          "cost": 0.12898333333333334,
+          "ndcg": 0.4846059885733071,
+          "recall": 0.5194444444444445,
+          "false_fraction": 0.0,
+          "reward": 1.099950866035503,
+          "feasible_ndcg": 0.1566279813017752,
+          "any_hit": 0.3,
+          "episodes": 180
+        },
+        "updates": 572,
+        "steps_seen": 9225,
+        "loss": 0.12495208757981244
+      },
+      {
+        "epoch": 3,
+        "validation": {
+          "reads": 5.627777777777778,
+          "lookups": 5.25,
+          "steps": 11.877777777777778,
+          "cost": 0.18269444444444446,
+          "ndcg": 0.6023212796413573,
+          "recall": 0.6527777777777778,
+          "false_fraction": 0.0,
+          "reward": 1.348337003727159,
+          "feasible_ndcg": 0.3492530030494936,
+          "any_hit": 0.5818181818181818,
+          "episodes": 180
+        },
+        "updates": 860,
+        "steps_seen": 14302,
+        "loss": 0.11220489390608337
+      }
+    ]
+  },
+  "runs/raw_agent_v6/pooling/seed19": {
+    "status": "pilot/interrupted, not a completed final experiment",
+    "epochs_completed": 3,
+    "history": [
+      {
+        "epoch": 0,
+        "validation": {
+          "reads": 1.7777777777777777,
+          "lookups": 0.0,
+          "steps": 2.7777777777777777,
+          "cost": 0.04444444444444444,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9277777777777778,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 0,
+        "steps_seen": 0,
+        "loss": null
+      },
+      {
+        "epoch": 1,
+        "validation": {
+          "reads": 4.633333333333334,
+          "lookups": 3.3055555555555554,
+          "steps": 8.938888888888888,
+          "cost": 0.14227777777777778,
+          "ndcg": 0.5868556953711478,
+          "recall": 0.5444444444444444,
+          "false_fraction": 0.11388888888888889,
+          "reward": 0.9619891685200732,
+          "feasible_ndcg": 0.4512184106073327,
+          "any_hit": 0.6,
+          "episodes": 180
+        },
+        "updates": 284,
+        "steps_seen": 4606,
+        "loss": 0.24464050378702895
+      },
+      {
+        "epoch": 2,
+        "validation": {
+          "reads": 4.088888888888889,
+          "lookups": 4.483333333333333,
+          "steps": 9.572222222222223,
+          "cost": 0.13808888888888887,
+          "ndcg": 0.6638695962235082,
+          "recall": 0.6805555555555556,
+          "false_fraction": 0.07777777777777778,
+          "reward": 1.2965947480025721,
+          "feasible_ndcg": 0.5772411574566498,
+          "any_hit": 0.9,
+          "episodes": 180
+        },
+        "updates": 572,
+        "steps_seen": 9200,
+        "loss": 0.1301640259205467
+      },
+      {
+        "epoch": 3,
+        "validation": {
+          "reads": 5.683333333333334,
+          "lookups": 4.611111111111111,
+          "steps": 11.294444444444444,
+          "cost": 0.17897222222222217,
+          "ndcg": 0.6728187574432092,
+          "recall": 0.7277777777777777,
+          "false_fraction": 0.09444444444444444,
+          "reward": 1.2472208482197518,
+          "feasible_ndcg": 0.6191579667252515,
+          "any_hit": 0.8636363636363636,
+          "episodes": 180
+        },
+        "updates": 860,
+        "steps_seen": 13995,
+        "loss": 0.12989545742877656
+      }
+    ]
+  },
+  "runs/raw_agent_v6/pooling/seed37": {
+    "status": "pilot/interrupted, not a completed final experiment",
+    "epochs_completed": 3,
+    "history": [
+      {
+        "epoch": 0,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 2.011111111111111,
+          "steps": 4.011111111111111,
+          "cost": 0.04108888888888888,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9311333333333334,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 0,
+        "steps_seen": 0,
+        "loss": null
+      },
+      {
+        "epoch": 1,
+        "validation": {
+          "reads": 1.4944444444444445,
+          "lookups": 2.8944444444444444,
+          "steps": 5.388888888888889,
+          "cost": 0.06051666666666667,
+          "ndcg": 0.5131360098140957,
+          "recall": 0.4861111111111111,
+          "false_fraction": 0.0,
+          "reward": 1.2088109085170802,
+          "feasible_ndcg": 0.2033134706048838,
+          "any_hit": 0.2636363636363636,
+          "episodes": 180
+        },
+        "updates": 284,
+        "steps_seen": 4469,
+        "loss": 0.26402248021110264
+      },
+      {
+        "epoch": 2,
+        "validation": {
+          "reads": 2.1333333333333333,
+          "lookups": 2.1944444444444446,
+          "steps": 5.3277777777777775,
+          "cost": 0.0708888888888889,
+          "ndcg": 0.6691697147734402,
+          "recall": 0.6138888888888889,
+          "false_fraction": 0.0,
+          "reward": 1.574394985102436,
+          "feasible_ndcg": 0.4586413514474476,
+          "any_hit": 0.6636363636363637,
+          "episodes": 180
+        },
+        "updates": 572,
+        "steps_seen": 9070,
+        "loss": 0.1207537257578224
+      },
+      {
+        "epoch": 3,
+        "validation": {
+          "reads": 4.5777777777777775,
+          "lookups": 3.9,
+          "steps": 9.477777777777778,
+          "cost": 0.14564444444444444,
+          "ndcg": 0.701079280145341,
+          "recall": 0.6861111111111111,
+          "false_fraction": 0.0,
+          "reward": 1.5995696714017933,
+          "feasible_ndcg": 0.5108570038741946,
+          "any_hit": 0.6727272727272727,
+          "episodes": 180
+        },
+        "updates": 860,
+        "steps_seen": 13640,
+        "loss": 0.11397466069320217
+      }
+    ]
+  },
+  "runs/raw_agent_v6/pooling/seed7": {
+    "status": "pilot/interrupted, not a completed final experiment",
+    "epochs_completed": 3,
+    "history": [
+      {
+        "epoch": 0,
+        "validation": {
+          "reads": 1.0,
+          "lookups": 0.0,
+          "steps": 2.0,
+          "cost": 0.024999999999999994,
+          "ndcg": 0.3888888888888889,
+          "recall": 0.3888888888888889,
+          "false_fraction": 0.0,
+          "reward": 0.9472222222222219,
+          "feasible_ndcg": 0.0,
+          "any_hit": 0.0,
+          "episodes": 180
+        },
+        "updates": 0,
+        "steps_seen": 0,
+        "loss": null
+      },
+      {
+        "epoch": 1,
+        "validation": {
+          "reads": 4.0,
+          "lookups": 2.6944444444444446,
+          "steps": 7.694444444444445,
+          "cost": 0.12155555555555556,
+          "ndcg": 0.6330847046469645,
+          "recall": 0.6388888888888888,
+          "false_fraction": 0.0,
+          "reward": 1.4640582981828179,
+          "feasible_ndcg": 0.3995931530586693,
+          "any_hit": 0.5181818181818182,
+          "episodes": 180
+        },
+        "updates": 282,
+        "steps_seen": 4380,
+        "loss": 0.24062194569525144
+      },
+      {
+        "epoch": 2,
+        "validation": {
+          "reads": 4.0777777777777775,
+          "lookups": 3.138888888888889,
+          "steps": 8.216666666666667,
+          "cost": 0.12705555555555553,
+          "ndcg": 0.5571825543884292,
+          "recall": 0.5277777777777778,
+          "false_fraction": 0.0,
+          "reward": 1.2511984421101918,
+          "feasible_ndcg": 0.2753896344537931,
+          "any_hit": 0.45454545454545453,
+          "episodes": 180
+        },
+        "updates": 570,
+        "steps_seen": 8968,
+        "loss": 0.14437206350784335
+      },
+      {
+        "epoch": 3,
+        "validation": {
+          "reads": 4.527777777777778,
+          "lookups": 3.35,
+          "steps": 8.877777777777778,
+          "cost": 0.13999444444444442,
+          "ndcg": 0.5727536216579743,
+          "recall": 0.5416666666666666,
+          "false_fraction": 0.0,
+          "reward": 1.2763461322048377,
+          "feasible_ndcg": 0.3008695627130489,
+          "any_hit": 0.39090909090909093,
+          "episodes": 180
+        },
+        "updates": 858,
+        "steps_seen": 13792,
+        "loss": 0.1283957158965576
+      }
+    ]
+  }
+}

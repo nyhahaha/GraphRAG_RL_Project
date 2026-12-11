@@ -1,0 +1,36 @@
+{
+  "seed": 7,
+  "selected_epoch": 20,
+  "stop_margin": 0.08,
+  "updates": 7652,
+  "episodes_seen": 3840,
+  "transitions_seen": 32891,
+  "parameter_l2": 13.869179725646973,
+  "parameters": 41218,
+  "validation": {
+    "ndcg": 0.9893577301495485,
+    "recall": 0.975,
+    "false_fraction": 0.0,
+    "reward": 2.3076487936324304,
+    "outputs": 1.6166666666666667,
+    "reads": 4.966666666666667,
+    "lookups": 4.3,
+    "steps": 10.266666666666667,
+    "chars": 262.6166666666667,
+    "cost": 0.1585666666666667,
+    "episodes": 60,
+    "feasible_episodes": 50,
+    "feasible_ndcg": 0.9872292761794583,
+    "any_hit": 1.0
+  },
+  "seconds": 175.0949674,
+  "schema": {
+    "keys": [
+      "material",
+      "strength",
+      "temperature"
+    ],
+    "candidates": 4,
+    "rich": true
+  }
+}

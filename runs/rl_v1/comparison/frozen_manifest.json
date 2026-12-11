@@ -1,0 +1,778 @@
+{
+  "protocol": {
+    "training_requests": 192,
+    "validation_requests": 60,
+    "public_test_requests": 120,
+    "fresh_test": {
+      "generator": "fvgraph.dataset.synthetic",
+      "offset": 9100002026,
+      "count": 600,
+      "families": [
+        "bridge",
+        "conflict",
+        "duplicate",
+        "scope",
+        "units",
+        "infeasible"
+      ]
+    },
+    "seeds": [
+      7,
+      19,
+      37
+    ],
+    "epochs": 20,
+    "selection": "validation only, quality before cost; all checkpoints frozen before tests",
+    "inference_budget": "configs/public.json",
+    "note": "fresh holdout tests same generator, not domain generalization; branching method has extra training interactions"
+  },
+  "selected_algorithm": "doubleq_base",
+  "recommended_seed": 19,
+  "validation": {
+    "original": {
+      "false_fraction": 0.0,
+      "feasible_ndcg": 0.9242971473743712,
+      "recall": 0.8972222222222221,
+      "cost": 0.17362777777777774
+    },
+    "ppo": {
+      "false_fraction": 0.0,
+      "feasible_ndcg": 0.9057261765463124,
+      "recall": 0.8722222222222222,
+      "cost": 0.17368888888888886
+    },
+    "doubleq": {
+      "false_fraction": 0.0,
+      "feasible_ndcg": 0.9739145171180001,
+      "recall": 0.9638888888888889,
+      "cost": 0.15571111111111113
+    },
+    "rollout": {
+      "false_fraction": 0.0,
+      "feasible_ndcg": 0.9066273060359258,
+      "recall": 0.8694444444444445,
+      "cost": 0.17580555555555555
+    },
+    "doubleq_base": {
+      "false_fraction": 0.0,
+      "feasible_ndcg": 0.997420981285103,
+      "recall": 0.9972222222222222,
+      "cost": 0.15099444444444443
+    }
+  },
+  "checkpoints": {
+    "original_seed7": {
+      "path": "runs/rl_v1/original/seed7/value.pt",
+      "sha256": "2e739fcad27b27e6c9b0cbb203f0d575c010e2c63539a993c1046d7b1686db91"
+    },
+    "original_seed19": {
+      "path": "runs/rl_v1/original/seed19/value.pt",
+      "sha256": "7ce6b5503ea3199e88f3ca2372cfe371a082123347b287c6dc97ac37378a67af"
+    },
+    "original_seed37": {
+      "path": "runs/rl_v1/original/seed37/value.pt",
+      "sha256": "e57dc13ab54f61d2df67695c75b51add695b49b624d6da3c555d78849f855df3"
+    },
+    "ppo_seed7": {
+      "path": "runs/rl_v1/ppo/seed7/value.pt",
+      "sha256": "b1cf7d9b3802ba386a44c77b76a11220e74069fa7891689eab91f5d9e0a78346"
+    },
+    "ppo_seed19": {
+      "path": "runs/rl_v1/ppo/seed19/value.pt",
+      "sha256": "db0fbf0c5026632252cb44023f86688af64ff151fa71b33d0755b549d3117b05"
+    },
+    "ppo_seed37": {
+      "path": "runs/rl_v1/ppo/seed37/value.pt",
+      "sha256": "926fc3f6d13bc2cac475c1e0d1eeec54372d146f496ae7eb395f2c60ae9631a1"
+    },
+    "doubleq_seed7": {
+      "path": "runs/rl_v1/doubleq/seed7/value.pt",
+      "sha256": "904c5a31b020519a385e171a38b55ad6ec593b8345547eced7733c6d934ce4d5"
+    },
+    "doubleq_seed19": {
+      "path": "runs/rl_v1/doubleq/seed19/value.pt",
+      "sha256": "892467815f38c8435966734ee9f23bec3c8d38ef78675335a65ea075e796b946"
+    },
+    "doubleq_seed37": {
+      "path": "runs/rl_v1/doubleq/seed37/value.pt",
+      "sha256": "56514b267bd4dd39301e979a7b60ed03bcd142271bf31787645a5d1c4a9b5024"
+    },
+    "rollout_seed7": {
+      "path": "runs/rl_v1/rollout/seed7/value.pt",
+      "sha256": "00d942471c36c1cd42d127fc05717a3c4cb00a6fa70af4a2199ea1eb422394a4"
+    },
+    "rollout_seed19": {
+      "path": "runs/rl_v1/rollout/seed19/value.pt",
+      "sha256": "e192b15f66500f27b9f8b3d4938740c5f59855fdc16c74fec27b170bdc90a7ae"
+    },
+    "rollout_seed37": {
+      "path": "runs/rl_v1/rollout/seed37/value.pt",
+      "sha256": "bd432af3ab7a77a64316289df5b3fe06e642e8403adcb713c343125e4b3c5305"
+    },
+    "ppo_base_seed7": {
+      "path": "runs/rl_v1/ppo_base/seed7/value.pt",
+      "sha256": "8b8af9a572df5a07f3d85ef63597eaee4d2642449c6a1ada1edff68633f2763b"
+    },
+    "doubleq_base_seed7": {
+      "path": "runs/rl_v1/doubleq_base/seed7/value.pt",
+      "sha256": "ace817ccf3622f8fdd3d7e2a485532159dc3d89791d904a2c4f09d0bfd5564a7"
+    },
+    "doubleq_base_seed19": {
+      "path": "runs/rl_v1/doubleq_base/seed19/value.pt",
+      "sha256": "d01973f9deedc8a5c65b6e260ad32335891dc957c05dceddb623b51ff9d797d4"
+    },
+    "doubleq_base_seed37": {
+      "path": "runs/rl_v1/doubleq_base/seed37/value.pt",
+      "sha256": "5aba80af5e07f35ddf1dcd9b864d8f83d203eb5d05b7e27b3c43c6a7e871b73a"
+    },
+    "doubleq_no_feedback_seed7": {
+      "path": "runs/rl_v1/doubleq_no_feedback/seed7/value.pt",
+      "sha256": "d6de885a996813e2fb14697087d4e98dc52f6556619af1e2b7bad29ffa680280"
+    },
+    "doubleq_base_no_feedback_seed7": {
+      "path": "runs/rl_v1/doubleq_base_no_feedback/seed7/value.pt",
+      "sha256": "a639ed77d0c936ddbf46c19002aa66bc419cf9cffd92e25e8ca8d58a3642beb6"
+    },
+    "historical_seed7": {
+      "path": "checkpoints/seed7/value.pt",
+      "sha256": "835e8aed8e65a86cf235462164392a70273e864090b9bdc3da999249cb89babc"
+    },
+    "historical_seed19": {
+      "path": "checkpoints/seed19/value.pt",
+      "sha256": "30f6a925c5716b5648fe85fceb89968064da17403bf1f9f1a4e0b9cbbfc1bb60"
+    },
+    "historical_seed37": {
+      "path": "checkpoints/seed37/value.pt",
+      "sha256": "4880752e5daadbea23a82c6da4cb6eaf3177bc942489056b6ac348e529324dc2"
+    }
+  },
+  "selection": {
+    "original_seed7": {
+      "seed": 7,
+      "selected_epoch": 11,
+      "stop_margin": 0.03,
+      "updates": 640,
+      "parameter_l2": 2.325544834136963,
+      "validation": {
+        "ndcg": 0.9729152132915801,
+        "recall": 0.95,
+        "false_fraction": 0.0,
+        "reward": 2.247147093249827,
+        "outputs": 1.5666666666666667,
+        "reads": 5.683333333333334,
+        "lookups": 3.95,
+        "steps": 10.633333333333333,
+        "chars": 299.48333333333335,
+        "cost": 0.1736833333333333,
+        "episodes": 60,
+        "feasible_episodes": 50,
+        "feasible_ndcg": 0.967498255949896,
+        "any_hit": 1.0
+      }
+    },
+    "original_seed19": {
+      "seed": 19,
+      "selected_epoch": 1,
+      "stop_margin": 0.0,
+      "updates": 640,
+      "parameter_l2": 1.0318193435668945,
+      "validation": {
+        "ndcg": 0.9206875392139159,
+        "recall": 0.875,
+        "false_fraction": 0.0,
+        "reward": 2.1052750784278316,
+        "outputs": 1.4166666666666667,
+        "reads": 6.0,
+        "lookups": 2.95,
+        "steps": 9.95,
+        "chars": 352.95,
+        "cost": 0.17359999999999995,
+        "episodes": 60,
+        "feasible_episodes": 50,
+        "feasible_ndcg": 0.9048250470566992,
+        "any_hit": 1.0
+      }
+    },
+    "original_seed37": {
+      "seed": 37,
+      "selected_epoch": 1,
+      "stop_margin": 0.0,
+      "updates": 640,
+      "parameter_l2": 0.8657814264297485,
+      "validation": {
+        "ndcg": 0.9171401159304323,
+        "recall": 0.8666666666666667,
+        "false_fraction": 0.0,
+        "reward": 2.0940135651941976,
+        "outputs": 1.4,
+        "reads": 6.0,
+        "lookups": 2.95,
+        "steps": 9.95,
+        "chars": 351.0,
+        "cost": 0.17359999999999995,
+        "episodes": 60,
+        "feasible_episodes": 50,
+        "feasible_ndcg": 0.9005681391165186,
+        "any_hit": 1.0
+      }
+    },
+    "ppo_seed7": {
+      "seed": 7,
+      "selected_epoch": 1,
+      "updates": 1280,
+      "episodes_seen": 3840,
+      "parameter_l2": 1.5124115943908691,
+      "validation": {
+        "ndcg": 0.9371300560718845,
+        "recall": 0.9,
+        "false_fraction": 0.0,
+        "reward": 2.1506601121437687,
+        "outputs": 1.4666666666666666,
+        "reads": 6.0,
+        "lookups": 2.95,
+        "steps": 9.95,
+        "chars": 354.6,
+        "cost": 0.17359999999999995,
+        "episodes": 60,
+        "feasible_episodes": 50,
+        "feasible_ndcg": 0.9245560672862614,
+        "any_hit": 1.0
+      },
+      "seconds": 52.2861638,
+      "parameters": 53378,
+      "schema": {
+        "keys": [
+          "material",
+          "strength",
+          "temperature"
+        ],
+        "candidates": 4,
+        "rich": true
+      }
+    },
+    "ppo_seed19": {
+      "seed": 19,
+      "selected_epoch": 1,
+      "updates": 1280,
+      "episodes_seen": 3840,
+      "parameter_l2": 1.5682913064956665,
+      "validation": {
+        "ndcg": 0.9135926926469484,
+        "recall": 0.8583333333333333,
+        "false_fraction": 0.0,
+        "reward": 2.0828853852938964,
+        "outputs": 1.3833333333333333,
+        "reads": 6.0,
+        "lookups": 2.933333333333333,
+        "steps": 9.933333333333334,
+        "chars": 350.5,
+        "cost": 0.17346666666666663,
+        "episodes": 60,
+        "feasible_episodes": 50,
+        "feasible_ndcg": 0.8963112311763379,
+        "any_hit": 1.0
+      },
+      "seconds": 67.18693499999999,
+      "parameters": 53378,
+      "schema": {
+        "keys": [
+          "material",
+          "strength",
+          "temperature"
+        ],
+        "candidates": 4,
+        "rich": true
+      }
+    },
+    "ppo_seed37": {
+      "seed": 37,
+      "selected_epoch": 1,
+      "updates": 1280,
+      "episodes_seen": 3840,
+      "parameter_l2": 1.661989688873291,
+      "validation": {
+        "ndcg": 0.9135926926469484,
+        "recall": 0.8583333333333333,
+        "false_fraction": 0.0,
+        "reward": 2.082352051960563,
+        "outputs": 1.3833333333333333,
+        "reads": 6.0,
+        "lookups": 3.0,
+        "steps": 10.0,
+        "chars": 343.8,
+        "cost": 0.17399999999999996,
+        "episodes": 60,
+        "feasible_episodes": 50,
+        "feasible_ndcg": 0.8963112311763379,
+        "any_hit": 1.0
+      },
+      "seconds": 66.8759082,
+      "parameters": 53378,
+      "schema": {
+        "keys": [
+          "material",
+          "strength",
+          "temperature"
+        ],
+        "candidates": 4,
+        "rich": true
+      }
+    },
+    "doubleq_seed7": {
+      "seed": 7,
+      "selected_epoch": 20,
+      "stop_margin": 0.08,
+      "updates": 7652,
+      "episodes_seen": 3840,
+      "transitions_seen": 32891,
+      "parameter_l2": 13.869179725646973,
+      "parameters": 41218,
+      "validation": {
+        "ndcg": 0.9893577301495485,
+        "recall": 0.975,
+        "false_fraction": 0.0,
+        "reward": 2.3076487936324304,
+        "outputs": 1.6166666666666667,
+        "reads": 4.966666666666667,
+        "lookups": 4.3,
+        "steps": 10.266666666666667,
+        "chars": 262.6166666666667,
+        "cost": 0.1585666666666667,
+        "episodes": 60,
+        "feasible_episodes": 50,
+        "feasible_ndcg": 0.9872292761794583,
+        "any_hit": 1.0
+      },
+      "seconds": 175.0949674,
+      "schema": {
+        "keys": [
+          "material",
+          "strength",
+          "temperature"
+        ],
+        "candidates": 4,
+        "rich": true
+      }
+    },
+    "doubleq_seed19": {
+      "seed": 19,
+      "selected_epoch": 15,
+      "stop_margin": 0.08,
+      "updates": 7648,
+      "episodes_seen": 3840,
+      "transitions_seen": 32800,
+      "parameter_l2": 13.262703895568848,
+      "parameters": 41218,
+      "validation": {
+        "ndcg": 0.9718660495741465,
+        "recall": 0.9583333333333334,
+        "false_fraction": 0.0,
+        "reward": 2.2704654324816267,
+        "outputs": 1.5833333333333333,
+        "reads": 5.1,
+        "lookups": 3.1166666666666667,
+        "steps": 9.216666666666667,
+        "chars": 280.9,
+        "cost": 0.15243333333333334,
+        "episodes": 60,
+        "feasible_episodes": 50,
+        "feasible_ndcg": 0.9662392594889758,
+        "any_hit": 1.0
+      },
+      "seconds": 190.77715569999998,
+      "schema": {
+        "keys": [
+          "material",
+          "strength",
+          "temperature"
+        ],
+        "candidates": 4,
+        "rich": true
+      }
+    },
+    "doubleq_seed37": {
+      "seed": 37,
+      "selected_epoch": 12,
+      "stop_margin": 0.08,
+      "updates": 7646,
+      "episodes_seen": 3840,
+      "transitions_seen": 33306,
+      "parameter_l2": 12.259920120239258,
+      "parameters": 41218,
+      "validation": {
+        "ndcg": 0.9735625130713054,
+        "recall": 0.9583333333333334,
+        "false_fraction": 0.0,
+        "reward": 2.2701583594759445,
+        "outputs": 1.5833333333333333,
+        "reads": 4.933333333333334,
+        "lookups": 4.1,
+        "steps": 10.033333333333333,
+        "chars": 261.6333333333333,
+        "cost": 0.15613333333333335,
+        "episodes": 60,
+        "feasible_episodes": 50,
+        "feasible_ndcg": 0.9682750156855664,
+        "any_hit": 1.0
+      },
+      "seconds": 190.081613,
+      "schema": {
+        "keys": [
+          "material",
+          "strength",
+          "temperature"
+        ],
+        "candidates": 4,
+        "rich": true
+      }
+    },
+    "rollout_seed7": {
+      "seed": 7,
+      "selected_epoch": 4,
+      "stop_margin": 0.08,
+      "updates": 1280,
+      "episodes_seen": 3840,
+      "interactions": 254506,
+      "suffixes": 31588,
+      "parameter_l2": 4.5484700202941895,
+      "parameters": 20609,
+      "validation": {
+        "ndcg": 0.9135926926469484,
+        "recall": 0.8583333333333333,
+        "false_fraction": 0.0,
+        "reward": 2.07956871862723,
+        "outputs": 1.3833333333333333,
+        "reads": 5.716666666666667,
+        "lookups": 4.233333333333333,
+        "steps": 10.95,
+        "chars": 323.81666666666666,
+        "cost": 0.17678333333333335,
+        "episodes": 60,
+        "feasible_episodes": 50,
+        "feasible_ndcg": 0.8963112311763379,
+        "any_hit": 1.0
+      },
+      "seconds": 304.8352511,
+      "schema": {
+        "keys": [
+          "material",
+          "strength",
+          "temperature"
+        ],
+        "candidates": 4,
+        "rich": true
+      }
+    },
+    "rollout_seed19": {
+      "seed": 19,
+      "selected_epoch": 18,
+      "stop_margin": 0.08,
+      "updates": 1280,
+      "episodes_seen": 3840,
+      "interactions": 257941,
+      "suffixes": 31286,
+      "parameter_l2": 6.967535495758057,
+      "parameters": 20609,
+      "validation": {
+        "ndcg": 0.9158455163709818,
+        "recall": 0.85,
+        "false_fraction": 0.0,
+        "reward": 2.0715910327419635,
+        "outputs": 1.3666666666666667,
+        "reads": 5.9,
+        "lookups": 4.7,
+        "steps": 11.6,
+        "chars": 330.4,
+        "cost": 0.1851,
+        "episodes": 60,
+        "feasible_episodes": 50,
+        "feasible_ndcg": 0.8990146196451779,
+        "any_hit": 1.0
+      },
+      "seconds": 297.9145542,
+      "schema": {
+        "keys": [
+          "material",
+          "strength",
+          "temperature"
+        ],
+        "candidates": 4,
+        "rich": true
+      }
+    },
+    "rollout_seed37": {
+      "seed": 37,
+      "selected_epoch": 19,
+      "stop_margin": 0.08,
+      "updates": 1280,
+      "episodes_seen": 3840,
+      "interactions": 248467,
+      "suffixes": 31050,
+      "parameter_l2": 7.241898059844971,
+      "parameters": 20609,
+      "validation": {
+        "ndcg": 0.9371300560718845,
+        "recall": 0.9,
+        "false_fraction": 0.0,
+        "reward": 2.1587267788104354,
+        "outputs": 1.4666666666666666,
+        "reads": 5.266666666666667,
+        "lookups": 4.233333333333333,
+        "steps": 10.5,
+        "chars": 298.76666666666665,
+        "cost": 0.16553333333333334,
+        "episodes": 60,
+        "feasible_episodes": 50,
+        "feasible_ndcg": 0.9245560672862614,
+        "any_hit": 1.0
+      },
+      "seconds": 292.21525130000003,
+      "schema": {
+        "keys": [
+          "material",
+          "strength",
+          "temperature"
+        ],
+        "candidates": 4,
+        "rich": true
+      }
+    },
+    "ppo_base_seed7": {
+      "seed": 7,
+      "selected_epoch": 1,
+      "updates": 1292,
+      "episodes_seen": 3840,
+      "parameter_l2": 1.5382874011993408,
+      "validation": {
+        "ndcg": 0.9171401159304323,
+        "recall": 0.8666666666666667,
+        "false_fraction": 0.0,
+        "reward": 2.0940135651941976,
+        "outputs": 1.4,
+        "reads": 6.0,
+        "lookups": 2.95,
+        "steps": 9.95,
+        "chars": 352.95,
+        "cost": 0.17359999999999995,
+        "episodes": 60,
+        "feasible_episodes": 50,
+        "feasible_ndcg": 0.9005681391165186,
+        "any_hit": 1.0
+      },
+      "seconds": 44.4461268,
+      "parameters": 26114,
+      "schema": {
+        "keys": [
+          "material",
+          "strength",
+          "temperature"
+        ],
+        "candidates": 4,
+        "rich": false
+      }
+    },
+    "doubleq_base_seed7": {
+      "seed": 7,
+      "selected_epoch": 18,
+      "stop_margin": 0.0,
+      "updates": 7648,
+      "episodes_seen": 3840,
+      "transitions_seen": 35130,
+      "parameter_l2": 12.549335479736328,
+      "parameters": 23042,
+      "validation": {
+        "ndcg": 1.0,
+        "recall": 1.0,
+        "false_fraction": 0.0,
+        "reward": 2.3385833333333332,
+        "outputs": 1.6666666666666667,
+        "reads": 4.75,
+        "lookups": 5.333333333333333,
+        "steps": 11.083333333333334,
+        "chars": 242.55,
+        "cost": 0.16141666666666665,
+        "episodes": 60,
+        "feasible_episodes": 50,
+        "feasible_ndcg": 1.0,
+        "any_hit": 1.0
+      },
+      "seconds": 178.8370781,
+      "schema": {
+        "keys": [
+          "material",
+          "strength",
+          "temperature"
+        ],
+        "candidates": 4,
+        "rich": false
+      }
+    },
+    "doubleq_base_seed19": {
+      "seed": 19,
+      "selected_epoch": 14,
+      "stop_margin": 0.08,
+      "updates": 7648,
+      "episodes_seen": 3840,
+      "transitions_seen": 34630,
+      "parameter_l2": 10.672085762023926,
+      "parameters": 23042,
+      "validation": {
+        "ndcg": 1.0,
+        "recall": 1.0,
+        "false_fraction": 0.0,
+        "reward": 2.351916666666667,
+        "outputs": 1.6666666666666667,
+        "reads": 4.75,
+        "lookups": 3.6666666666666665,
+        "steps": 9.416666666666666,
+        "chars": 242.55,
+        "cost": 0.14808333333333337,
+        "episodes": 60,
+        "feasible_episodes": 50,
+        "feasible_ndcg": 1.0,
+        "any_hit": 1.0
+      },
+      "seconds": 166.5560653,
+      "schema": {
+        "keys": [
+          "material",
+          "strength",
+          "temperature"
+        ],
+        "candidates": 4,
+        "rich": false
+      }
+    },
+    "doubleq_base_seed37": {
+      "seed": 37,
+      "selected_epoch": 19,
+      "stop_margin": 0.08,
+      "updates": 7648,
+      "episodes_seen": 3840,
+      "transitions_seen": 31728,
+      "parameter_l2": 13.263444900512695,
+      "parameters": 23042,
+      "validation": {
+        "ndcg": 0.9935524532127576,
+        "recall": 0.9916666666666667,
+        "false_fraction": 0.0,
+        "reward": 2.339454906425515,
+        "outputs": 1.65,
+        "reads": 4.816666666666666,
+        "lookups": 2.8833333333333333,
+        "steps": 8.7,
+        "chars": 245.11666666666667,
+        "cost": 0.14348333333333332,
+        "episodes": 60,
+        "feasible_episodes": 50,
+        "feasible_ndcg": 0.9922629438553092,
+        "any_hit": 1.0
+      },
+      "seconds": 163.44512880000002,
+      "schema": {
+        "keys": [
+          "material",
+          "strength",
+          "temperature"
+        ],
+        "candidates": 4,
+        "rich": false
+      }
+    },
+    "doubleq_no_feedback_seed7": {
+      "seed": 7,
+      "selected_epoch": 0,
+      "stop_margin": 0.0,
+      "updates": 7652,
+      "episodes_seen": 3840,
+      "transitions_seen": 8858,
+      "parameter_l2": 0.0,
+      "parameters": 41218,
+      "validation": {
+        "ndcg": 0.7478206934085492,
+        "recall": 0.7416666666666667,
+        "false_fraction": 0.0,
+        "reward": 1.681941386817098,
+        "outputs": 1.15,
+        "reads": 6.0,
+        "lookups": 4.316666666666666,
+        "steps": 11.316666666666666,
+        "chars": 360.65,
+        "cost": 0.1845333333333333,
+        "episodes": 60,
+        "feasible_episodes": 50,
+        "feasible_ndcg": 0.6973848320902589,
+        "any_hit": 0.96
+      },
+      "seconds": 144.2888653,
+      "schema": {
+        "keys": [
+          "material",
+          "strength",
+          "temperature"
+        ],
+        "candidates": 4,
+        "rich": true
+      }
+    },
+    "doubleq_base_no_feedback_seed7": {
+      "seed": 7,
+      "selected_epoch": 0,
+      "stop_margin": 0.0,
+      "updates": 7648,
+      "episodes_seen": 3840,
+      "transitions_seen": 8836,
+      "parameter_l2": 0.0,
+      "parameters": 23042,
+      "validation": {
+        "ndcg": 0.545583058934618,
+        "recall": 0.5916666666666667,
+        "false_fraction": 0.0,
+        "reward": 1.1957994512025694,
+        "outputs": 0.85,
+        "reads": 6.0,
+        "lookups": 5.15,
+        "steps": 12.15,
+        "chars": 386.0,
+        "cost": 0.19119999999999995,
+        "episodes": 60,
+        "feasible_episodes": 50,
+        "feasible_ndcg": 0.4546996707215416,
+        "any_hit": 0.68
+      },
+      "seconds": 98.9384129,
+      "schema": {
+        "keys": [
+          "material",
+          "strength",
+          "temperature"
+        ],
+        "candidates": 4,
+        "rich": false
+      }
+    }
+  },
+  "planner_sha256": "b95c3b28ed95325a98d1ee6e4383dbf1d711229a1d55fd01c87759a1f5ba22b9",
+  "dataset": {
+    "public.jsonl": "c9065d33eb1fa690b68689e31ec5df97b4db4b3544f39bb2f7e9fd46adcee5cb",
+    "private.jsonl": "eb50229eb18d4c4d4695800b606713fc29635677fafbc76725e620a45ea5dd29"
+  },
+  "source": {
+    "src/fvgraph/advantage.py": "6e11a764b2a42d2cbfcfe15ef8134661aa3b6750cbab4d95bbaa80d5b5c154bf",
+    "src/fvgraph/controller.py": "d6983370ae610975911b39a4fa9f734440b22c2c4f52f2ec83496cf21aa982ee",
+    "src/fvgraph/dataset.py": "d26da307adf3b499268f458ec20fd6be327c3994116e451350301a17032bea1a",
+    "src/fvgraph/environment.py": "73285eb51cd5caf3f9eebcfdba04e54f31cd8b4b4ed6807598c63cbfd75b32c3",
+    "src/fvgraph/evidence.py": "d1cbc481e8af8ac96195b5638e15496e7426a4b0dc186404cfbf26b1295a29f7",
+    "src/fvgraph/experiment.py": "d7b6a8e7388a3ef77f0fd981e601786d97833442e52200265e502693095bccad",
+    "src/fvgraph/infer.py": "446b5c4bd5d3779597b57db4ae5392aa411fb45850fd697546dc72bc66e93922",
+    "src/fvgraph/integration.py": "a01b9aabaf8fa12bf287ab7d754cc7a1ea704129cf30018103fc0c8e0451bcf1",
+    "src/fvgraph/iterate.py": "ce6500c03f1aa1b5d123532da4b7fbb0e39b94026e8d8086648c2658ce388aeb",
+    "src/fvgraph/learning.py": "d27f4d4a34b40b48dd60759265f5591322d57fff46de20a782112c8440fdec89",
+    "src/fvgraph/planning.py": "247df148bd973ad48c312be6d1fe87249c29f00d5d3228bb6a6da4c9f28a7c7e",
+    "src/fvgraph/ppo.py": "1c041631e5b5421647a99c926d0e67d8d6cc5b4ae15930cc33e25009719e47ab",
+    "src/fvgraph/qlearning.py": "7889888e62f248362c32323e7a23e48e8c5c94691c316fa6e1726912a6b0d43f",
+    "src/fvgraph/rollout_value.py": "3070b9feff98daf8ee356126e31a67dd63067ea2ac3ffd88d90a9b20cb0a53f9",
+    "src/fvgraph/verify.py": "edc31bd50468e076847008c548e1ec18164fd8d05dcc9ed286f7cda4d645b255",
+    "src/fvgraph/__init__.py": "3bb689a390ec2fa3e218a63d486be52b4beb5ee7b125f789a72df7a3d2bf7a20"
+  }
+}

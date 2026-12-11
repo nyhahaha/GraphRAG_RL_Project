@@ -1,0 +1,33 @@
+{
+  "version": "FV-Graph-2",
+  "date": "2026-12-08",
+  "source_sync": {
+    "src/fvgraph/__init__.py": "3bb689a390ec2fa3e218a63d486be52b4beb5ee7b125f789a72df7a3d2bf7a20",
+    "src/fvgraph/advantage.py": "6e11a764b2a42d2cbfcfe15ef8134661aa3b6750cbab4d95bbaa80d5b5c154bf",
+    "src/fvgraph/controller.py": "8c4a0e2f3e7a4cf0d9fd696991c0159b6e61c5f552f628dbe6663e44262475c6",
+    "src/fvgraph/dataset.py": "d26da307adf3b499268f458ec20fd6be327c3994116e451350301a17032bea1a",
+    "src/fvgraph/environment.py": "73285eb51cd5caf3f9eebcfdba04e54f31cd8b4b4ed6807598c63cbfd75b32c3",
+    "src/fvgraph/evidence.py": "d1cbc481e8af8ac96195b5638e15496e7426a4b0dc186404cfbf26b1295a29f7",
+    "src/fvgraph/experiment.py": "d7b6a8e7388a3ef77f0fd981e601786d97833442e52200265e502693095bccad",
+    "src/fvgraph/infer.py": "7014391965bccea81431e1a79de5164296f1f67be7de6d62638e01dc0a247634",
+    "src/fvgraph/integration.py": "a01b9aabaf8fa12bf287ab7d754cc7a1ea704129cf30018103fc0c8e0451bcf1",
+    "src/fvgraph/iterate.py": "ce6500c03f1aa1b5d123532da4b7fbb0e39b94026e8d8086648c2658ce388aeb",
+    "src/fvgraph/learning.py": "d3b9c4dcf37ca47104972e362b648c082310ccb58bef04a6e7c698f8d4014cea",
+    "src/fvgraph/verify.py": "edc31bd50468e076847008c548e1ec18164fd8d05dcc9ed286f7cda4d645b255",
+    "src/techmatch_graphrl_a/__init__.py": "30cc1f2e4c5bb705d9ec43938884295cd902b97cd36aae403069cc75a573266d",
+    "src/techmatch_graphrl_a/pilot.py": "1afccfd13d64991c0dc0b2266c068c457b082800d9c7d0516694cd0ec96eea00",
+    "src/techmatch_graphrl_a/search.py": "cd414ebcef1a4b0bb15772379662bb6bd7d41a178a85dceccfa0cf6ad5166cbf"
+  },
+  "data": {
+    "private.jsonl": "eb50229eb18d4c4d4695800b606713fc29635677fafbc76725e620a45ea5dd29",
+    "public.jsonl": "c9065d33eb1fa690b68689e31ec5df97b4db4b3544f39bb2f7e9fd46adcee5cb"
+  },
+  "checkpoints": {
+    "checkpoints/no_feedback/value.pt": "42e3ec86347e40a6384abaca279cba4d2a21561473c0f00257793324575fcf31",
+    "checkpoints/seed19/value.pt": "30f6a925c5716b5648fe85fceb89968064da17403bf1f9f1a4e0b9cbbfc1bb60",
+    "checkpoints/seed37/value.pt": "4880752e5daadbea23a82c6da4cb6eaf3177bc942489056b6ac348e529324dc2",
+    "checkpoints/seed7/value.pt": "835e8aed8e65a86cf235462164392a70273e864090b9bdc3da999249cb89babc"
+  },
+  "published_scope": "Latest code, generated synthetic inputs, small research checkpoints and aggregate reports. Original real-paper corpora, host logs/config and full mixed-input data excluded.",
+  "line_endings": "Tracked text is canonical LF; hashes describe published repository bytes."
+}

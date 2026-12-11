@@ -1,0 +1,27 @@
+{
+  "training_requests": 192,
+  "validation_requests": 60,
+  "public_test_requests": 120,
+  "fresh_test": {
+    "generator": "fvgraph.dataset.synthetic",
+    "offset": 9100002026,
+    "count": 600,
+    "families": [
+      "bridge",
+      "conflict",
+      "duplicate",
+      "scope",
+      "units",
+      "infeasible"
+    ]
+  },
+  "seeds": [
+    7,
+    19,
+    37
+  ],
+  "epochs": 20,
+  "selection": "validation only, quality before cost; all checkpoints frozen before tests",
+  "inference_budget": "configs/public.json",
+  "note": "fresh holdout tests same generator, not domain generalization; branching method has extra training interactions"
+}

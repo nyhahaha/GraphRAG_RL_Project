@@ -1,0 +1,32 @@
+{
+  "seed": 19,
+  "selected_epoch": 20,
+  "margin": 0.08,
+  "validation": {
+    "reads": 4.544444444444444,
+    "lookups": 4.261111111111111,
+    "steps": 9.805555555555555,
+    "cost": 0.1477,
+    "ndcg": 0.7875497465570447,
+    "recall": 0.7805555555555556,
+    "false_fraction": 0.005555555555555556,
+    "reward": 1.8010106042252008,
+    "feasible_ndcg": 0.6614450398206186,
+    "any_hit": 0.7818181818181819,
+    "episodes": 180
+  },
+  "updates": 5756,
+  "steps_seen": 98503,
+  "parameters": 126465,
+  "pretraining_loss": [],
+  "rl_parameter_changes": {
+    "text": 3.160521984100342,
+    "graph": 4.532170295715332,
+    "q": 5.769017696380615
+  },
+  "seconds": 2431.8705779,
+  "pretrain_epochs": 16,
+  "n_step": 1,
+  "mc_weight": 0.0,
+  "warmstart": "runs\\raw_agent_v3\\pooling\\seed19\\agent.pt"
+}

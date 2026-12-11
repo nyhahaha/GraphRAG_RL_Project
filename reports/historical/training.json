@@ -1,0 +1,94 @@
+{
+  "7": {
+    "seed": 7,
+    "selected_epoch": 1,
+    "stop_margin": 0.0,
+    "updates": 760,
+    "parameter_l2": 0.899142861366272,
+    "validation": {
+      "ndcg": 0.8892834299420268,
+      "recall": 0.8472222222222222,
+      "false_fraction": 0.0,
+      "reward": 2.014844637661832,
+      "outputs": 1.1666666666666667,
+      "reads": 6.0,
+      "lookups": 4.666666666666667,
+      "steps": 11.666666666666666,
+      "chars": 1561.3472222222222,
+      "cost": 0.1873333333333333,
+      "episodes": 72,
+      "feasible_episodes": 53,
+      "feasible_ndcg": 0.8495925840721873,
+      "any_hit": 0.9433962264150944
+    }
+  },
+  "19": {
+    "seed": 19,
+    "selected_epoch": 6,
+    "stop_margin": 0.08,
+    "updates": 760,
+    "parameter_l2": 2.1120779514312744,
+    "validation": {
+      "ndcg": 0.9031723188309156,
+      "recall": 0.8611111111111112,
+      "false_fraction": 0.0,
+      "reward": 2.0591085265507205,
+      "outputs": 1.1944444444444444,
+      "reads": 5.902777777777778,
+      "lookups": 3.7777777777777777,
+      "steps": 10.680555555555555,
+      "chars": 1431.7083333333333,
+      "cost": 0.17779166666666663,
+      "episodes": 72,
+      "feasible_episodes": 53,
+      "feasible_ndcg": 0.8684605086004892,
+      "any_hit": 0.9622641509433962
+    }
+  },
+  "37": {
+    "seed": 37,
+    "selected_epoch": 2,
+    "stop_margin": 0.0,
+    "updates": 760,
+    "parameter_l2": 1.1166062355041504,
+    "validation": {
+      "ndcg": 0.8892834299420268,
+      "recall": 0.8472222222222222,
+      "false_fraction": 0.0,
+      "reward": 2.024844637661831,
+      "outputs": 1.1666666666666667,
+      "reads": 6.0,
+      "lookups": 3.4166666666666665,
+      "steps": 10.416666666666666,
+      "chars": 1582.1527777777778,
+      "cost": 0.17733333333333332,
+      "episodes": 72,
+      "feasible_episodes": 53,
+      "feasible_ndcg": 0.8495925840721873,
+      "any_hit": 0.9433962264150944
+    }
+  },
+  "no_feedback": {
+    "seed": 7,
+    "selected_epoch": 2,
+    "stop_margin": 0.0,
+    "updates": 760,
+    "parameter_l2": 0.5289819240570068,
+    "validation": {
+      "ndcg": 0.2638888888888889,
+      "recall": 0.2638888888888889,
+      "false_fraction": 0.0,
+      "reward": 0.6347222222222223,
+      "outputs": 0.0,
+      "reads": 1.0,
+      "lookups": 0.0,
+      "steps": 2.0,
+      "chars": 254.90277777777777,
+      "cost": 0.024999999999999998,
+      "episodes": 72,
+      "feasible_episodes": 53,
+      "feasible_ndcg": 0.0,
+      "any_hit": 0.0
+    }
+  }
+}

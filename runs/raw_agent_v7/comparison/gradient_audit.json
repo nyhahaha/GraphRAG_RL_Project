@@ -1,0 +1,114 @@
+{
+  "attention_seed7": {
+    "pure_td_gradient_norms": {
+      "text": 0.10455123335123062,
+      "graph": 0.8784433603286743,
+      "q": 0.608008086681366,
+      "semantic_evidence": 0.0
+    },
+    "rl_parameter_changes": {
+      "text": 0.7878491878509521,
+      "graph": 1.8191328048706055,
+      "q": 1.8651012182235718
+    },
+    "selected_epoch": 1
+  },
+  "attention_seed19": {
+    "pure_td_gradient_norms": {
+      "text": 0.01697785221040249,
+      "graph": 0.25591304898262024,
+      "q": 0.21919655799865723,
+      "semantic_evidence": 0.0
+    },
+    "rl_parameter_changes": {
+      "text": 3.5650978088378906,
+      "graph": 6.195613384246826,
+      "q": 5.848615646362305
+    },
+    "selected_epoch": 20
+  },
+  "attention_seed37": {
+    "pure_td_gradient_norms": {
+      "text": 0.21430636942386627,
+      "graph": 0.36466339230537415,
+      "q": 0.11127731204032898,
+      "semantic_evidence": 0.0
+    },
+    "rl_parameter_changes": {
+      "text": 1.8206734657287598,
+      "graph": 4.300268173217773,
+      "q": 3.9874818325042725
+    },
+    "selected_epoch": 10
+  },
+  "pooling_seed7": {
+    "pure_td_gradient_norms": {
+      "text": 0.03274643421173096,
+      "graph": 0.27145954966545105,
+      "q": 0.17500822246074677,
+      "semantic_evidence": 0.0
+    },
+    "rl_parameter_changes": {
+      "text": 2.241060733795166,
+      "graph": 4.197253704071045,
+      "q": 4.653897762298584
+    },
+    "selected_epoch": 14
+  },
+  "pooling_seed19": {
+    "pure_td_gradient_norms": {
+      "text": 0.012782357633113861,
+      "graph": 0.23060567677021027,
+      "q": 0.1089571937918663,
+      "semantic_evidence": 0.0
+    },
+    "rl_parameter_changes": {
+      "text": 3.160521984100342,
+      "graph": 4.532170295715332,
+      "q": 5.769017696380615
+    },
+    "selected_epoch": 20
+  },
+  "pooling_seed37": {
+    "pure_td_gradient_norms": {
+      "text": 0.13776803016662598,
+      "graph": 0.6753681898117065,
+      "q": 0.15357227623462677,
+      "semantic_evidence": 0.0
+    },
+    "rl_parameter_changes": {
+      "text": 1.3789920806884766,
+      "graph": 2.7156591415405273,
+      "q": 3.038679599761963
+    },
+    "selected_epoch": 4
+  },
+  "mc_control_seed7": {
+    "pure_td_gradient_norms": {
+      "text": 0.058465927839279175,
+      "graph": 0.4593213200569153,
+      "q": 0.30716672539711,
+      "semantic_evidence": 0.0
+    },
+    "rl_parameter_changes": {
+      "text": 1.6590341329574585,
+      "graph": 3.354461908340454,
+      "q": 3.900174856185913
+    },
+    "selected_epoch": 8
+  },
+  "semantic_refinement": {
+    "pure_td_gradient_norms": {
+      "text": 0.13776803016662598,
+      "graph": 0.6753681898117065,
+      "q": 0.15357227623462677,
+      "semantic_evidence": 0.0
+    },
+    "rl_parameter_changes": {
+      "text": 0.0,
+      "graph": 0.0,
+      "q": 0.0
+    },
+    "selected_epoch": 0
+  }
+}

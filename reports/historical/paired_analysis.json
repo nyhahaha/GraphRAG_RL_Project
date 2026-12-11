@@ -1,0 +1,10 @@
+{
+  "comparator": "constraint_rule",
+  "scope": "synthetic feasible requests, mean over 3 fixed seeds; conditional exploratory bootstrap",
+  "queries": 100,
+  "mean_difference": -0.024764687905413085,
+  "ci95": [
+    -0.041015559930465045,
+    -0.010642269850451407
+  ]
+}

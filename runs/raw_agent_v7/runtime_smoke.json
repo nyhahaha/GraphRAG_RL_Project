@@ -1,0 +1,214 @@
+{
+  "recommendation": [
+    "c82f17fe080"
+  ],
+  "read_sources": [
+    "s82f17fe0810",
+    "s82f17fe0811",
+    "s82f17fe0820",
+    "s82f17fe0821",
+    "s82f17fe0830",
+    "s82f17fe0831"
+  ],
+  "cost": 0.182,
+  "query": "请推荐2个候选，材料为alloy_A，温度不超过180 C，强度不低于500 MPa。请提供独立来源的原文证据。",
+  "answer": "推荐 1: c82f17fe080\n[s82f17fe0810] material: alloy_A ; context: default.\ntemperature: 160 C; context: default.\n[s82f17fe0811] strength: 650 MPa; context: default.",
+  "citations": {
+    "c82f17fe080": [
+      {
+        "source_id": "s82f17fe0810",
+        "group": "s82f17fe0810",
+        "text": "material: alloy_A ; context: default.\ntemperature: 160 C; context: default.\n"
+      },
+      {
+        "source_id": "s82f17fe0811",
+        "group": "s82f17fe0811",
+        "text": "strength: 650 MPa; context: default.\n"
+      }
+    ]
+  },
+  "reads": 6,
+  "lookups": 4,
+  "steps": 11,
+  "chars": 339,
+  "trace": [
+    {
+      "action": "READ:s82f17fe0810",
+      "read_sources": [
+        "s82f17fe0810"
+      ],
+      "revealed": [
+        "s82f17fe0810"
+      ],
+      "recommendation_before": [],
+      "recommendation_after": [],
+      "reads": 1,
+      "lookups": 0,
+      "cost": 0.025
+    },
+    {
+      "action": "SEARCH:strength",
+      "read_sources": [
+        "s82f17fe0810"
+      ],
+      "revealed": [
+        "s82f17fe0801",
+        "s82f17fe0811"
+      ],
+      "recommendation_before": [],
+      "recommendation_after": [],
+      "reads": 1,
+      "lookups": 1,
+      "cost": 0.008
+    },
+    {
+      "action": "SEARCH:topic",
+      "read_sources": [
+        "s82f17fe0810"
+      ],
+      "revealed": [
+        "s82f17fe0820",
+        "s82f17fe0830"
+      ],
+      "recommendation_before": [],
+      "recommendation_after": [],
+      "reads": 1,
+      "lookups": 2,
+      "cost": 0.008
+    },
+    {
+      "action": "SEARCH:topic",
+      "read_sources": [
+        "s82f17fe0810"
+      ],
+      "revealed": [
+        "s82f17fe0821",
+        "s82f17fe0831"
+      ],
+      "recommendation_before": [],
+      "recommendation_after": [],
+      "reads": 1,
+      "lookups": 3,
+      "cost": 0.008
+    },
+    {
+      "action": "READ:s82f17fe0811",
+      "read_sources": [
+        "s82f17fe0810",
+        "s82f17fe0811"
+      ],
+      "revealed": [
+        "s82f17fe0811"
+      ],
+      "recommendation_before": [],
+      "recommendation_after": [],
+      "reads": 2,
+      "lookups": 3,
+      "cost": 0.025
+    },
+    {
+      "action": "READ:s82f17fe0830",
+      "read_sources": [
+        "s82f17fe0810",
+        "s82f17fe0811",
+        "s82f17fe0830"
+      ],
+      "revealed": [
+        "s82f17fe0830"
+      ],
+      "recommendation_before": [],
+      "recommendation_after": [],
+      "reads": 3,
+      "lookups": 3,
+      "cost": 0.025
+    },
+    {
+      "action": "READ:s82f17fe0831",
+      "read_sources": [
+        "s82f17fe0810",
+        "s82f17fe0811",
+        "s82f17fe0830",
+        "s82f17fe0831"
+      ],
+      "revealed": [
+        "s82f17fe0831"
+      ],
+      "recommendation_before": [],
+      "recommendation_after": [],
+      "reads": 4,
+      "lookups": 3,
+      "cost": 0.025
+    },
+    {
+      "action": "EXPAND:bridge:c82f17fe080",
+      "read_sources": [
+        "s82f17fe0810",
+        "s82f17fe0811",
+        "s82f17fe0830",
+        "s82f17fe0831"
+      ],
+      "revealed": [],
+      "recommendation_before": [],
+      "recommendation_after": [],
+      "reads": 4,
+      "lookups": 4,
+      "cost": 0.008
+    },
+    {
+      "action": "READ:s82f17fe0820",
+      "read_sources": [
+        "s82f17fe0810",
+        "s82f17fe0811",
+        "s82f17fe0820",
+        "s82f17fe0830",
+        "s82f17fe0831"
+      ],
+      "revealed": [
+        "s82f17fe0820"
+      ],
+      "recommendation_before": [],
+      "recommendation_after": [],
+      "reads": 5,
+      "lookups": 4,
+      "cost": 0.025
+    },
+    {
+      "action": "READ:s82f17fe0821",
+      "read_sources": [
+        "s82f17fe0810",
+        "s82f17fe0811",
+        "s82f17fe0820",
+        "s82f17fe0821",
+        "s82f17fe0830",
+        "s82f17fe0831"
+      ],
+      "revealed": [
+        "s82f17fe0821"
+      ],
+      "recommendation_before": [],
+      "recommendation_after": [],
+      "reads": 6,
+      "lookups": 4,
+      "cost": 0.025
+    },
+    {
+      "action": "SUBMIT:c82f17fe080",
+      "read_sources": [
+        "s82f17fe0810",
+        "s82f17fe0811",
+        "s82f17fe0820",
+        "s82f17fe0821",
+        "s82f17fe0830",
+        "s82f17fe0831"
+      ],
+      "revealed": [],
+      "recommendation_before": [],
+      "recommendation_after": [
+        "c82f17fe080"
+      ],
+      "reads": 6,
+      "lookups": 4,
+      "cost": 0.0
+    }
+  ]
+}

@@ -1,0 +1,2747 @@
+{
+  "chosen": "pooling",
+  "seed": 19,
+  "deployment": "pooling_seed19",
+  "validation": {
+    "attention": {
+      "reward": 1.4448834563499477,
+      "feasible_ndcg": 0.4518788885287452,
+      "recall": 0.6583333333333333,
+      "false_fraction": 0.018518518518518517,
+      "cost": 0.12176481481481483
+    },
+    "pooling": {
+      "reward": 1.6208463338599106,
+      "feasible_ndcg": 0.6027091216429571,
+      "recall": 0.725925925925926,
+      "false_fraction": 0.02407407407407407,
+      "cost": 0.13616851851851852
+    }
+  },
+  "ensemble_validation": {
+    "reads": 3.7111111111111112,
+    "lookups": 3.0444444444444443,
+    "steps": 7.7555555555555555,
+    "cost": 0.11713333333333335,
+    "ndcg": 0.675394128816575,
+    "recall": 0.6638888888888889,
+    "false_fraction": 0.005555555555555556,
+    "reward": 1.5489327020775945,
+    "feasible_ndcg": 0.47791766533621355,
+    "any_hit": 0.5636363636363636,
+    "episodes": 180,
+    "grounded_precision": 0.9805825242718447,
+    "outputs_per_request": 0.5722222222222222,
+    "abstention_rate": 0.65
+  },
+  "groups": {
+    "attention": [
+      "attention_seed7",
+      "attention_seed19",
+      "attention_seed37"
+    ],
+    "pooling": [
+      "pooling_seed7",
+      "pooling_seed19",
+      "pooling_seed37"
+    ],
+    "mc_control": [
+      "mc_control_seed7"
+    ],
+    "ensemble": [
+      "selected_ensemble"
+    ],
+    "refinement": [
+      "semantic_refinement"
+    ],
+    "pretrained_only": [
+      "pretrained_seed7",
+      "pretrained_seed19",
+      "pretrained_seed37"
+    ],
+    "shuffled_query": [
+      "shuffled_query_seed7",
+      "shuffled_query_seed19",
+      "shuffled_query_seed37"
+    ],
+    "fixed_pairs_same_reader": [
+      "fixed_pairs_seed7",
+      "fixed_pairs_seed19",
+      "fixed_pairs_seed37"
+    ]
+  },
+  "splits": {
+    "original_goal": {
+      "methods": {
+        "attention_seed7": {
+          "metrics": {
+            "reads": 3.2416666666666667,
+            "lookups": 1.225,
+            "steps": 5.466666666666667,
+            "cost": 0.09084166666666668,
+            "ndcg": 0.28945819613397566,
+            "recall": 0.2791666666666667,
+            "false_fraction": 0.0,
+            "reward": 0.627658058934618,
+            "feasible_ndcg": 0.14734983536077081,
+            "any_hit": 0.18,
+            "episodes": 120,
+            "grounded_precision": 1.0,
+            "outputs_per_request": 0.225,
+            "abstention_rate": 0.85
+          },
+          "seconds": 0.37064119999999967
+        },
+        "attention_seed19": {
+          "metrics": {
+            "reads": 3.4166666666666665,
+            "lookups": 3.1666666666666665,
+            "steps": 7.583333333333333,
+            "cost": 0.11074999999999999,
+            "ndcg": 0.38933741001949246,
+            "recall": 0.35,
+            "false_fraction": 0.0,
+            "reward": 0.8429248200389847,
+            "feasible_ndcg": 0.26720489202339087,
+            "any_hit": 0.38,
+            "episodes": 120,
+            "grounded_precision": 1.0,
+            "outputs_per_request": 0.36666666666666664,
+            "abstention_rate": 0.6833333333333333
+          },
+          "seconds": 0.5222818
+        },
+        "attention_seed37": {
+          "metrics": {
+            "reads": 4.866666666666666,
+            "lookups": 3.525,
+            "steps": 9.391666666666667,
+            "cost": 0.14986666666666665,
+            "ndcg": 0.6689001361639064,
+            "recall": 0.6083333333333333,
+            "false_fraction": 0.0,
+            "reward": 1.4921002723278127,
+            "feasible_ndcg": 0.6026801633966877,
+            "any_hit": 0.7,
+            "episodes": 120,
+            "grounded_precision": 1.0,
+            "outputs_per_request": 0.8833333333333333,
+            "abstention_rate": 0.4166666666666667
+          },
+          "seconds": 0.7037849999999999
+        },
+        "pooling_seed7": {
+          "metrics": {
+            "reads": 3.691666666666667,
+            "lookups": 3.2,
+            "steps": 7.891666666666667,
+            "cost": 0.11789166666666667,
+            "ndcg": 0.44851897510140515,
+            "recall": 0.39166666666666666,
+            "false_fraction": 0.0,
+            "reward": 0.974979616869477,
+            "feasible_ndcg": 0.3382227701216862,
+            "any_hit": 0.41,
+            "episodes": 120,
+            "grounded_precision": 1.0,
+            "outputs_per_request": 0.45,
+            "abstention_rate": 0.6583333333333333
+          },
+          "seconds": 0.45549539999999844
+        },
+        "pooling_seed19": {
+          "metrics": {
+            "reads": 4.416666666666667,
+            "lookups": 4.325,
+            "steps": 9.741666666666667,
+            "cost": 0.14501666666666668,
+            "ndcg": 0.5512510615895503,
+            "recall": 0.525,
+            "false_fraction": 0.0,
+            "reward": 1.219985456512434,
+            "feasible_ndcg": 0.4615012739074604,
+            "any_hit": 0.5,
+            "episodes": 120,
+            "grounded_precision": 1.0,
+            "outputs_per_request": 0.7166666666666667,
+            "abstention_rate": 0.5833333333333334
+          },
+          "seconds": 0.5678026000000003
+        },
+        "pooling_seed37": {
+          "metrics": {
+            "reads": 5.833333333333333,
+            "lookups": 5.275,
+            "steps": 12.108333333333333,
+            "cost": 0.1880333333333333,
+            "ndcg": 0.7060495464625844,
+            "recall": 0.6583333333333333,
+            "false_fraction": 0.0,
+            "reward": 1.5532324262585022,
+            "feasible_ndcg": 0.6472594557551014,
+            "any_hit": 0.72,
+            "episodes": 120,
+            "grounded_precision": 1.0,
+            "outputs_per_request": 0.9833333333333333,
+            "abstention_rate": 0.4
+          },
+          "seconds": 0.7031081999999991
+        },
+        "mc_control_seed7": {
+          "metrics": {
+            "reads": 3.2916666666666665,
+            "lookups": 3.158333333333333,
+            "steps": 7.45,
+            "cost": 0.10755833333333334,
+            "ndcg": 0.32657471147941297,
+            "recall": 0.32083333333333336,
+            "false_fraction": 0.0,
+            "reward": 0.7060077562921592,
+            "feasible_ndcg": 0.19188965377529554,
+            "any_hit": 0.27,
+            "episodes": 120,
+            "grounded_precision": 1.0,
+            "outputs_per_request": 0.30833333333333335,
+            "abstention_rate": 0.775
+          },
+          "seconds": 0.4386683999999974
+        },
+        "selected_ensemble": {
+          "metrics": {
+            "reads": 4.291666666666667,
+            "lookups": 3.966666666666667,
+            "steps": 9.258333333333333,
+            "cost": 0.139025,
+            "ndcg": 0.349688924933322,
+            "recall": 0.32916666666666666,
+            "false_fraction": 0.0,
+            "reward": 0.7249361831999773,
+            "feasible_ndcg": 0.21962670991998634,
+            "any_hit": 0.25,
+            "episodes": 120,
+            "grounded_precision": 1.0,
+            "outputs_per_request": 0.325,
+            "abstention_rate": 0.7916666666666666
+          },
+          "seconds": 1.0583767000000002
+        },
+        "semantic_refinement": {
+          "metrics": {
+            "reads": 5.833333333333333,
+            "lookups": 5.275,
+            "steps": 12.108333333333333,
+            "cost": 0.1880333333333333,
+            "ndcg": 0.7060495464625844,
+            "recall": 0.6583333333333333,
+            "false_fraction": 0.0,
+            "reward": 1.5532324262585022,
+            "feasible_ndcg": 0.6472594557551014,
+            "any_hit": 0.72,
+            "episodes": 120,
+            "grounded_precision": 1.0,
+            "outputs_per_request": 0.9833333333333333,
+            "abstention_rate": 0.4
+          },
+          "seconds": 0.6979372999999995
+        },
+        "pretrained_seed7": {
+          "metrics": {
+            "reads": 1.0,
+            "lookups": 0.3416666666666667,
+            "steps": 2.341666666666667,
+            "cost": 0.027733333333333342,
+            "ndcg": 0.16666666666666666,
+            "recall": 0.16666666666666666,
+            "false_fraction": 0.0,
+            "reward": 0.3889333333333333,
+            "feasible_ndcg": 0.0,
+            "any_hit": 0.0,
+            "episodes": 120,
+            "grounded_precision": 0.0,
+            "outputs_per_request": 0.0,
+            "abstention_rate": 1.0
+          },
+          "seconds": 0.12703459999999822
+        },
+        "shuffled_query_seed7": {
+          "metrics": {
+            "reads": 1.0,
+            "lookups": 0.0,
+            "steps": 2.0,
+            "cost": 0.025000000000000005,
+            "ndcg": 0.16666666666666666,
+            "recall": 0.16666666666666666,
+            "false_fraction": 0.0,
+            "reward": 0.39166666666666655,
+            "feasible_ndcg": 0.0,
+            "any_hit": 0.0,
+            "episodes": 120,
+            "grounded_precision": 0.0,
+            "outputs_per_request": 0.0,
+            "abstention_rate": 1.0
+          },
+          "seconds": 0.12463710000000106
+        },
+        "fixed_pairs_seed7": {
+          "metrics": {
+            "reads": 6.0,
+            "lookups": 3.8333333333333335,
+            "steps": 10.833333333333334,
+            "cost": 0.18066666666666664,
+            "ndcg": 0.49426828992693184,
+            "recall": 0.45416666666666666,
+            "false_fraction": 0.0,
+            "reward": 1.0349532465205302,
+            "feasible_ndcg": 0.3931219479123182,
+            "any_hit": 0.45,
+            "episodes": 120,
+            "grounded_precision": 1.0,
+            "outputs_per_request": 0.575,
+            "abstention_rate": 0.625
+          },
+          "seconds": 0.30674240000000097
+        },
+        "pretrained_seed19": {
+          "metrics": {
+            "reads": 1.6583333333333334,
+            "lookups": 0.0,
+            "steps": 2.658333333333333,
+            "cost": 0.04145833333333335,
+            "ndcg": 0.16666666666666666,
+            "recall": 0.16666666666666666,
+            "false_fraction": 0.0,
+            "reward": 0.3752083333333333,
+            "feasible_ndcg": 0.0,
+            "any_hit": 0.0,
+            "episodes": 120,
+            "grounded_precision": 0.0,
+            "outputs_per_request": 0.0,
+            "abstention_rate": 1.0
+          },
+          "seconds": 0.14753490000000014
+        },
+        "shuffled_query_seed19": {
+          "metrics": {
+            "reads": 1.7416666666666667,
+            "lookups": 1.2416666666666667,
+            "steps": 3.9833333333333334,
+            "cost": 0.053475000000000016,
+            "ndcg": 0.16666666666666666,
+            "recall": 0.16666666666666666,
+            "false_fraction": 0.0,
+            "reward": 0.3631916666666667,
+            "feasible_ndcg": 0.0,
+            "any_hit": 0.0,
+            "episodes": 120,
+            "grounded_precision": 0.0,
+            "outputs_per_request": 0.0,
+            "abstention_rate": 1.0
+          },
+          "seconds": 0.30121509999999674
+        },
+        "fixed_pairs_seed19": {
+          "metrics": {
+            "reads": 6.0,
+            "lookups": 3.8333333333333335,
+            "steps": 10.833333333333334,
+            "cost": 0.18066666666666664,
+            "ndcg": 0.5488426249912678,
+            "recall": 0.49583333333333335,
+            "false_fraction": 0.0,
+            "reward": 1.1649352499825354,
+            "feasible_ndcg": 0.45861114998952135,
+            "any_hit": 0.53,
+            "episodes": 120,
+            "grounded_precision": 1.0,
+            "outputs_per_request": 0.6583333333333333,
+            "abstention_rate": 0.5583333333333333
+          },
+          "seconds": 0.30286629999999803
+        },
+        "pretrained_seed37": {
+          "metrics": {
+            "reads": 1.0,
+            "lookups": 1.75,
+            "steps": 3.75,
+            "cost": 0.039,
+            "ndcg": 0.16666666666666666,
+            "recall": 0.16666666666666666,
+            "false_fraction": 0.0,
+            "reward": 0.3776666666666666,
+            "feasible_ndcg": 0.0,
+            "any_hit": 0.0,
+            "episodes": 120,
+            "grounded_precision": 0.0,
+            "outputs_per_request": 0.0,
+            "abstention_rate": 1.0
+          },
+          "seconds": 0.20365960000000172
+        },
+        "shuffled_query_seed37": {
+          "metrics": {
+            "reads": 5.958333333333333,
+            "lookups": 5.108333333333333,
+            "steps": 12.066666666666666,
+            "cost": 0.18982499999999997,
+            "ndcg": 0.16666666666666666,
+            "recall": 0.16666666666666666,
+            "false_fraction": 0.0,
+            "reward": 0.22684166666666666,
+            "feasible_ndcg": 0.0,
+            "any_hit": 0.0,
+            "episodes": 120,
+            "grounded_precision": 0.0,
+            "outputs_per_request": 0.0,
+            "abstention_rate": 1.0
+          },
+          "seconds": 0.6807556999999989
+        },
+        "fixed_pairs_seed37": {
+          "metrics": {
+            "reads": 6.0,
+            "lookups": 3.8333333333333335,
+            "steps": 10.833333333333334,
+            "cost": 0.18066666666666664,
+            "ndcg": 0.6978842501448645,
+            "recall": 0.6166666666666667,
+            "false_fraction": 0.0,
+            "reward": 1.523435166956396,
+            "feasible_ndcg": 0.6374611001738374,
+            "any_hit": 0.74,
+            "episodes": 120,
+            "grounded_precision": 1.0,
+            "outputs_per_request": 0.9,
+            "abstention_rate": 0.38333333333333336
+          },
+          "seconds": 0.29755289999999945
+        }
+      },
+      "aggregates": {
+        "attention": {
+          "reads": {
+            "mean": 3.8416666666666663,
+            "std": 0.8919781387455635
+          },
+          "lookups": {
+            "mean": 2.638888888888889,
+            "std": 1.2375023381945736
+          },
+          "steps": {
+            "mean": 7.480555555555557,
+            "std": 1.964517422601211
+          },
+          "cost": {
+            "mean": 0.11715277777777777,
+            "std": 0.03002889156635161
+          },
+          "ndcg": {
+            "mean": 0.4492319141057915,
+            "std": 0.1966839093017707
+          },
+          "recall": {
+            "mean": 0.4124999999999999,
+            "std": 0.17325519071909823
+          },
+          "false_fraction": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "reward": {
+            "mean": 0.987561050433805,
+            "std": 0.45000534933614855
+          },
+          "feasible_ndcg": {
+            "mean": 0.33907829692694974,
+            "std": 0.23602069116212487
+          },
+          "any_hit": {
+            "mean": 0.42,
+            "std": 0.26229754097208
+          },
+          "episodes": {
+            "mean": 120.0,
+            "std": 0.0
+          },
+          "grounded_precision": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "outputs_per_request": {
+            "mean": 0.4916666666666667,
+            "std": 0.3465103814381965
+          },
+          "abstention_rate": {
+            "mean": 0.65,
+            "std": 0.2185812841434
+          }
+        },
+        "pooling": {
+          "reads": {
+            "mean": 4.647222222222222,
+            "std": 1.0892891837918548
+          },
+          "lookups": {
+            "mean": 4.266666666666667,
+            "std": 1.0387291915284433
+          },
+          "steps": {
+            "mean": 9.91388888888889,
+            "std": 2.113602331285337
+          },
+          "cost": {
+            "mean": 0.15031388888888889,
+            "std": 0.03536960238888963
+          },
+          "ndcg": {
+            "mean": 0.5686065277178466,
+            "std": 0.1296395308144923
+          },
+          "recall": {
+            "mean": 0.525,
+            "std": 0.13333333333333333
+          },
+          "false_fraction": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "reward": {
+            "mean": 1.2493991665468045,
+            "std": 0.29024636542955123
+          },
+          "feasible_ndcg": {
+            "mean": 0.48232783326141604,
+            "std": 0.15556743697739076
+          },
+          "any_hit": {
+            "mean": 0.5433333333333333,
+            "std": 0.15947831618540914
+          },
+          "episodes": {
+            "mean": 120.0,
+            "std": 0.0
+          },
+          "grounded_precision": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "outputs_per_request": {
+            "mean": 0.7166666666666667,
+            "std": 0.26666666666666666
+          },
+          "abstention_rate": {
+            "mean": 0.5472222222222222,
+            "std": 0.13289859682117428
+          }
+        },
+        "mc_control": {
+          "reads": {
+            "mean": 3.2916666666666665,
+            "std": 0.0
+          },
+          "lookups": {
+            "mean": 3.158333333333333,
+            "std": 0.0
+          },
+          "steps": {
+            "mean": 7.45,
+            "std": 0.0
+          },
+          "cost": {
+            "mean": 0.10755833333333334,
+            "std": 0.0
+          },
+          "ndcg": {
+            "mean": 0.32657471147941297,
+            "std": 0.0
+          },
+          "recall": {
+            "mean": 0.32083333333333336,
+            "std": 0.0
+          },
+          "false_fraction": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "reward": {
+            "mean": 0.7060077562921592,
+            "std": 0.0
+          },
+          "feasible_ndcg": {
+            "mean": 0.19188965377529554,
+            "std": 0.0
+          },
+          "any_hit": {
+            "mean": 0.27,
+            "std": 0.0
+          },
+          "episodes": {
+            "mean": 120.0,
+            "std": 0.0
+          },
+          "grounded_precision": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "outputs_per_request": {
+            "mean": 0.30833333333333335,
+            "std": 0.0
+          },
+          "abstention_rate": {
+            "mean": 0.775,
+            "std": 0.0
+          }
+        },
+        "ensemble": {
+          "reads": {
+            "mean": 4.291666666666667,
+            "std": 0.0
+          },
+          "lookups": {
+            "mean": 3.966666666666667,
+            "std": 0.0
+          },
+          "steps": {
+            "mean": 9.258333333333333,
+            "std": 0.0
+          },
+          "cost": {
+            "mean": 0.139025,
+            "std": 0.0
+          },
+          "ndcg": {
+            "mean": 0.349688924933322,
+            "std": 0.0
+          },
+          "recall": {
+            "mean": 0.32916666666666666,
+            "std": 0.0
+          },
+          "false_fraction": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "reward": {
+            "mean": 0.7249361831999773,
+            "std": 0.0
+          },
+          "feasible_ndcg": {
+            "mean": 0.21962670991998634,
+            "std": 0.0
+          },
+          "any_hit": {
+            "mean": 0.25,
+            "std": 0.0
+          },
+          "episodes": {
+            "mean": 120.0,
+            "std": 0.0
+          },
+          "grounded_precision": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "outputs_per_request": {
+            "mean": 0.325,
+            "std": 0.0
+          },
+          "abstention_rate": {
+            "mean": 0.7916666666666666,
+            "std": 0.0
+          }
+        },
+        "refinement": {
+          "reads": {
+            "mean": 5.833333333333333,
+            "std": 0.0
+          },
+          "lookups": {
+            "mean": 5.275,
+            "std": 0.0
+          },
+          "steps": {
+            "mean": 12.108333333333333,
+            "std": 0.0
+          },
+          "cost": {
+            "mean": 0.1880333333333333,
+            "std": 0.0
+          },
+          "ndcg": {
+            "mean": 0.7060495464625844,
+            "std": 0.0
+          },
+          "recall": {
+            "mean": 0.6583333333333333,
+            "std": 0.0
+          },
+          "false_fraction": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "reward": {
+            "mean": 1.5532324262585022,
+            "std": 0.0
+          },
+          "feasible_ndcg": {
+            "mean": 0.6472594557551014,
+            "std": 0.0
+          },
+          "any_hit": {
+            "mean": 0.72,
+            "std": 0.0
+          },
+          "episodes": {
+            "mean": 120.0,
+            "std": 0.0
+          },
+          "grounded_precision": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "outputs_per_request": {
+            "mean": 0.9833333333333333,
+            "std": 0.0
+          },
+          "abstention_rate": {
+            "mean": 0.4,
+            "std": 0.0
+          }
+        },
+        "pretrained_only": {
+          "reads": {
+            "mean": 1.2194444444444443,
+            "std": 0.3800889272165037
+          },
+          "lookups": {
+            "mean": 0.6972222222222223,
+            "std": 0.9275989514951031
+          },
+          "steps": {
+            "mean": 2.9166666666666665,
+            "std": 0.738852338277262
+          },
+          "cost": {
+            "mean": 0.036063888888888895,
+            "std": 0.007318433411092335
+          },
+          "ndcg": {
+            "mean": 0.16666666666666666,
+            "std": 0.0
+          },
+          "recall": {
+            "mean": 0.16666666666666666,
+            "std": 0.0
+          },
+          "false_fraction": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "reward": {
+            "mean": 0.3806027777777777,
+            "std": 0.007318433411092337
+          },
+          "feasible_ndcg": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "any_hit": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "episodes": {
+            "mean": 120.0,
+            "std": 0.0
+          },
+          "grounded_precision": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "outputs_per_request": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "abstention_rate": {
+            "mean": 1.0,
+            "std": 0.0
+          }
+        },
+        "shuffled_query": {
+          "reads": {
+            "mean": 2.9,
+            "std": 2.674428807137039
+          },
+          "lookups": {
+            "mean": 2.1166666666666667,
+            "std": 2.664204592577513
+          },
+          "steps": {
+            "mean": 6.016666666666667,
+            "std": 5.33247388908542
+          },
+          "cost": {
+            "mean": 0.08943333333333332,
+            "std": 0.08809978126155212
+          },
+          "ndcg": {
+            "mean": 0.16666666666666666,
+            "std": 0.0
+          },
+          "recall": {
+            "mean": 0.16666666666666666,
+            "std": 0.0
+          },
+          "false_fraction": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "reward": {
+            "mean": 0.32723333333333327,
+            "std": 0.0880997812615521
+          },
+          "feasible_ndcg": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "any_hit": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "episodes": {
+            "mean": 120.0,
+            "std": 0.0
+          },
+          "grounded_precision": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "outputs_per_request": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "abstention_rate": {
+            "mean": 1.0,
+            "std": 0.0
+          }
+        },
+        "fixed_pairs_same_reader": {
+          "reads": {
+            "mean": 6.0,
+            "std": 0.0
+          },
+          "lookups": {
+            "mean": 3.8333333333333335,
+            "std": 0.0
+          },
+          "steps": {
+            "mean": 10.833333333333334,
+            "std": 0.0
+          },
+          "cost": {
+            "mean": 0.18066666666666664,
+            "std": 0.0
+          },
+          "ndcg": {
+            "mean": 0.5803317216876881,
+            "std": 0.10539704560344691
+          },
+          "recall": {
+            "mean": 0.5222222222222223,
+            "std": 0.08440285891243611
+          },
+          "false_fraction": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "reward": {
+            "mean": 1.2411078878198205,
+            "std": 0.2529927858941743
+          },
+          "feasible_ndcg": {
+            "mean": 0.4963980660252257,
+            "std": 0.12647645472413627
+          },
+          "any_hit": {
+            "mean": 0.5733333333333334,
+            "std": 0.14977761292440647
+          },
+          "episodes": {
+            "mean": 120.0,
+            "std": 0.0
+          },
+          "grounded_precision": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "outputs_per_request": {
+            "mean": 0.7111111111111111,
+            "std": 0.16880571782487222
+          },
+          "abstention_rate": {
+            "mean": 0.5222222222222223,
+            "std": 0.12481467743700539
+          }
+        }
+      },
+      "paired_ndcg": {
+        "pretrained_only": {
+          "mean": 0.48232783326141593,
+          "ci95": [
+            0.41485978051648636,
+            0.5482729699766822
+          ]
+        },
+        "pooling": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "attention": {
+          "mean": 0.14324953633446616,
+          "ci95": [
+            0.09612904520241744,
+            0.1900043237184218
+          ]
+        },
+        "shuffled_query": {
+          "mean": 0.48232783326141593,
+          "ci95": [
+            0.41485978051648636,
+            0.5482729699766822
+          ]
+        },
+        "mc_control": {
+          "mean": 0.2904381794861204,
+          "ci95": [
+            0.22015381173179785,
+            0.358670862515756
+          ]
+        },
+        "fixed_pairs_same_reader": {
+          "mean": -0.014070232763809651,
+          "ci95": [
+            -0.04566728962171732,
+            0.017135767348476882
+          ]
+        }
+      },
+      "privileged_input_reference": {
+        "previous_structured_rl": {
+          "ndcg": 1.0,
+          "recall": 1.0,
+          "false_fraction": 0.0,
+          "reward": 2.3469166666666665,
+          "outputs": 1.6666666666666667,
+          "reads": 4.95,
+          "lookups": 3.6666666666666665,
+          "steps": 9.616666666666667,
+          "chars": 250.6,
+          "cost": 0.15308333333333332,
+          "episodes": 120,
+          "feasible_episodes": 100,
+          "feasible_ndcg": 1.0,
+          "any_hit": 1.0
+        },
+        "previous_structured_rule": {
+          "ndcg": 1.0,
+          "recall": 1.0,
+          "false_fraction": 0.0,
+          "reward": 2.355225,
+          "outputs": 1.6666666666666667,
+          "reads": 4.975,
+          "lookups": 2.55,
+          "steps": 8.525,
+          "chars": 255.35,
+          "cost": 0.14477500000000001,
+          "episodes": 120,
+          "feasible_episodes": 100,
+          "feasible_ndcg": 1.0,
+          "any_hit": 1.0
+        }
+      }
+    },
+    "varied_goal": {
+      "methods": {
+        "attention_seed7": {
+          "metrics": {
+            "reads": 4.058333333333334,
+            "lookups": 2.058333333333333,
+            "steps": 7.116666666666666,
+            "cost": 0.117925,
+            "ndcg": 0.546294234395806,
+            "recall": 0.5569444444444445,
+            "false_fraction": 0.013888888888888888,
+            "reward": 1.2114690243471677,
+            "feasible_ndcg": 0.28029965628404624,
+            "any_hit": 0.4090909090909091,
+            "episodes": 360,
+            "grounded_precision": 0.9562043795620438,
+            "outputs_per_request": 0.38055555555555554,
+            "abstention_rate": 0.7361111111111112
+          },
+          "seconds": 1.4126581999999992
+        },
+        "attention_seed19": {
+          "metrics": {
+            "reads": 3.2916666666666665,
+            "lookups": 2.7916666666666665,
+            "steps": 7.083333333333333,
+            "cost": 0.104625,
+            "ndcg": 0.7113533397642233,
+            "recall": 0.7416666666666667,
+            "false_fraction": 0.005555555555555556,
+            "reward": 1.6722483461951134,
+            "feasible_ndcg": 0.5367600105232746,
+            "any_hit": 0.7227272727272728,
+            "episodes": 360,
+            "grounded_precision": 0.9923076923076923,
+            "outputs_per_request": 0.7222222222222222,
+            "abstention_rate": 0.5527777777777778
+          },
+          "seconds": 1.4780847000000001
+        },
+        "attention_seed37": {
+          "metrics": {
+            "reads": 4.655555555555556,
+            "lookups": 3.5555555555555554,
+            "steps": 9.21111111111111,
+            "cost": 0.14483333333333334,
+            "ndcg": 0.677425435876542,
+            "recall": 0.6527777777777778,
+            "false_fraction": 0.03611111111111111,
+            "reward": 1.4280730939753066,
+            "feasible_ndcg": 0.5312416223434323,
+            "any_hit": 0.6590909090909091,
+            "episodes": 360,
+            "grounded_precision": 0.9230769230769231,
+            "outputs_per_request": 0.65,
+            "abstention_rate": 0.5611111111111111
+          },
+          "seconds": 1.8789932
+        },
+        "pooling_seed7": {
+          "metrics": {
+            "reads": 3.438888888888889,
+            "lookups": 2.7916666666666665,
+            "steps": 7.230555555555555,
+            "cost": 0.10830555555555554,
+            "ndcg": 0.6922167201395067,
+            "recall": 0.6791666666666667,
+            "false_fraction": 0.016666666666666666,
+            "reward": 1.5657112180567916,
+            "feasible_ndcg": 0.5236273602282839,
+            "any_hit": 0.6590909090909091,
+            "episodes": 360,
+            "grounded_precision": 0.9692982456140351,
+            "outputs_per_request": 0.6333333333333333,
+            "abstention_rate": 0.5805555555555556
+          },
+          "seconds": 1.2409754
+        },
+        "pooling_seed19": {
+          "metrics": {
+            "reads": 4.038888888888889,
+            "lookups": 3.6416666666666666,
+            "steps": 8.680555555555555,
+            "cost": 0.13010555555555556,
+            "ndcg": 0.7382665193247813,
+            "recall": 0.7222222222222222,
+            "false_fraction": 0.005555555555555556,
+            "reward": 1.6908719275384514,
+            "feasible_ndcg": 0.5807997588950966,
+            "any_hit": 0.6772727272727272,
+            "episodes": 360,
+            "grounded_precision": 0.9838709677419355,
+            "outputs_per_request": 0.6888888888888889,
+            "abstention_rate": 0.5805555555555556
+          },
+          "seconds": 1.4613014
+        },
+        "pooling_seed37": {
+          "metrics": {
+            "reads": 5.516666666666667,
+            "lookups": 5.016666666666667,
+            "steps": 11.533333333333333,
+            "cost": 0.17804999999999996,
+            "ndcg": 0.7649211868631672,
+            "recall": 0.7430555555555556,
+            "false_fraction": 0.03611111111111111,
+            "reward": 1.614986818170779,
+            "feasible_ndcg": 0.6744164875942736,
+            "any_hit": 0.8045454545454546,
+            "episodes": 360,
+            "grounded_precision": 0.9304635761589404,
+            "outputs_per_request": 0.8388888888888889,
+            "abstention_rate": 0.4722222222222222
+          },
+          "seconds": 1.9395357000000004
+        },
+        "mc_control_seed7": {
+          "metrics": {
+            "reads": 2.9916666666666667,
+            "lookups": 2.4166666666666665,
+            "steps": 6.408333333333333,
+            "cost": 0.094125,
+            "ndcg": 0.6234148302003597,
+            "recall": 0.6013888888888889,
+            "false_fraction": 0.019444444444444445,
+            "reward": 1.3950657715118306,
+            "feasible_ndcg": 0.4155879039642252,
+            "any_hit": 0.5636363636363636,
+            "episodes": 360,
+            "grounded_precision": 0.9382022471910112,
+            "outputs_per_request": 0.49444444444444446,
+            "abstention_rate": 0.6361111111111111
+          },
+          "seconds": 1.0712556000000006
+        },
+        "selected_ensemble": {
+          "metrics": {
+            "reads": 3.8027777777777776,
+            "lookups": 3.191666666666667,
+            "steps": 7.9944444444444445,
+            "cost": 0.12060277777777778,
+            "ndcg": 0.6824975472459958,
+            "recall": 0.6694444444444444,
+            "false_fraction": 0.005555555555555556,
+            "reward": 1.5624478722697694,
+            "feasible_ndcg": 0.489541440947993,
+            "any_hit": 0.5727272727272728,
+            "episodes": 360,
+            "grounded_precision": 0.9809523809523809,
+            "outputs_per_request": 0.5833333333333334,
+            "abstention_rate": 0.6444444444444445
+          },
+          "seconds": 2.6075607000000005
+        },
+        "semantic_refinement": {
+          "metrics": {
+            "reads": 5.516666666666667,
+            "lookups": 5.016666666666667,
+            "steps": 11.533333333333333,
+            "cost": 0.17804999999999996,
+            "ndcg": 0.7649211868631672,
+            "recall": 0.7430555555555556,
+            "false_fraction": 0.03611111111111111,
+            "reward": 1.614986818170779,
+            "feasible_ndcg": 0.6744164875942736,
+            "any_hit": 0.8045454545454546,
+            "episodes": 360,
+            "grounded_precision": 0.9304635761589404,
+            "outputs_per_request": 0.8388888888888889,
+            "abstention_rate": 0.4722222222222222
+          },
+          "seconds": 2.2171121999999954
+        },
+        "pretrained_seed7": {
+          "metrics": {
+            "reads": 1.0,
+            "lookups": 0.19444444444444445,
+            "steps": 2.1944444444444446,
+            "cost": 0.02655555555555556,
+            "ndcg": 0.3888888888888889,
+            "recall": 0.3888888888888889,
+            "false_fraction": 0.0,
+            "reward": 0.9456666666666667,
+            "feasible_ndcg": 0.0,
+            "any_hit": 0.0,
+            "episodes": 360,
+            "grounded_precision": 0.0,
+            "outputs_per_request": 0.0,
+            "abstention_rate": 1.0
+          },
+          "seconds": 0.3642222000000004
+        },
+        "shuffled_query_seed7": {
+          "metrics": {
+            "reads": 3.4138888888888888,
+            "lookups": 2.8222222222222224,
+            "steps": 7.236111111111111,
+            "cost": 0.10792500000000002,
+            "ndcg": 0.4727081518815489,
+            "recall": 0.4388888888888889,
+            "false_fraction": 0.16805555555555557,
+            "reward": 0.5527690815408756,
+            "feasible_ndcg": 0.33715879398798915,
+            "any_hit": 0.4590909090909091,
+            "episodes": 360,
+            "grounded_precision": 0.5585585585585585,
+            "outputs_per_request": 0.6166666666666667,
+            "abstention_rate": 0.5861111111111111
+          },
+          "seconds": 1.247187199999999
+        },
+        "fixed_pairs_seed7": {
+          "metrics": {
+            "reads": 6.0,
+            "lookups": 3.8333333333333335,
+            "steps": 10.833333333333334,
+            "cost": 0.18066666666666664,
+            "ndcg": 0.7177320503236382,
+            "recall": 0.7069444444444445,
+            "false_fraction": 0.027777777777777776,
+            "reward": 1.5249363228694985,
+            "feasible_ndcg": 0.583561536893226,
+            "any_hit": 0.6954545454545454,
+            "episodes": 360,
+            "grounded_precision": 0.9360902255639098,
+            "outputs_per_request": 0.7388888888888889,
+            "abstention_rate": 0.5472222222222223
+          },
+          "seconds": 0.9541483
+        },
+        "pretrained_seed19": {
+          "metrics": {
+            "reads": 1.625,
+            "lookups": 0.0,
+            "steps": 2.625,
+            "cost": 0.040625,
+            "ndcg": 0.3888888888888889,
+            "recall": 0.3888888888888889,
+            "false_fraction": 0.0,
+            "reward": 0.9315972222222222,
+            "feasible_ndcg": 0.0,
+            "any_hit": 0.0,
+            "episodes": 360,
+            "grounded_precision": 0.0,
+            "outputs_per_request": 0.0,
+            "abstention_rate": 1.0
+          },
+          "seconds": 0.43933300000000486
+        },
+        "shuffled_query_seed19": {
+          "metrics": {
+            "reads": 3.9805555555555556,
+            "lookups": 3.5861111111111112,
+            "steps": 8.566666666666666,
+            "cost": 0.12820277777777778,
+            "ndcg": 0.4660091295501587,
+            "recall": 0.44305555555555554,
+            "false_fraction": 0.175,
+            "reward": 0.5003432591003174,
+            "feasible_ndcg": 0.3716513029002597,
+            "any_hit": 0.44545454545454544,
+            "episodes": 360,
+            "grounded_precision": 0.5719844357976653,
+            "outputs_per_request": 0.7138888888888889,
+            "abstention_rate": 0.5722222222222222
+          },
+          "seconds": 1.5000546999999997
+        },
+        "fixed_pairs_seed19": {
+          "metrics": {
+            "reads": 6.0,
+            "lookups": 3.8333333333333335,
+            "steps": 10.833333333333334,
+            "cost": 0.18066666666666664,
+            "ndcg": 0.7361437232040785,
+            "recall": 0.7166666666666667,
+            "false_fraction": 0.011111111111111112,
+            "reward": 1.6166207797414902,
+            "feasible_ndcg": 0.5864170016066739,
+            "any_hit": 0.7090909090909091,
+            "episodes": 360,
+            "grounded_precision": 0.9682539682539683,
+            "outputs_per_request": 0.7,
+            "abstention_rate": 0.5555555555555556
+          },
+          "seconds": 0.9030168999999972
+        },
+        "pretrained_seed37": {
+          "metrics": {
+            "reads": 1.0,
+            "lookups": 1.9222222222222223,
+            "steps": 3.922222222222222,
+            "cost": 0.040377777777777776,
+            "ndcg": 0.3888888888888889,
+            "recall": 0.3888888888888889,
+            "false_fraction": 0.0,
+            "reward": 0.9318444444444443,
+            "feasible_ndcg": 0.0,
+            "any_hit": 0.0,
+            "episodes": 360,
+            "grounded_precision": 0.0,
+            "outputs_per_request": 0.0,
+            "abstention_rate": 1.0
+          },
+          "seconds": 0.5983042999999952
+        },
+        "shuffled_query_seed37": {
+          "metrics": {
+            "reads": 5.519444444444445,
+            "lookups": 5.019444444444445,
+            "steps": 11.53888888888889,
+            "cost": 0.17814166666666667,
+            "ndcg": 0.4366006407523868,
+            "recall": 0.3958333333333333,
+            "false_fraction": 0.23194444444444445,
+            "reward": 0.19714294817144018,
+            "feasible_ndcg": 0.42352832123117834,
+            "any_hit": 0.5181818181818182,
+            "episodes": 360,
+            "grounded_precision": 0.5250836120401338,
+            "outputs_per_request": 0.8305555555555556,
+            "abstention_rate": 0.46944444444444444
+          },
+          "seconds": 1.8723600000000005
+        },
+        "fixed_pairs_seed37": {
+          "metrics": {
+            "reads": 6.0,
+            "lookups": 3.8333333333333335,
+            "steps": 10.833333333333334,
+            "cost": 0.18066666666666664,
+            "ndcg": 0.7393008935522316,
+            "recall": 0.7138888888888889,
+            "false_fraction": 0.058333333333333334,
+            "reward": 1.4798795648822411,
+            "feasible_ndcg": 0.6688560076309245,
+            "any_hit": 0.8136363636363636,
+            "episodes": 360,
+            "grounded_precision": 0.9019607843137255,
+            "outputs_per_request": 0.85,
+            "abstention_rate": 0.4444444444444444
+          },
+          "seconds": 0.919058800000002
+        }
+      },
+      "aggregates": {
+        "attention": {
+          "reads": {
+            "mean": 4.001851851851852,
+            "std": 0.6836964557619115
+          },
+          "lookups": {
+            "mean": 2.801851851851852,
+            "std": 0.7486630745381762
+          },
+          "steps": {
+            "mean": 7.803703703703704,
+            "std": 1.2189645136740885
+          },
+          "cost": {
+            "mean": 0.12246111111111112,
+            "std": 0.020484378081122467
+          },
+          "ndcg": {
+            "mean": 0.6450243366788571,
+            "std": 0.08716937815637571
+          },
+          "recall": {
+            "mean": 0.6504629629629629,
+            "std": 0.09238286432774846
+          },
+          "false_fraction": {
+            "mean": 0.018518518518518517,
+            "std": 0.015795113064103684
+          },
+          "reward": {
+            "mean": 1.437263488172529,
+            "std": 0.2305270989922626
+          },
+          "feasible_ndcg": {
+            "mean": 0.4494337630502511,
+            "std": 0.14650041879027967
+          },
+          "any_hit": {
+            "mean": 0.596969696969697,
+            "std": 0.1657897038278216
+          },
+          "episodes": {
+            "mean": 360.0,
+            "std": 0.0
+          },
+          "grounded_precision": {
+            "mean": 0.9571963316488864,
+            "std": 0.03462604263813508
+          },
+          "outputs_per_request": {
+            "mean": 0.5842592592592593,
+            "std": 0.18007057372772972
+          },
+          "abstention_rate": {
+            "mean": 0.6166666666666667,
+            "std": 0.10352580640880125
+          }
+        },
+        "pooling": {
+          "reads": {
+            "mean": 4.3314814814814815,
+            "std": 1.0693446321868507
+          },
+          "lookups": {
+            "mean": 3.8166666666666664,
+            "std": 1.122775578644281
+          },
+          "steps": {
+            "mean": 9.148148148148147,
+            "std": 2.189167941415223
+          },
+          "cost": {
+            "mean": 0.13882037037037034,
+            "std": 0.03567958632969888
+          },
+          "ndcg": {
+            "mean": 0.7318014754424852,
+            "std": 0.03678087090721174
+          },
+          "recall": {
+            "mean": 0.7148148148148149,
+            "std": 0.032582200573912784
+          },
+          "false_fraction": {
+            "mean": 0.019444444444444445,
+            "std": 0.015466012118972281
+          },
+          "reward": {
+            "mean": 1.623856654588674,
+            "std": 0.06305003011932885
+          },
+          "feasible_ndcg": {
+            "mean": 0.5929478689058847,
+            "std": 0.07612504624349876
+          },
+          "any_hit": {
+            "mean": 0.7136363636363637,
+            "std": 0.07925270806437591
+          },
+          "episodes": {
+            "mean": 360.0,
+            "std": 0.0
+          },
+          "grounded_precision": {
+            "mean": 0.9612109298383036,
+            "std": 0.02760689907010819
+          },
+          "outputs_per_request": {
+            "mean": 0.7203703703703703,
+            "std": 0.10633242385152293
+          },
+          "abstention_rate": {
+            "mean": 0.5444444444444444,
+            "std": 0.06254627916220949
+          }
+        },
+        "mc_control": {
+          "reads": {
+            "mean": 2.9916666666666667,
+            "std": 0.0
+          },
+          "lookups": {
+            "mean": 2.4166666666666665,
+            "std": 0.0
+          },
+          "steps": {
+            "mean": 6.408333333333333,
+            "std": 0.0
+          },
+          "cost": {
+            "mean": 0.094125,
+            "std": 0.0
+          },
+          "ndcg": {
+            "mean": 0.6234148302003597,
+            "std": 0.0
+          },
+          "recall": {
+            "mean": 0.6013888888888889,
+            "std": 0.0
+          },
+          "false_fraction": {
+            "mean": 0.019444444444444445,
+            "std": 0.0
+          },
+          "reward": {
+            "mean": 1.3950657715118306,
+            "std": 0.0
+          },
+          "feasible_ndcg": {
+            "mean": 0.4155879039642252,
+            "std": 0.0
+          },
+          "any_hit": {
+            "mean": 0.5636363636363636,
+            "std": 0.0
+          },
+          "episodes": {
+            "mean": 360.0,
+            "std": 0.0
+          },
+          "grounded_precision": {
+            "mean": 0.9382022471910112,
+            "std": 0.0
+          },
+          "outputs_per_request": {
+            "mean": 0.49444444444444446,
+            "std": 0.0
+          },
+          "abstention_rate": {
+            "mean": 0.6361111111111111,
+            "std": 0.0
+          }
+        },
+        "ensemble": {
+          "reads": {
+            "mean": 3.8027777777777776,
+            "std": 0.0
+          },
+          "lookups": {
+            "mean": 3.191666666666667,
+            "std": 0.0
+          },
+          "steps": {
+            "mean": 7.9944444444444445,
+            "std": 0.0
+          },
+          "cost": {
+            "mean": 0.12060277777777778,
+            "std": 0.0
+          },
+          "ndcg": {
+            "mean": 0.6824975472459958,
+            "std": 0.0
+          },
+          "recall": {
+            "mean": 0.6694444444444444,
+            "std": 0.0
+          },
+          "false_fraction": {
+            "mean": 0.005555555555555556,
+            "std": 0.0
+          },
+          "reward": {
+            "mean": 1.5624478722697694,
+            "std": 0.0
+          },
+          "feasible_ndcg": {
+            "mean": 0.489541440947993,
+            "std": 0.0
+          },
+          "any_hit": {
+            "mean": 0.5727272727272728,
+            "std": 0.0
+          },
+          "episodes": {
+            "mean": 360.0,
+            "std": 0.0
+          },
+          "grounded_precision": {
+            "mean": 0.9809523809523809,
+            "std": 0.0
+          },
+          "outputs_per_request": {
+            "mean": 0.5833333333333334,
+            "std": 0.0
+          },
+          "abstention_rate": {
+            "mean": 0.6444444444444445,
+            "std": 0.0
+          }
+        },
+        "refinement": {
+          "reads": {
+            "mean": 5.516666666666667,
+            "std": 0.0
+          },
+          "lookups": {
+            "mean": 5.016666666666667,
+            "std": 0.0
+          },
+          "steps": {
+            "mean": 11.533333333333333,
+            "std": 0.0
+          },
+          "cost": {
+            "mean": 0.17804999999999996,
+            "std": 0.0
+          },
+          "ndcg": {
+            "mean": 0.7649211868631672,
+            "std": 0.0
+          },
+          "recall": {
+            "mean": 0.7430555555555556,
+            "std": 0.0
+          },
+          "false_fraction": {
+            "mean": 0.03611111111111111,
+            "std": 0.0
+          },
+          "reward": {
+            "mean": 1.614986818170779,
+            "std": 0.0
+          },
+          "feasible_ndcg": {
+            "mean": 0.6744164875942736,
+            "std": 0.0
+          },
+          "any_hit": {
+            "mean": 0.8045454545454546,
+            "std": 0.0
+          },
+          "episodes": {
+            "mean": 360.0,
+            "std": 0.0
+          },
+          "grounded_precision": {
+            "mean": 0.9304635761589404,
+            "std": 0.0
+          },
+          "outputs_per_request": {
+            "mean": 0.8388888888888889,
+            "std": 0.0
+          },
+          "abstention_rate": {
+            "mean": 0.4722222222222222,
+            "std": 0.0
+          }
+        },
+        "pretrained_only": {
+          "reads": {
+            "mean": 1.2083333333333333,
+            "std": 0.3608439182435161
+          },
+          "lookups": {
+            "mean": 0.7055555555555556,
+            "std": 1.0581401106787138
+          },
+          "steps": {
+            "mean": 2.913888888888889,
+            "std": 0.8993867938424888
+          },
+          "cost": {
+            "mean": 0.03585277777777778,
+            "std": 0.008052579431078411
+          },
+          "ndcg": {
+            "mean": 0.3888888888888889,
+            "std": 0.0
+          },
+          "recall": {
+            "mean": 0.3888888888888889,
+            "std": 0.0
+          },
+          "false_fraction": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "reward": {
+            "mean": 0.9363694444444444,
+            "std": 0.008052579431078472
+          },
+          "feasible_ndcg": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "any_hit": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "episodes": {
+            "mean": 360.0,
+            "std": 0.0
+          },
+          "grounded_precision": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "outputs_per_request": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "abstention_rate": {
+            "mean": 1.0,
+            "std": 0.0
+          }
+        },
+        "shuffled_query": {
+          "reads": {
+            "mean": 4.30462962962963,
+            "std": 1.0895453425617232
+          },
+          "lookups": {
+            "mean": 3.809259259259259,
+            "std": 1.1154786844549076
+          },
+          "steps": {
+            "mean": 9.113888888888889,
+            "std": 2.202966924764178
+          },
+          "cost": {
+            "mean": 0.13808981481481483,
+            "std": 0.036137379477118294
+          },
+          "ndcg": {
+            "mean": 0.4584393073946981,
+            "std": 0.019207153500313826
+          },
+          "recall": {
+            "mean": 0.4259259259259259,
+            "std": 0.026144088710176854
+          },
+          "false_fraction": {
+            "mean": 0.19166666666666665,
+            "std": 0.03505397073367768
+          },
+          "reward": {
+            "mean": 0.4167517629375444,
+            "std": 0.1919847399062541
+          },
+          "feasible_ndcg": {
+            "mean": 0.3774461393731425,
+            "std": 0.043475382762703636
+          },
+          "any_hit": {
+            "mean": 0.4742424242424243,
+            "std": 0.03865863885506993
+          },
+          "episodes": {
+            "mean": 360.0,
+            "std": 0.0
+          },
+          "grounded_precision": {
+            "mean": 0.5518755354654524,
+            "std": 0.02415406623181696
+          },
+          "outputs_per_request": {
+            "mean": 0.7203703703703704,
+            "std": 0.1070916495305631
+          },
+          "abstention_rate": {
+            "mean": 0.5425925925925926,
+            "std": 0.06372765484285098
+          }
+        },
+        "fixed_pairs_same_reader": {
+          "reads": {
+            "mean": 6.0,
+            "std": 0.0
+          },
+          "lookups": {
+            "mean": 3.8333333333333335,
+            "std": 0.0
+          },
+          "steps": {
+            "mean": 10.833333333333334,
+            "std": 0.0
+          },
+          "cost": {
+            "mean": 0.18066666666666664,
+            "std": 0.0
+          },
+          "ndcg": {
+            "mean": 0.7310588890266493,
+            "std": 0.011648837002631345
+          },
+          "recall": {
+            "mean": 0.7125,
+            "std": 0.0050077101048110785
+          },
+          "false_fraction": {
+            "mean": 0.032407407407407406,
+            "std": 0.023949105845143634
+          },
+          "reward": {
+            "mean": 1.54047888916441,
+            "std": 0.06968298562468185
+          },
+          "feasible_ndcg": {
+            "mean": 0.6129448487102748,
+            "std": 0.0484415285531954
+          },
+          "any_hit": {
+            "mean": 0.7393939393939394,
+            "std": 0.06465632816167231
+          },
+          "episodes": {
+            "mean": 360.0,
+            "std": 0.0
+          },
+          "grounded_precision": {
+            "mean": 0.9354349927105345,
+            "std": 0.033151448788896413
+          },
+          "outputs_per_request": {
+            "mean": 0.762962962962963,
+            "std": 0.07784388724808779
+          },
+          "abstention_rate": {
+            "mean": 0.5157407407407407,
+            "std": 0.06188483263521095
+          }
+        }
+      },
+      "paired_ndcg": {
+        "pretrained_only": {
+          "mean": 0.5929478689058848,
+          "ci95": [
+            0.5469487896135532,
+            0.6380926574831912
+          ]
+        },
+        "pooling": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "attention": {
+          "mean": 0.14351410585563362,
+          "ci95": [
+            0.11014993683765337,
+            0.17673237509002285
+          ]
+        },
+        "shuffled_query": {
+          "mean": 0.2155017295327423,
+          "ci95": [
+            0.1426443833059268,
+            0.2879158738292197
+          ]
+        },
+        "mc_control": {
+          "mean": 0.1773599649416596,
+          "ci95": [
+            0.13473392935156178,
+            0.22130806891665203
+          ]
+        },
+        "fixed_pairs_same_reader": {
+          "mean": -0.019996979804390087,
+          "ci95": [
+            -0.038525920227081394,
+            -0.002048730353160623
+          ]
+        }
+      },
+      "privileged_input_reference": {
+        "previous_structured_rl": {
+          "ndcg": 1.0,
+          "recall": 1.0,
+          "false_fraction": 0.0,
+          "reward": 2.357263888888889,
+          "outputs": 1.2222222222222223,
+          "reads": 4.536111111111111,
+          "lookups": 3.6666666666666665,
+          "steps": 9.202777777777778,
+          "chars": 234.52777777777777,
+          "cost": 0.14273611111111112,
+          "episodes": 360,
+          "feasible_episodes": 220,
+          "feasible_ndcg": 1.0,
+          "any_hit": 1.0
+        },
+        "previous_structured_rule": {
+          "ndcg": 1.0,
+          "recall": 1.0,
+          "false_fraction": 0.0,
+          "reward": 2.3632805555555554,
+          "outputs": 1.2222222222222223,
+          "reads": 4.763888888888889,
+          "lookups": 2.202777777777778,
+          "steps": 7.966666666666667,
+          "chars": 247.78055555555557,
+          "cost": 0.13671944444444445,
+          "episodes": 360,
+          "feasible_episodes": 220,
+          "feasible_ndcg": 1.0,
+          "any_hit": 1.0
+        }
+      }
+    },
+    "fresh_varied_goal": {
+      "methods": {
+        "attention_seed7": {
+          "metrics": {
+            "reads": 4.080555555555556,
+            "lookups": 2.063888888888889,
+            "steps": 7.144444444444445,
+            "cost": 0.118525,
+            "ndcg": 0.5670992847265206,
+            "recall": 0.5805555555555556,
+            "false_fraction": 0.016666666666666666,
+            "reward": 1.255951347230819,
+            "feasible_ndcg": 0.3188897386433974,
+            "any_hit": 0.45454545454545453,
+            "episodes": 360,
+            "grounded_precision": 0.9375,
+            "outputs_per_request": 0.4444444444444444,
+            "abstention_rate": 0.7055555555555556
+          },
+          "seconds": 1.5196381999999957
+        },
+        "attention_seed19": {
+          "metrics": {
+            "reads": 3.3055555555555554,
+            "lookups": 2.786111111111111,
+            "steps": 7.091666666666667,
+            "cost": 0.10492777777777779,
+            "ndcg": 0.7037875786999341,
+            "recall": 0.7361111111111112,
+            "false_fraction": 0.005555555555555556,
+            "reward": 1.6540362685109793,
+            "feasible_ndcg": 0.5243796742362559,
+            "any_hit": 0.7045454545454546,
+            "episodes": 360,
+            "grounded_precision": 0.9921875,
+            "outputs_per_request": 0.7111111111111111,
+            "abstention_rate": 0.5638888888888889
+          },
+          "seconds": 1.425042100000006
+        },
+        "attention_seed37": {
+          "metrics": {
+            "reads": 4.622222222222222,
+            "lookups": 3.561111111111111,
+            "steps": 9.183333333333334,
+            "cost": 0.14404444444444442,
+            "ndcg": 0.6703246751342377,
+            "recall": 0.6472222222222223,
+            "false_fraction": 0.030555555555555555,
+            "reward": 1.4285493502684754,
+            "feasible_ndcg": 0.5105312865832979,
+            "any_hit": 0.6545454545454545,
+            "episodes": 360,
+            "grounded_precision": 0.9285714285714286,
+            "outputs_per_request": 0.6222222222222222,
+            "abstention_rate": 0.5694444444444444
+          },
+          "seconds": 1.7771668999999974
+        },
+        "pooling_seed7": {
+          "metrics": {
+            "reads": 3.411111111111111,
+            "lookups": 2.7777777777777777,
+            "steps": 7.188888888888889,
+            "cost": 0.10750000000000001,
+            "ndcg": 0.6817836444208023,
+            "recall": 0.6763888888888889,
+            "false_fraction": 0.016666666666666666,
+            "reward": 1.5442617332860493,
+            "feasible_ndcg": 0.5065550545067676,
+            "any_hit": 0.6545454545454545,
+            "episodes": 360,
+            "grounded_precision": 0.9605263157894737,
+            "outputs_per_request": 0.6333333333333333,
+            "abstention_rate": 0.5833333333333334
+          },
+          "seconds": 1.1841149999999985
+        },
+        "pooling_seed19": {
+          "metrics": {
+            "reads": 4.019444444444445,
+            "lookups": 3.625,
+            "steps": 8.644444444444444,
+            "cost": 0.1294861111111111,
+            "ndcg": 0.7332420278206285,
+            "recall": 0.7208333333333333,
+            "false_fraction": 0.011111111111111112,
+            "reward": 1.6640812778634793,
+            "feasible_ndcg": 0.581668772797392,
+            "any_hit": 0.6727272727272727,
+            "episodes": 360,
+            "grounded_precision": 0.9686274509803922,
+            "outputs_per_request": 0.7083333333333334,
+            "abstention_rate": 0.5777777777777777
+          },
+          "seconds": 1.4611335000000025
+        },
+        "pooling_seed37": {
+          "metrics": {
+            "reads": 5.586111111111111,
+            "lookups": 5.0472222222222225,
+            "steps": 11.633333333333333,
+            "cost": 0.18003055555555553,
+            "ndcg": 0.7588411089339487,
+            "recall": 0.7333333333333333,
+            "false_fraction": 0.03333333333333333,
+            "reward": 1.6043183289790086,
+            "feasible_ndcg": 0.6599218146191889,
+            "any_hit": 0.7954545454545454,
+            "episodes": 360,
+            "grounded_precision": 0.9379310344827586,
+            "outputs_per_request": 0.8055555555555556,
+            "abstention_rate": 0.48055555555555557
+          },
+          "seconds": 2.1099952
+        },
+        "mc_control_seed7": {
+          "metrics": {
+            "reads": 3.013888888888889,
+            "lookups": 2.4555555555555557,
+            "steps": 6.469444444444444,
+            "cost": 0.09499166666666667,
+            "ndcg": 0.6212238211954179,
+            "recall": 0.6027777777777777,
+            "false_fraction": 0.022222222222222223,
+            "reward": 1.3821781979463914,
+            "feasible_ndcg": 0.4165480710470476,
+            "any_hit": 0.5636363636363636,
+            "episodes": 360,
+            "grounded_precision": 0.9340659340659341,
+            "outputs_per_request": 0.5055555555555555,
+            "abstention_rate": 0.6333333333333333
+          },
+          "seconds": 1.191918600000001
+        },
+        "selected_ensemble": {
+          "metrics": {
+            "reads": 3.7555555555555555,
+            "lookups": 3.15,
+            "steps": 7.905555555555556,
+            "cost": 0.11908888888888888,
+            "ndcg": 0.6767004900663203,
+            "recall": 0.6680555555555555,
+            "false_fraction": 0.011111111111111112,
+            "reward": 1.5350065356881963,
+            "feasible_ndcg": 0.4891462564721604,
+            "any_hit": 0.5818181818181818,
+            "episodes": 360,
+            "grounded_precision": 0.9631336405529954,
+            "outputs_per_request": 0.6027777777777777,
+            "abstention_rate": 0.6333333333333333
+          },
+          "seconds": 2.8265994000000063
+        },
+        "semantic_refinement": {
+          "metrics": {
+            "reads": 5.586111111111111,
+            "lookups": 5.0472222222222225,
+            "steps": 11.633333333333333,
+            "cost": 0.18003055555555553,
+            "ndcg": 0.7588411089339487,
+            "recall": 0.7333333333333333,
+            "false_fraction": 0.03333333333333333,
+            "reward": 1.6043183289790086,
+            "feasible_ndcg": 0.6599218146191889,
+            "any_hit": 0.7954545454545454,
+            "episodes": 360,
+            "grounded_precision": 0.9379310344827586,
+            "outputs_per_request": 0.8055555555555556,
+            "abstention_rate": 0.48055555555555557
+          },
+          "seconds": 2.128407100000004
+        },
+        "pretrained_seed7": {
+          "metrics": {
+            "reads": 1.0,
+            "lookups": 0.19444444444444445,
+            "steps": 2.1944444444444446,
+            "cost": 0.02655555555555556,
+            "ndcg": 0.3888888888888889,
+            "recall": 0.3888888888888889,
+            "false_fraction": 0.0,
+            "reward": 0.9456666666666667,
+            "feasible_ndcg": 0.0,
+            "any_hit": 0.0,
+            "episodes": 360,
+            "grounded_precision": 0.0,
+            "outputs_per_request": 0.0,
+            "abstention_rate": 1.0
+          },
+          "seconds": 0.461084299999996
+        },
+        "shuffled_query_seed7": {
+          "metrics": {
+            "reads": 3.411111111111111,
+            "lookups": 2.8222222222222224,
+            "steps": 7.233333333333333,
+            "cost": 0.10785555555555557,
+            "ndcg": 0.45944305374854194,
+            "recall": 0.42777777777777776,
+            "false_fraction": 0.18611111111111112,
+            "reward": 0.46658610749708374,
+            "feasible_ndcg": 0.32454317886125045,
+            "any_hit": 0.44545454545454544,
+            "episodes": 360,
+            "grounded_precision": 0.5128205128205128,
+            "outputs_per_request": 0.65,
+            "abstention_rate": 0.5777777777777777
+          },
+          "seconds": 1.2020684000000017
+        },
+        "fixed_pairs_seed7": {
+          "metrics": {
+            "reads": 6.0,
+            "lookups": 3.8333333333333335,
+            "steps": 10.833333333333334,
+            "cost": 0.18066666666666664,
+            "ndcg": 0.7093741723863098,
+            "recall": 0.7013888888888888,
+            "false_fraction": 0.030555555555555555,
+            "reward": 1.497109455883731,
+            "feasible_ndcg": 0.5744304639048708,
+            "any_hit": 0.6909090909090909,
+            "episodes": 360,
+            "grounded_precision": 0.9356060606060606,
+            "outputs_per_request": 0.7333333333333333,
+            "abstention_rate": 0.5472222222222223
+          },
+          "seconds": 0.9083214000000055
+        },
+        "pretrained_seed19": {
+          "metrics": {
+            "reads": 1.625,
+            "lookups": 0.0,
+            "steps": 2.625,
+            "cost": 0.040625,
+            "ndcg": 0.3888888888888889,
+            "recall": 0.3888888888888889,
+            "false_fraction": 0.0,
+            "reward": 0.9315972222222222,
+            "feasible_ndcg": 0.0,
+            "any_hit": 0.0,
+            "episodes": 360,
+            "grounded_precision": 0.0,
+            "outputs_per_request": 0.0,
+            "abstention_rate": 1.0
+          },
+          "seconds": 0.41945869999999275
+        },
+        "shuffled_query_seed19": {
+          "metrics": {
+            "reads": 3.9694444444444446,
+            "lookups": 3.5805555555555557,
+            "steps": 8.55,
+            "cost": 0.12788055555555555,
+            "ndcg": 0.4626359537344936,
+            "recall": 0.4361111111111111,
+            "false_fraction": 0.18194444444444444,
+            "reward": 0.46961357413565374,
+            "feasible_ndcg": 0.3706770152018986,
+            "any_hit": 0.4409090909090909,
+            "episodes": 360,
+            "grounded_precision": 0.5517241379310345,
+            "outputs_per_request": 0.725,
+            "abstention_rate": 0.5638888888888889
+          },
+          "seconds": 1.465015699999995
+        },
+        "fixed_pairs_seed19": {
+          "metrics": {
+            "reads": 6.0,
+            "lookups": 3.8333333333333335,
+            "steps": 10.833333333333334,
+            "cost": 0.18066666666666664,
+            "ndcg": 0.7296054562886402,
+            "recall": 0.7166666666666667,
+            "false_fraction": 0.013888888888888888,
+            "reward": 1.5952109125772804,
+            "feasible_ndcg": 0.5802634739268658,
+            "any_hit": 0.6954545454545454,
+            "episodes": 360,
+            "grounded_precision": 0.9609375,
+            "outputs_per_request": 0.7111111111111111,
+            "abstention_rate": 0.5611111111111111
+          },
+          "seconds": 1.0737759999999952
+        },
+        "pretrained_seed37": {
+          "metrics": {
+            "reads": 1.0,
+            "lookups": 1.9166666666666667,
+            "steps": 3.9166666666666665,
+            "cost": 0.04033333333333333,
+            "ndcg": 0.3888888888888889,
+            "recall": 0.3888888888888889,
+            "false_fraction": 0.0,
+            "reward": 0.931888888888889,
+            "feasible_ndcg": 0.0,
+            "any_hit": 0.0,
+            "episodes": 360,
+            "grounded_precision": 0.0,
+            "outputs_per_request": 0.0,
+            "abstention_rate": 1.0
+          },
+          "seconds": 0.6812690000000003
+        },
+        "shuffled_query_seed37": {
+          "metrics": {
+            "reads": 5.591666666666667,
+            "lookups": 5.044444444444444,
+            "steps": 11.636111111111111,
+            "cost": 0.1801472222222222,
+            "ndcg": 0.4385314059097676,
+            "recall": 0.40555555555555556,
+            "false_fraction": 0.2263888888888889,
+            "reward": 0.22052670070842398,
+            "feasible_ndcg": 0.42214230057961954,
+            "any_hit": 0.5136363636363637,
+            "episodes": 360,
+            "grounded_precision": 0.5294117647058824,
+            "outputs_per_request": 0.85,
+            "abstention_rate": 0.475
+          },
+          "seconds": 1.988384400000001
+        },
+        "fixed_pairs_seed37": {
+          "metrics": {
+            "reads": 6.0,
+            "lookups": 3.8333333333333335,
+            "steps": 10.833333333333334,
+            "cost": 0.18066666666666664,
+            "ndcg": 0.7388797932094364,
+            "recall": 0.7180555555555556,
+            "false_fraction": 0.058333333333333334,
+            "reward": 1.4811206975299842,
+            "feasible_ndcg": 0.6681669343427142,
+            "any_hit": 0.8136363636363636,
+            "episodes": 360,
+            "grounded_precision": 0.9058441558441559,
+            "outputs_per_request": 0.8555555555555555,
+            "abstention_rate": 0.4444444444444444
+          },
+          "seconds": 0.9630217999999928
+        }
+      },
+      "aggregates": {
+        "attention": {
+          "reads": {
+            "mean": 4.002777777777777,
+            "std": 0.6617702130005662
+          },
+          "lookups": {
+            "mean": 2.803703703703704,
+            "std": 0.7487661318226198
+          },
+          "steps": {
+            "mean": 7.806481481481481,
+            "std": 1.1926806529485148
+          },
+          "cost": {
+            "mean": 0.12249907407407407,
+            "std": 0.01985883559873156
+          },
+          "ndcg": {
+            "mean": 0.6470705128535642,
+            "std": 0.07124948754112204
+          },
+          "recall": {
+            "mean": 0.6546296296296297,
+            "std": 0.07804187965076102
+          },
+          "false_fraction": {
+            "mean": 0.017592592592592594,
+            "std": 0.012525693757841372
+          },
+          "reward": {
+            "mean": 1.4461789886700913,
+            "std": 0.1996271631073453
+          },
+          "feasible_ndcg": {
+            "mean": 0.4512668998209837,
+            "std": 0.114850899261713
+          },
+          "any_hit": {
+            "mean": 0.6045454545454546,
+            "std": 0.13228756555322954
+          },
+          "episodes": {
+            "mean": 360.0,
+            "std": 0.0
+          },
+          "grounded_precision": {
+            "mean": 0.9527529761904763,
+            "std": 0.03444185096654504
+          },
+          "outputs_per_request": {
+            "mean": 0.5925925925925926,
+            "std": 0.1357800205912842
+          },
+          "abstention_rate": {
+            "mean": 0.6129629629629629,
+            "std": 0.08023563548477756
+          }
+        },
+        "pooling": {
+          "reads": {
+            "mean": 4.338888888888889,
+            "std": 1.122136272836243
+          },
+          "lookups": {
+            "mean": 3.8166666666666664,
+            "std": 1.1467984151272061
+          },
+          "steps": {
+            "mean": 9.155555555555555,
+            "std": 2.2658767686845187
+          },
+          "cost": {
+            "mean": 0.13900555555555555,
+            "std": 0.037190526202213504
+          },
+          "ndcg": {
+            "mean": 0.7246222603917932,
+            "std": 0.03924523540755124
+          },
+          "recall": {
+            "mean": 0.7101851851851851,
+            "std": 0.029928326590544375
+          },
+          "false_fraction": {
+            "mean": 0.02037037037037037,
+            "std": 0.011564811108145182
+          },
+          "reward": {
+            "mean": 1.6042204467095125,
+            "std": 0.059909832259735896
+          },
+          "feasible_ndcg": {
+            "mean": 0.5827152139744495,
+            "std": 0.07668873487154435
+          },
+          "any_hit": {
+            "mean": 0.7075757575757575,
+            "std": 0.07664630224207113
+          },
+          "episodes": {
+            "mean": 360.0,
+            "std": 0.0
+          },
+          "grounded_precision": {
+            "mean": 0.9556949337508748,
+            "std": 0.015908305558770836
+          },
+          "outputs_per_request": {
+            "mean": 0.7157407407407407,
+            "std": 0.08634972912617973
+          },
+          "abstention_rate": {
+            "mean": 0.5472222222222222,
+            "std": 0.05780181124079113
+          }
+        },
+        "mc_control": {
+          "reads": {
+            "mean": 3.013888888888889,
+            "std": 0.0
+          },
+          "lookups": {
+            "mean": 2.4555555555555557,
+            "std": 0.0
+          },
+          "steps": {
+            "mean": 6.469444444444444,
+            "std": 0.0
+          },
+          "cost": {
+            "mean": 0.09499166666666667,
+            "std": 0.0
+          },
+          "ndcg": {
+            "mean": 0.6212238211954179,
+            "std": 0.0
+          },
+          "recall": {
+            "mean": 0.6027777777777777,
+            "std": 0.0
+          },
+          "false_fraction": {
+            "mean": 0.022222222222222223,
+            "std": 0.0
+          },
+          "reward": {
+            "mean": 1.3821781979463914,
+            "std": 0.0
+          },
+          "feasible_ndcg": {
+            "mean": 0.4165480710470476,
+            "std": 0.0
+          },
+          "any_hit": {
+            "mean": 0.5636363636363636,
+            "std": 0.0
+          },
+          "episodes": {
+            "mean": 360.0,
+            "std": 0.0
+          },
+          "grounded_precision": {
+            "mean": 0.9340659340659341,
+            "std": 0.0
+          },
+          "outputs_per_request": {
+            "mean": 0.5055555555555555,
+            "std": 0.0
+          },
+          "abstention_rate": {
+            "mean": 0.6333333333333333,
+            "std": 0.0
+          }
+        },
+        "ensemble": {
+          "reads": {
+            "mean": 3.7555555555555555,
+            "std": 0.0
+          },
+          "lookups": {
+            "mean": 3.15,
+            "std": 0.0
+          },
+          "steps": {
+            "mean": 7.905555555555556,
+            "std": 0.0
+          },
+          "cost": {
+            "mean": 0.11908888888888888,
+            "std": 0.0
+          },
+          "ndcg": {
+            "mean": 0.6767004900663203,
+            "std": 0.0
+          },
+          "recall": {
+            "mean": 0.6680555555555555,
+            "std": 0.0
+          },
+          "false_fraction": {
+            "mean": 0.011111111111111112,
+            "std": 0.0
+          },
+          "reward": {
+            "mean": 1.5350065356881963,
+            "std": 0.0
+          },
+          "feasible_ndcg": {
+            "mean": 0.4891462564721604,
+            "std": 0.0
+          },
+          "any_hit": {
+            "mean": 0.5818181818181818,
+            "std": 0.0
+          },
+          "episodes": {
+            "mean": 360.0,
+            "std": 0.0
+          },
+          "grounded_precision": {
+            "mean": 0.9631336405529954,
+            "std": 0.0
+          },
+          "outputs_per_request": {
+            "mean": 0.6027777777777777,
+            "std": 0.0
+          },
+          "abstention_rate": {
+            "mean": 0.6333333333333333,
+            "std": 0.0
+          }
+        },
+        "refinement": {
+          "reads": {
+            "mean": 5.586111111111111,
+            "std": 0.0
+          },
+          "lookups": {
+            "mean": 5.0472222222222225,
+            "std": 0.0
+          },
+          "steps": {
+            "mean": 11.633333333333333,
+            "std": 0.0
+          },
+          "cost": {
+            "mean": 0.18003055555555553,
+            "std": 0.0
+          },
+          "ndcg": {
+            "mean": 0.7588411089339487,
+            "std": 0.0
+          },
+          "recall": {
+            "mean": 0.7333333333333333,
+            "std": 0.0
+          },
+          "false_fraction": {
+            "mean": 0.03333333333333333,
+            "std": 0.0
+          },
+          "reward": {
+            "mean": 1.6043183289790086,
+            "std": 0.0
+          },
+          "feasible_ndcg": {
+            "mean": 0.6599218146191889,
+            "std": 0.0
+          },
+          "any_hit": {
+            "mean": 0.7954545454545454,
+            "std": 0.0
+          },
+          "episodes": {
+            "mean": 360.0,
+            "std": 0.0
+          },
+          "grounded_precision": {
+            "mean": 0.9379310344827586,
+            "std": 0.0
+          },
+          "outputs_per_request": {
+            "mean": 0.8055555555555556,
+            "std": 0.0
+          },
+          "abstention_rate": {
+            "mean": 0.48055555555555557,
+            "std": 0.0
+          }
+        },
+        "pretrained_only": {
+          "reads": {
+            "mean": 1.2083333333333333,
+            "std": 0.3608439182435161
+          },
+          "lookups": {
+            "mean": 0.7037037037037037,
+            "std": 1.0549462178868385
+          },
+          "steps": {
+            "mean": 2.9120370370370368,
+            "std": 0.8962728608812515
+          },
+          "cost": {
+            "mean": 0.03583796296296297,
+            "std": 0.008040123308689364
+          },
+          "ndcg": {
+            "mean": 0.3888888888888889,
+            "std": 0.0
+          },
+          "recall": {
+            "mean": 0.3888888888888889,
+            "std": 0.0
+          },
+          "false_fraction": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "reward": {
+            "mean": 0.9363842592592593,
+            "std": 0.008040123308689343
+          },
+          "feasible_ndcg": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "any_hit": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "episodes": {
+            "mean": 360.0,
+            "std": 0.0
+          },
+          "grounded_precision": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "outputs_per_request": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "abstention_rate": {
+            "mean": 1.0,
+            "std": 0.0
+          }
+        },
+        "shuffled_query": {
+          "reads": {
+            "mean": 4.3240740740740735,
+            "std": 1.1327079338357642
+          },
+          "lookups": {
+            "mean": 3.815740740740741,
+            "std": 1.129624696406957
+          },
+          "steps": {
+            "mean": 9.139814814814814,
+            "std": 2.259872601930191
+          },
+          "cost": {
+            "mean": 0.13862777777777777,
+            "std": 0.03732490263190891
+          },
+          "ndcg": {
+            "mean": 0.45353680446426775,
+            "std": 0.013092751502820887
+          },
+          "recall": {
+            "mean": 0.4231481481481481,
+            "std": 0.015795113064103684
+          },
+          "false_fraction": {
+            "mean": 0.19814814814814816,
+            "std": 0.024545770632984378
+          },
+          "reward": {
+            "mean": 0.3855754607803872,
+            "std": 0.14294443427266157
+          },
+          "feasible_ndcg": {
+            "mean": 0.3724541648809228,
+            "std": 0.04882382446905915
+          },
+          "any_hit": {
+            "mean": 0.4666666666666666,
+            "std": 0.04074039290832957
+          },
+          "episodes": {
+            "mean": 360.0,
+            "std": 0.0
+          },
+          "grounded_precision": {
+            "mean": 0.5313188051524765,
+            "std": 0.019521798434921748
+          },
+          "outputs_per_request": {
+            "mean": 0.7416666666666667,
+            "std": 0.10103629710818449
+          },
+          "abstention_rate": {
+            "mean": 0.5388888888888889,
+            "std": 0.05576349972190202
+          }
+        },
+        "fixed_pairs_same_reader": {
+          "reads": {
+            "mean": 6.0,
+            "std": 0.0
+          },
+          "lookups": {
+            "mean": 3.8333333333333335,
+            "std": 0.0
+          },
+          "steps": {
+            "mean": 10.833333333333334,
+            "std": 0.0
+          },
+          "cost": {
+            "mean": 0.18066666666666664,
+            "std": 0.0
+          },
+          "ndcg": {
+            "mean": 0.7259531406281289,
+            "std": 0.015088073843355304
+          },
+          "recall": {
+            "mean": 0.712037037037037,
+            "std": 0.009247677942332522
+          },
+          "false_fraction": {
+            "mean": 0.03425925925925926,
+            "std": 0.022452510468485447
+          },
+          "reward": {
+            "mean": 1.5244803553303319,
+            "std": 0.061773933780936485
+          },
+          "feasible_ndcg": {
+            "mean": 0.6076202907248169,
+            "std": 0.05251597891617053
+          },
+          "any_hit": {
+            "mean": 0.7333333333333333,
+            "std": 0.06958159092851533
+          },
+          "episodes": {
+            "mean": 360.0,
+            "std": 0.0
+          },
+          "grounded_precision": {
+            "mean": 0.9341292388167388,
+            "std": 0.027576346649196157
+          },
+          "outputs_per_request": {
+            "mean": 0.7666666666666666,
+            "std": 0.07777777777777775
+          },
+          "abstention_rate": {
+            "mean": 0.5175925925925926,
+            "std": 0.063727654842851
+          }
+        }
+      },
+      "paired_ndcg": {
+        "pretrained_only": {
+          "mean": 0.5827152139744495,
+          "ci95": [
+            0.53800324086669,
+            0.6256815945623205
+          ]
+        },
+        "pooling": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "attention": {
+          "mean": 0.1314483141534658,
+          "ci95": [
+            0.09454756919031526,
+            0.16779346638787296
+          ]
+        },
+        "shuffled_query": {
+          "mean": 0.2102610490935267,
+          "ci95": [
+            0.13811655018029792,
+            0.28203848910827667
+          ]
+        },
+        "mc_control": {
+          "mean": 0.16616714292740198,
+          "ci95": [
+            0.12216986043845239,
+            0.21355665841498728
+          ]
+        },
+        "fixed_pairs_same_reader": {
+          "mean": -0.024905076750367378,
+          "ci95": [
+            -0.04222110702134453,
+            -0.007980437597679631
+          ]
+        }
+      },
+      "privileged_input_reference": {
+        "previous_structured_rl": {
+          "ndcg": 1.0,
+          "recall": 1.0,
+          "false_fraction": 0.0,
+          "reward": 2.357888888888889,
+          "outputs": 1.2222222222222223,
+          "reads": 4.511111111111111,
+          "lookups": 3.6666666666666665,
+          "steps": 9.177777777777777,
+          "chars": 232.62777777777777,
+          "cost": 0.14211111111111113,
+          "episodes": 360,
+          "feasible_episodes": 220,
+          "feasible_ndcg": 1.0,
+          "any_hit": 1.0
+        },
+        "previous_structured_rule": {
+          "ndcg": 1.0,
+          "recall": 1.0,
+          "false_fraction": 0.0,
+          "reward": 2.3633583333333332,
+          "outputs": 1.2222222222222223,
+          "reads": 4.752777777777778,
+          "lookups": 2.227777777777778,
+          "steps": 7.980555555555555,
+          "chars": 247.80277777777778,
+          "cost": 0.13664166666666666,
+          "episodes": 360,
+          "feasible_episodes": 220,
+          "feasible_ndcg": 1.0,
+          "any_hit": 1.0
+        }
+      }
+    }
+  },
+  "audited_trajectories": 15120,
+  "scope": "End-to-end raw-query/raw-source bounded recommendation, not free-form LLM QA"
+}

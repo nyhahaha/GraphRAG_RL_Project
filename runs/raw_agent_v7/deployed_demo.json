@@ -1,0 +1,189 @@
+{
+  "recommendation": [
+    "c82f17fe081",
+    "c82f17fe080"
+  ],
+  "read_sources": [
+    "s82f17fe0800",
+    "s82f17fe0801",
+    "s82f17fe0810",
+    "s82f17fe0811"
+  ],
+  "cost": 0.132,
+  "query": "请推荐2个候选，材料为alloy_A，温度不超过180 C，强度不低于500 MPa。请提供独立来源的原文证据。",
+  "answer": "推荐 1: c82f17fe081\n[s82f17fe0800] material: alloy_A ; context: default.\ntemperature: 160 C; context: default.\n[s82f17fe0801] strength: 650 MPa; context: default.\n推荐 2: c82f17fe080\n[s82f17fe0810] material: alloy_A ; context: default.\ntemperature: 160 C; context: default.\n[s82f17fe0811] strength: 650 MPa; context: default.",
+  "citations": {
+    "c82f17fe081": [
+      {
+        "source_id": "s82f17fe0800",
+        "group": "s82f17fe0800",
+        "text": "material: alloy_A ; context: default.\ntemperature: 160 C; context: default.\n"
+      },
+      {
+        "source_id": "s82f17fe0801",
+        "group": "s82f17fe0801",
+        "text": "strength: 650 MPa; context: default.\n"
+      }
+    ],
+    "c82f17fe080": [
+      {
+        "source_id": "s82f17fe0810",
+        "group": "s82f17fe0810",
+        "text": "material: alloy_A ; context: default.\ntemperature: 160 C; context: default.\n"
+      },
+      {
+        "source_id": "s82f17fe0811",
+        "group": "s82f17fe0811",
+        "text": "strength: 650 MPa; context: default.\n"
+      }
+    ]
+  },
+  "reads": 4,
+  "lookups": 4,
+  "steps": 9,
+  "chars": 226,
+  "trace": [
+    {
+      "action": "READ:s82f17fe0810",
+      "read_sources": [
+        "s82f17fe0810"
+      ],
+      "revealed": [
+        "s82f17fe0810"
+      ],
+      "recommendation_before": [],
+      "recommendation_after": [],
+      "reads": 1,
+      "lookups": 0,
+      "cost": 0.025
+    },
+    {
+      "action": "EXPAND:bridge:c82f17fe080",
+      "read_sources": [
+        "s82f17fe0810"
+      ],
+      "revealed": [],
+      "recommendation_before": [],
+      "recommendation_after": [],
+      "reads": 1,
+      "lookups": 1,
+      "cost": 0.008
+    },
+    {
+      "action": "EXPAND:candidate:c82f17fe080",
+      "read_sources": [
+        "s82f17fe0810"
+      ],
+      "revealed": [
+        "s82f17fe0811"
+      ],
+      "recommendation_before": [],
+      "recommendation_after": [],
+      "reads": 1,
+      "lookups": 2,
+      "cost": 0.008
+    },
+    {
+      "action": "READ:s82f17fe0811",
+      "read_sources": [
+        "s82f17fe0810",
+        "s82f17fe0811"
+      ],
+      "revealed": [
+        "s82f17fe0811"
+      ],
+      "recommendation_before": [],
+      "recommendation_after": [],
+      "reads": 2,
+      "lookups": 2,
+      "cost": 0.025
+    },
+    {
+      "action": "READ:s82f17fe0800",
+      "read_sources": [
+        "s82f17fe0800",
+        "s82f17fe0810",
+        "s82f17fe0811"
+      ],
+      "revealed": [
+        "s82f17fe0800"
+      ],
+      "recommendation_before": [],
+      "recommendation_after": [],
+      "reads": 3,
+      "lookups": 2,
+      "cost": 0.025
+    },
+    {
+      "action": "EXPAND:bridge:c82f17fe081",
+      "read_sources": [
+        "s82f17fe0800",
+        "s82f17fe0810",
+        "s82f17fe0811"
+      ],
+      "revealed": [],
+      "recommendation_before": [],
+      "recommendation_after": [],
+      "reads": 3,
+      "lookups": 3,
+      "cost": 0.008
+    },
+    {
+      "action": "EXPAND:candidate:c82f17fe081",
+      "read_sources": [
+        "s82f17fe0800",
+        "s82f17fe0810",
+        "s82f17fe0811"
+      ],
+      "revealed": [
+        "s82f17fe0801"
+      ],
+      "recommendation_before": [],
+      "recommendation_after": [],
+      "reads": 3,
+      "lookups": 4,
+      "cost": 0.008
+    },
+    {
+      "action": "READ:s82f17fe0801",
+      "read_sources": [
+        "s82f17fe0800",
+        "s82f17fe0801",
+        "s82f17fe0810",
+        "s82f17fe0811"
+      ],
+      "revealed": [
+        "s82f17fe0801"
+      ],
+      "recommendation_before": [],
+      "recommendation_after": [],
+      "reads": 4,
+      "lookups": 4,
+      "cost": 0.025
+    },
+    {
+      "action": "SUBMIT:c82f17fe081,c82f17fe080",
+      "read_sources": [
+        "s82f17fe0800",
+        "s82f17fe0801",
+        "s82f17fe0810",
+        "s82f17fe0811"
+      ],
+      "revealed": [],
+      "recommendation_before": [],
+      "recommendation_after": [
+        "c82f17fe081",
+        "c82f17fe080"
+      ],
+      "reads": 4,
+      "lookups": 4,
+      "cost": 0.0
+    }
+  ],
+  "source_callback_ids": [
+    "s82f17fe0810",
+    "s82f17fe0811",
+    "s82f17fe0800",
+    "s82f17fe0801"
+  ]
+}

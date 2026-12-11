@@ -1,0 +1,10 @@
+{
+  "max_reads": 6,
+  "max_steps": 18,
+  "max_lookups": 8,
+  "page_size": 2,
+  "read_cost": 0.025,
+  "lookup_cost": 0.008,
+  "min_reads": 1,
+  "max_entity_actions": 16
+}

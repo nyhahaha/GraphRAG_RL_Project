@@ -1,0 +1,35 @@
+{
+  "seed": 37,
+  "selected_epoch": 0,
+  "margin": 0.0,
+  "validation": {
+    "reads": 5.455555555555556,
+    "lookups": 4.988888888888889,
+    "steps": 11.444444444444445,
+    "cost": 0.17629999999999996,
+    "ndcg": 0.8364498326315225,
+    "recall": 0.8166666666666667,
+    "false_fraction": 0.0,
+    "reward": 1.9049329985963785,
+    "feasible_ndcg": 0.7323724533970368,
+    "any_hit": 0.9090909090909091,
+    "episodes": 180
+  },
+  "updates": 2876,
+  "steps_seen": 51605,
+  "parameters": 127297,
+  "pretraining_loss": [],
+  "rl_parameter_changes": {
+    "text": 0.0,
+    "graph": 0.0,
+    "q": 0.0
+  },
+  "seconds": 1336.8610459,
+  "pretrain_epochs": 16,
+  "n_step": 1,
+  "mc_weight": 0.0,
+  "warmstart": "runs\\raw_agent_v7\\refinement\\parent.pt",
+  "evidence_bottleneck": true,
+  "resume_selected": true,
+  "learning_rate": 0.0002
+}

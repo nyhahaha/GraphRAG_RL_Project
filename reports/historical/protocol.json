@@ -1,0 +1,42 @@
+{
+  "version": "FV-Graph-2",
+  "date": "2026-12-08",
+  "epochs": 20,
+  "seeds": [
+    7,
+    19,
+    37
+  ],
+  "environment": {
+    "max_reads": 6,
+    "max_steps": 18,
+    "max_lookups": 8,
+    "page_size": 2,
+    "read_cost": 0.025,
+    "lookup_cost": 0.008,
+    "min_reads": 1,
+    "max_entity_actions": 16
+  },
+  "target": "F(s,a)=expected final recommendation return minus immediate-prefix-stop utility",
+  "method": "On-policy mixture policy gradient with prefix-only stop baseline + 0.75 MC feedback-value regression; STOP value exactly 0",
+  "collection": "Model frozen during each 6-episode batch; baseline assessed after collection, not passed into policy",
+  "margins": [
+    0.0,
+    0.03,
+    0.08
+  ],
+  "selection": "Validation false_fraction, feasible NDCG, recall, cost",
+  "evaluation": "New controlled seeds after FV1 analysis; real-cache topics 12-23 are weak diagnostic tasks, not industry holdout",
+  "baselines": [
+    "dense",
+    "constraint_dense",
+    "coverage",
+    "myopic",
+    "constraint_rule",
+    "untrained_value",
+    "no_feedback",
+    "no_graph"
+  ],
+  "no_feedback": "Same seed7, epochs and code with quality utility=0 in training targets; nonnegative stop margins only",
+  "scope": "Complete executable feedback retrieval algorithm; performance, industrial semantics and novelty assessed separately"
+}

@@ -1,0 +1,22 @@
+test_annotation_targets_are_excluded_from_neural_input (test_raw_agent.RawAgentTests) ... ok
+test_deduplicated_text_matches_outputs_and_gradients (test_raw_agent.RawAgentTests) ... ok
+test_ensemble_repeats_same_member_policy_and_uses_legal_actions (test_raw_agent.RawAgentTests) ... ok
+test_feasible_candidate_without_two_read_sources_is_penalized (test_raw_agent.RawAgentTests) ... ok
+test_final_candidate_is_selected_by_agent_without_fixed_gate (test_raw_agent.RawAgentTests) ... ok
+test_future_facts_and_grades_cannot_change_initial_observation (test_raw_agent.RawAgentTests) ... ok
+test_integer_sequence_keys_match_full_row_deduplication (test_raw_agent.RawAgentTests) ... ok
+test_no_feedback_control_does_not_judge_or_annotate (test_raw_agent.RawAgentTests) ... ok
+test_original_text_callback_is_once_per_actual_read (test_raw_agent.RawAgentTests) ... ok
+test_padding_preserves_logits_and_no_nan_on_unread_documents (test_raw_agent.RawAgentTests) ... ok
+test_raw_interface_contains_no_structured_conditions_or_fact_objects (test_raw_agent.RawAgentTests) ... ok
+test_same_corpus_different_query_requires_different_answers (test_raw_agent.RawAgentTests) ... ok
+test_terminal_reward_matrix_matches_independent_actual_submission (test_raw_agent.RawAgentTests) ... ok
+test_text_graph_and_q_receive_gradients_from_rl_loss (test_raw_agent.RawAgentTests) ... ok
+test_train_annotations_and_judging_only_after_collection (test_raw_agent.RawAgentTests) ... ok
+test_vectorized_evaluation_matches_independent_trajectories (test_raw_agent.RawAgentTests) ... ok
+test_zero_initialized_semantic_branch_preserves_parent_and_can_learn (test_raw_agent.RawAgentTests) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.787s
+
+OK

@@ -1,0 +1,24 @@
+{
+  "source_id": "s82f17fe0830",
+  "text": "material: alloy_A ; context: default.\ntemperature: 160 C; context: default.\n",
+  "facts": [
+    {
+      "candidate": "c82f17fe083",
+      "key": "material",
+      "value": "alloy_A",
+      "unit": "",
+      "start": 0,
+      "end": 38,
+      "context": "default"
+    },
+    {
+      "candidate": "c82f17fe083",
+      "key": "temperature",
+      "value": 160,
+      "unit": "C",
+      "start": 38,
+      "end": 76,
+      "context": "default"
+    }
+  ]
+}

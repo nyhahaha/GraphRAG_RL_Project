@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fv-graph"
+version = "0.2.0"
+description = "Terminal-feedback value learning for source-bound graph retrieval"
+readme = "README.md"
+requires-python = ">=3.9,<3.12"
+dependencies = ["numpy==1.23.5", "torch==2.0.0", "networkx==3.2.1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

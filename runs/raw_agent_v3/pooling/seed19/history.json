@@ -1,0 +1,59 @@
+[
+  {
+    "epoch": 0,
+    "validation": {
+      "reads": 1.7777777777777777,
+      "lookups": 0.0,
+      "steps": 2.7777777777777777,
+      "cost": 0.04444444444444444,
+      "ndcg": 0.3888888888888889,
+      "recall": 0.3888888888888889,
+      "false_fraction": 0.0,
+      "reward": 0.9277777777777778,
+      "feasible_ndcg": 0.0,
+      "any_hit": 0.0,
+      "episodes": 180
+    },
+    "updates": 0,
+    "steps_seen": 0,
+    "loss": null
+  },
+  {
+    "epoch": 1,
+    "validation": {
+      "reads": 1.0,
+      "lookups": 5.5,
+      "steps": 7.5,
+      "cost": 0.069,
+      "ndcg": 0.3888888888888889,
+      "recall": 0.3888888888888889,
+      "false_fraction": 0.0,
+      "reward": 0.9032222222222221,
+      "feasible_ndcg": 0.0,
+      "any_hit": 0.0,
+      "episodes": 180
+    },
+    "updates": 280,
+    "steps_seen": 2577,
+    "loss": 0.74268062338233
+  },
+  {
+    "epoch": 2,
+    "validation": {
+      "reads": 1.0,
+      "lookups": 4.5,
+      "steps": 6.5,
+      "cost": 0.06100000000000001,
+      "ndcg": 0.3888888888888889,
+      "recall": 0.3888888888888889,
+      "false_fraction": 0.0,
+      "reward": 0.9112222222222222,
+      "feasible_ndcg": 0.0,
+      "any_hit": 0.0,
+      "episodes": 180
+    },
+    "updates": 568,
+    "steps_seen": 5254,
+    "loss": 0.6030378035373158
+  }
+]

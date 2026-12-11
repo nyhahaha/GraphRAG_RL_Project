@@ -1,0 +1,5 @@
+# Preserve release bytes so REPRODUCIBILITY.json hashes survive Git checkout.
+* -text
+*.pt -text
+*.pdf -text
+*.whl -text

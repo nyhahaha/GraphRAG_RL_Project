@@ -1,0 +1,23 @@
+{
+  "seed": 19,
+  "selected_epoch": 1,
+  "stop_margin": 0.0,
+  "updates": 640,
+  "parameter_l2": 1.0318193435668945,
+  "validation": {
+    "ndcg": 0.9206875392139159,
+    "recall": 0.875,
+    "false_fraction": 0.0,
+    "reward": 2.1052750784278316,
+    "outputs": 1.4166666666666667,
+    "reads": 6.0,
+    "lookups": 2.95,
+    "steps": 9.95,
+    "chars": 352.95,
+    "cost": 0.17359999999999995,
+    "episodes": 60,
+    "feasible_episodes": 50,
+    "feasible_ndcg": 0.9048250470566992,
+    "any_hit": 1.0
+  }
+}

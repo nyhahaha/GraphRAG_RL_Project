@@ -1,0 +1,32 @@
+{
+  "seed": 7,
+  "selected_epoch": 1,
+  "margin": 0.08,
+  "validation": {
+    "reads": 4.733333333333333,
+    "lookups": 2.811111111111111,
+    "steps": 8.544444444444444,
+    "cost": 0.14082222222222224,
+    "ndcg": 0.6640466807676595,
+    "recall": 0.6638888888888889,
+    "false_fraction": 0.0,
+    "reward": 1.5192155837575412,
+    "feasible_ndcg": 0.4502582048925338,
+    "any_hit": 0.6636363636363637,
+    "episodes": 180
+  },
+  "updates": 5756,
+  "steps_seen": 100417,
+  "parameters": 126465,
+  "pretraining_loss": [],
+  "rl_parameter_changes": {
+    "text": 0.7878491878509521,
+    "graph": 1.8191328048706055,
+    "q": 1.8651012182235718
+  },
+  "seconds": 2559.8954476,
+  "pretrain_epochs": 16,
+  "n_step": 1,
+  "mc_weight": 0.0,
+  "warmstart": "runs\\raw_agent_v3\\attention\\seed7\\agent.pt"
+}

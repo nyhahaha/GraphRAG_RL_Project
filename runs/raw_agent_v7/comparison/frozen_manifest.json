@@ -1,0 +1,540 @@
+{
+  "protocol": {
+    "train_parents": 192,
+    "train_tasks": 576,
+    "validation_parents": 60,
+    "validation_tasks": 180,
+    "seeds": [
+      7,
+      19,
+      37
+    ],
+    "epochs": 20,
+    "pretrain_epochs": 16,
+    "fresh_parent_offset": 20261211000,
+    "fresh_parent_count": 120,
+    "train_goal_strength": [
+      500,
+      300,
+      700
+    ],
+    "heldout_goal_strength": [
+      500,
+      325,
+      675
+    ],
+    "train_strict_temperature": 150,
+    "heldout_strict_temperature": 155,
+    "train_templates": [
+      0,
+      1,
+      2,
+      3,
+      6
+    ],
+    "heldout_templates": [
+      4,
+      5,
+      7
+    ],
+    "selection": "validation reward, then feasible NDCG; freeze all models before tests",
+    "raw_input": "query text + public index + actually read source text, no Fact/Condition/Ledger inputs",
+    "training_supervision": "source/candidate perception labels and immediate terminal action rewards on training only; joint RL fine tuning",
+    "warning": "limited numerical synthetic domain; additional terminal reward queries; not an LLM or real-world benchmark",
+    "n_step": 1,
+    "exploration": "epsilon over whole episodes; uniformly sampled read budget 1..6, random type-balanced navigation, random terminal submission; no deployment exploration",
+    "warmstart": "training-only 16-epoch perception and immediate terminal-reward pretraining",
+    "mc_weight": 0.0,
+    "mc_mixture_control": "runs/raw_agent_v7/mc_control/seed7",
+    "implementation": "integer-key text deduplication, numerically equivalent forward and gradients",
+    "refinement": "runs/raw_agent_v7/refinement/seed37",
+    "refinement_epochs": 10,
+    "refinement_parent_sha256": "9b54247ce61bcc60038c4c745f4e4cdba31bab3b0d17e0306bc40ad4916b925b",
+    "refinement_learning_rate": 0.0002,
+    "refinement_note": "Extra validation-only candidate; learned soft evidence branch, zero-initialized; additional training not matched-budget ablation"
+  },
+  "chosen": "pooling",
+  "seed": 19,
+  "deployment": "pooling_seed19",
+  "validation": {
+    "attention": {
+      "reward": 1.4448834563499477,
+      "feasible_ndcg": 0.4518788885287452,
+      "recall": 0.6583333333333333,
+      "false_fraction": 0.018518518518518517,
+      "cost": 0.12176481481481483
+    },
+    "pooling": {
+      "reward": 1.6208463338599106,
+      "feasible_ndcg": 0.6027091216429571,
+      "recall": 0.725925925925926,
+      "false_fraction": 0.02407407407407407,
+      "cost": 0.13616851851851852
+    }
+  },
+  "ensemble_validation": {
+    "reads": 3.7111111111111112,
+    "lookups": 3.0444444444444443,
+    "steps": 7.7555555555555555,
+    "cost": 0.11713333333333335,
+    "ndcg": 0.675394128816575,
+    "recall": 0.6638888888888889,
+    "false_fraction": 0.005555555555555556,
+    "reward": 1.5489327020775945,
+    "feasible_ndcg": 0.47791766533621355,
+    "any_hit": 0.5636363636363636,
+    "episodes": 180,
+    "grounded_precision": 0.9805825242718447,
+    "outputs_per_request": 0.5722222222222222,
+    "abstention_rate": 0.65
+  },
+  "ensemble_margin": 0.2,
+  "selection": {
+    "attention_seed7": {
+      "seed": 7,
+      "selected_epoch": 1,
+      "margin": 0.08,
+      "validation": {
+        "reads": 4.061111111111111,
+        "lookups": 2.0277777777777777,
+        "steps": 7.088888888888889,
+        "cost": 0.11775000000000002,
+        "ndcg": 0.553274379155063,
+        "recall": 0.5694444444444444,
+        "false_fraction": 0.011111111111111112,
+        "reward": 1.240187647199015,
+        "feasible_ndcg": 0.287176256799194,
+        "any_hit": 0.41818181818181815,
+        "episodes": 180,
+        "grounded_precision": 0.9583333333333334,
+        "outputs_per_request": 0.4,
+        "abstention_rate": 0.7333333333333333
+      },
+      "updates": 5756,
+      "steps_seen": 100417,
+      "parameters": 126465,
+      "pretraining_loss": [],
+      "rl_parameter_changes": {
+        "text": 0.7878491878509521,
+        "graph": 1.8191328048706055,
+        "q": 1.8651012182235718
+      },
+      "seconds": 2559.8954476,
+      "pretrain_epochs": 16,
+      "n_step": 1,
+      "mc_weight": 0.0,
+      "warmstart": "runs\\raw_agent_v3\\attention\\seed7\\agent.pt",
+      "original_validation": {
+        "reads": 4.733333333333333,
+        "lookups": 2.811111111111111,
+        "steps": 8.544444444444444,
+        "cost": 0.14082222222222224,
+        "ndcg": 0.6640466807676595,
+        "recall": 0.6638888888888889,
+        "false_fraction": 0.0,
+        "reward": 1.5192155837575412,
+        "feasible_ndcg": 0.4502582048925338,
+        "any_hit": 0.6636363636363637,
+        "episodes": 180
+      }
+    },
+    "attention_seed19": {
+      "seed": 19,
+      "selected_epoch": 20,
+      "margin": 0.08,
+      "validation": {
+        "reads": 3.2666666666666666,
+        "lookups": 2.7055555555555557,
+        "steps": 6.972222222222222,
+        "cost": 0.10331111111111113,
+        "ndcg": 0.705515331476474,
+        "recall": 0.7416666666666667,
+        "false_fraction": 0.011111111111111112,
+        "reward": 1.645219551841837,
+        "feasible_ndcg": 0.5362978151433212,
+        "any_hit": 0.7,
+        "episodes": 180,
+        "grounded_precision": 0.9849624060150376,
+        "outputs_per_request": 0.7388888888888889,
+        "abstention_rate": 0.5611111111111111
+      },
+      "updates": 5756,
+      "steps_seen": 101690,
+      "parameters": 126465,
+      "pretraining_loss": [],
+      "rl_parameter_changes": {
+        "text": 3.5650978088378906,
+        "graph": 6.195613384246826,
+        "q": 5.848615646362305
+      },
+      "seconds": 2584.6181945999997,
+      "pretrain_epochs": 16,
+      "n_step": 1,
+      "mc_weight": 0.0,
+      "warmstart": "runs\\raw_agent_v3\\attention\\seed19\\agent.pt",
+      "original_validation": {
+        "reads": 3.5833333333333335,
+        "lookups": 2.9277777777777776,
+        "steps": 7.511111111111111,
+        "cost": 0.11300555555555557,
+        "ndcg": 0.694702953456203,
+        "recall": 0.7722222222222223,
+        "false_fraction": 0.0,
+        "reward": 1.6625114624679618,
+        "feasible_ndcg": 0.5004230147465141,
+        "any_hit": 0.7727272727272727,
+        "episodes": 180
+      }
+    },
+    "attention_seed37": {
+      "seed": 37,
+      "selected_epoch": 10,
+      "margin": 0.0,
+      "validation": {
+        "reads": 4.633333333333334,
+        "lookups": 3.55,
+        "steps": 9.183333333333334,
+        "cost": 0.14423333333333332,
+        "ndcg": 0.6807660294489402,
+        "recall": 0.6638888888888889,
+        "false_fraction": 0.03333333333333333,
+        "reward": 1.4492431700089914,
+        "feasible_ndcg": 0.5321625936437202,
+        "any_hit": 0.6909090909090909,
+        "episodes": 180,
+        "grounded_precision": 0.9327731092436975,
+        "outputs_per_request": 0.6611111111111111,
+        "abstention_rate": 0.5444444444444444
+      },
+      "updates": 5756,
+      "steps_seen": 105978,
+      "parameters": 126465,
+      "pretraining_loss": [],
+      "rl_parameter_changes": {
+        "text": 1.8206734657287598,
+        "graph": 4.300268173217773,
+        "q": 3.9874818325042725
+      },
+      "seconds": 2604.6772456,
+      "pretrain_epochs": 16,
+      "n_step": 1,
+      "mc_weight": 0.0,
+      "warmstart": "runs\\raw_agent_v3\\attention\\seed37\\agent.pt",
+      "original_validation": {
+        "reads": 5.094444444444444,
+        "lookups": 3.827777777777778,
+        "steps": 9.922222222222222,
+        "cost": 0.1579833333333333,
+        "ndcg": 0.7575302433665014,
+        "recall": 0.7166666666666667,
+        "false_fraction": 0.022222222222222223,
+        "reward": 1.6487438200663365,
+        "feasible_ndcg": 0.6395949436906386,
+        "any_hit": 0.7727272727272727,
+        "episodes": 180
+      }
+    },
+    "pooling_seed7": {
+      "seed": 7,
+      "selected_epoch": 14,
+      "margin": 0.08,
+      "validation": {
+        "reads": 3.3222222222222224,
+        "lookups": 2.688888888888889,
+        "steps": 7.011111111111111,
+        "cost": 0.10456666666666668,
+        "ndcg": 0.680595248642313,
+        "recall": 0.675,
+        "false_fraction": 0.027777777777777776,
+        "reward": 1.5107904972846256,
+        "feasible_ndcg": 0.5227922250510576,
+        "any_hit": 0.6454545454545455,
+        "episodes": 180,
+        "grounded_precision": 0.9495798319327731,
+        "outputs_per_request": 0.6611111111111111,
+        "abstention_rate": 0.5777777777777777
+      },
+      "updates": 5754,
+      "steps_seen": 102281,
+      "parameters": 126465,
+      "pretraining_loss": [],
+      "rl_parameter_changes": {
+        "text": 2.241060733795166,
+        "graph": 4.197253704071045,
+        "q": 4.653897762298584
+      },
+      "seconds": 2413.3402125,
+      "pretrain_epochs": 16,
+      "n_step": 1,
+      "mc_weight": 0.0,
+      "warmstart": "runs\\raw_agent_v3\\pooling\\seed7\\agent.pt",
+      "original_validation": {
+        "reads": 3.2444444444444445,
+        "lookups": 2.4722222222222223,
+        "steps": 6.716666666666667,
+        "cost": 0.1008888888888889,
+        "ndcg": 0.7925022293787848,
+        "recall": 0.775,
+        "false_fraction": 0.0,
+        "reward": 1.8716155698686807,
+        "feasible_ndcg": 0.6604581935289204,
+        "any_hit": 0.8181818181818182,
+        "episodes": 180
+      }
+    },
+    "pooling_seed19": {
+      "seed": 19,
+      "selected_epoch": 20,
+      "margin": 0.08,
+      "validation": {
+        "reads": 3.966666666666667,
+        "lookups": 3.466666666666667,
+        "steps": 8.433333333333334,
+        "cost": 0.12689999999999999,
+        "ndcg": 0.7602465888120504,
+        "recall": 0.7555555555555555,
+        "false_fraction": 0.005555555555555556,
+        "reward": 1.754704288735212,
+        "feasible_ndcg": 0.6167671453288097,
+        "any_hit": 0.6909090909090909,
+        "episodes": 180,
+        "grounded_precision": 0.9852941176470589,
+        "outputs_per_request": 0.7555555555555555,
+        "abstention_rate": 0.5722222222222222
+      },
+      "updates": 5756,
+      "steps_seen": 98503,
+      "parameters": 126465,
+      "pretraining_loss": [],
+      "rl_parameter_changes": {
+        "text": 3.160521984100342,
+        "graph": 4.532170295715332,
+        "q": 5.769017696380615
+      },
+      "seconds": 2431.8705779,
+      "pretrain_epochs": 16,
+      "n_step": 1,
+      "mc_weight": 0.0,
+      "warmstart": "runs\\raw_agent_v3\\pooling\\seed19\\agent.pt",
+      "original_validation": {
+        "reads": 4.544444444444444,
+        "lookups": 4.261111111111111,
+        "steps": 9.805555555555555,
+        "cost": 0.1477,
+        "ndcg": 0.7875497465570447,
+        "recall": 0.7805555555555556,
+        "false_fraction": 0.005555555555555556,
+        "reward": 1.8010106042252008,
+        "feasible_ndcg": 0.6614450398206186,
+        "any_hit": 0.7818181818181819,
+        "episodes": 180
+      }
+    },
+    "pooling_seed37": {
+      "seed": 37,
+      "selected_epoch": 4,
+      "margin": 0.0,
+      "validation": {
+        "reads": 5.483333333333333,
+        "lookups": 4.9944444444444445,
+        "steps": 11.477777777777778,
+        "cost": 0.17703888888888888,
+        "ndcg": 0.7585693300021692,
+        "recall": 0.7472222222222222,
+        "false_fraction": 0.03888888888888889,
+        "reward": 1.597044215559894,
+        "feasible_ndcg": 0.6685679945490041,
+        "any_hit": 0.7909090909090909,
+        "episodes": 180,
+        "grounded_precision": 0.9225806451612903,
+        "outputs_per_request": 0.8611111111111112,
+        "abstention_rate": 0.4777777777777778
+      },
+      "updates": 5756,
+      "steps_seen": 99493,
+      "parameters": 126465,
+      "pretraining_loss": [],
+      "rl_parameter_changes": {
+        "text": 1.3789920806884766,
+        "graph": 2.7156591415405273,
+        "q": 3.038679599761963
+      },
+      "seconds": 2437.9851379,
+      "pretrain_epochs": 16,
+      "n_step": 1,
+      "mc_weight": 0.0,
+      "warmstart": "runs\\raw_agent_v3\\pooling\\seed37\\agent.pt",
+      "original_validation": {
+        "reads": 5.455555555555556,
+        "lookups": 4.988888888888889,
+        "steps": 11.444444444444445,
+        "cost": 0.17629999999999996,
+        "ndcg": 0.8364498326315225,
+        "recall": 0.8166666666666667,
+        "false_fraction": 0.0,
+        "reward": 1.9049329985963785,
+        "feasible_ndcg": 0.7323724533970368,
+        "any_hit": 0.9090909090909091,
+        "episodes": 180
+      }
+    },
+    "mc_control_seed7": {
+      "seed": 7,
+      "selected_epoch": 8,
+      "margin": 0.0,
+      "validation": {
+        "reads": 2.977777777777778,
+        "lookups": 2.4166666666666665,
+        "steps": 6.394444444444445,
+        "cost": 0.0937777777777778,
+        "ndcg": 0.6379101128953043,
+        "recall": 0.6138888888888889,
+        "false_fraction": 0.016666666666666666,
+        "reward": 1.4389868924572757,
+        "feasible_ndcg": 0.43476200291958905,
+        "any_hit": 0.5636363636363636,
+        "episodes": 180,
+        "grounded_precision": 0.9456521739130435,
+        "outputs_per_request": 0.5111111111111111,
+        "abstention_rate": 0.6388888888888888
+      },
+      "updates": 5754,
+      "steps_seen": 94660,
+      "parameters": 126465,
+      "pretraining_loss": [],
+      "rl_parameter_changes": {
+        "text": 1.6590341329574585,
+        "graph": 3.354461908340454,
+        "q": 3.900174856185913
+      },
+      "seconds": 2367.9155952,
+      "pretrain_epochs": 16,
+      "n_step": 1,
+      "mc_weight": 0.1,
+      "warmstart": "runs\\raw_agent_v3\\pooling\\seed7\\agent.pt",
+      "original_validation": {
+        "reads": 3.216666666666667,
+        "lookups": 2.0,
+        "steps": 6.216666666666667,
+        "cost": 0.09641666666666666,
+        "ndcg": 0.7599829921805366,
+        "recall": 0.7416666666666667,
+        "false_fraction": 0.0,
+        "reward": 1.79438265102774,
+        "feasible_ndcg": 0.6072448962954236,
+        "any_hit": 0.8181818181818182,
+        "episodes": 180
+      }
+    },
+    "semantic_refinement": {
+      "seed": 37,
+      "selected_epoch": 0,
+      "margin": 0.0,
+      "validation": {
+        "reads": 5.483333333333333,
+        "lookups": 4.9944444444444445,
+        "steps": 11.477777777777778,
+        "cost": 0.17703888888888888,
+        "ndcg": 0.7585693300021692,
+        "recall": 0.7472222222222222,
+        "false_fraction": 0.03888888888888889,
+        "reward": 1.597044215559894,
+        "feasible_ndcg": 0.6685679945490041,
+        "any_hit": 0.7909090909090909,
+        "episodes": 180,
+        "grounded_precision": 0.9225806451612903,
+        "outputs_per_request": 0.8611111111111112,
+        "abstention_rate": 0.4777777777777778
+      },
+      "updates": 2876,
+      "steps_seen": 51605,
+      "parameters": 127297,
+      "pretraining_loss": [],
+      "rl_parameter_changes": {
+        "text": 0.0,
+        "graph": 0.0,
+        "q": 0.0
+      },
+      "seconds": 1336.8610459,
+      "pretrain_epochs": 16,
+      "n_step": 1,
+      "mc_weight": 0.0,
+      "warmstart": "runs\\raw_agent_v7\\refinement\\parent.pt",
+      "evidence_bottleneck": true,
+      "resume_selected": true,
+      "learning_rate": 0.0002,
+      "original_validation": {
+        "reads": 5.455555555555556,
+        "lookups": 4.988888888888889,
+        "steps": 11.444444444444445,
+        "cost": 0.17629999999999996,
+        "ndcg": 0.8364498326315225,
+        "recall": 0.8166666666666667,
+        "false_fraction": 0.0,
+        "reward": 1.9049329985963785,
+        "feasible_ndcg": 0.7323724533970368,
+        "any_hit": 0.9090909090909091,
+        "episodes": 180
+      }
+    }
+  },
+  "models": {
+    "attention_seed7": {
+      "path": "runs/raw_agent_v7/attention/seed7/agent.pt",
+      "sha256": "53d84b080d45b8e1680a8a34fb440c25911e33ab258c30dbd002cb236dd73a23"
+    },
+    "attention_seed19": {
+      "path": "runs/raw_agent_v7/attention/seed19/agent.pt",
+      "sha256": "37f722dbd14d43bb4b9502ecd854cc10b8fd7ec701f65caecab5685aac7a940f"
+    },
+    "attention_seed37": {
+      "path": "runs/raw_agent_v7/attention/seed37/agent.pt",
+      "sha256": "f6123b0b6ffdde5e137c9c33947594eab415d4402b11963cd49c3e8bf315fbd5"
+    },
+    "pooling_seed7": {
+      "path": "runs/raw_agent_v7/pooling/seed7/agent.pt",
+      "sha256": "94e6a48114a247aeaf6d4dead3b6091ff7ac921eb05060b5e8aee226900185bb"
+    },
+    "pooling_seed19": {
+      "path": "runs/raw_agent_v7/pooling/seed19/agent.pt",
+      "sha256": "bb957b62b1e20fb1968fa7dd5378648079dac83cffddbe5772506cf89651d6b6"
+    },
+    "pooling_seed37": {
+      "path": "runs/raw_agent_v7/pooling/seed37/agent.pt",
+      "sha256": "630540334988fd3df49857e5fc15aacff2cb228786c546bdd49f6b4a5706cb73"
+    },
+    "mc_control_seed7": {
+      "path": "runs/raw_agent_v7/mc_control/seed7/agent.pt",
+      "sha256": "c17bde6b6975c88ad8cf46f67d46b1062720b296e3c5c2c0795c6305fe35ba03"
+    },
+    "semantic_refinement": {
+      "path": "runs/raw_agent_v7/refinement/seed37/agent.pt",
+      "sha256": "26c9ca80a4c312fda774d1aa4fd1310761008f44b992b15e055a33d46f0431d3"
+    }
+  },
+  "sources": {
+    "src/fvgraph/advantage.py": "6e11a764b2a42d2cbfcfe15ef8134661aa3b6750cbab4d95bbaa80d5b5c154bf",
+    "src/fvgraph/agent_data.py": "2417945343a6668e78a22c71e75a4e77b89d6d9efe55d970eb4d0412ffbaf698",
+    "src/fvgraph/agent_env.py": "6164a418e64673e36c017ac086fab632515f453ea0fa7e811604b23c84236381",
+    "src/fvgraph/agent_eval.py": "5c180db36ce14116065821032caca527c453cae3d0423d7caea8db90799c88a7",
+    "src/fvgraph/agent_model.py": "c04a53c76005d47ed2c11317315a61388f6056cb49d981608e55c7338354dca4",
+    "src/fvgraph/agent_runtime.py": "680a305ac311d406126ab792311fcc09dc20fff899c9649c4b971102e0f0e594",
+    "src/fvgraph/agent_train.py": "796ead1dba87f2cf4ef718cd42a7f942406811fefa0d9b473a5cfd546e8fd4e3",
+    "src/fvgraph/controller.py": "d6983370ae610975911b39a4fa9f734440b22c2c4f52f2ec83496cf21aa982ee",
+    "src/fvgraph/dataset.py": "d26da307adf3b499268f458ec20fd6be327c3994116e451350301a17032bea1a",
+    "src/fvgraph/environment.py": "73285eb51cd5caf3f9eebcfdba04e54f31cd8b4b4ed6807598c63cbfd75b32c3",
+    "src/fvgraph/evidence.py": "d1cbc481e8af8ac96195b5638e15496e7426a4b0dc186404cfbf26b1295a29f7",
+    "src/fvgraph/experiment.py": "d7b6a8e7388a3ef77f0fd981e601786d97833442e52200265e502693095bccad",
+    "src/fvgraph/infer.py": "446b5c4bd5d3779597b57db4ae5392aa411fb45850fd697546dc72bc66e93922",
+    "src/fvgraph/integration.py": "a01b9aabaf8fa12bf287ab7d754cc7a1ea704129cf30018103fc0c8e0451bcf1",
+    "src/fvgraph/iterate.py": "ce6500c03f1aa1b5d123532da4b7fbb0e39b94026e8d8086648c2658ce388aeb",
+    "src/fvgraph/learning.py": "d27f4d4a34b40b48dd60759265f5591322d57fff46de20a782112c8440fdec89",
+    "src/fvgraph/planning.py": "247df148bd973ad48c312be6d1fe87249c29f00d5d3228bb6a6da4c9f28a7c7e",
+    "src/fvgraph/ppo.py": "1c041631e5b5421647a99c926d0e67d8d6cc5b4ae15930cc33e25009719e47ab",
+    "src/fvgraph/qlearning.py": "7889888e62f248362c32323e7a23e48e8c5c94691c316fa6e1726912a6b0d43f",
+    "src/fvgraph/raw_infer.py": "045c9ebdc827f6b5e723f0429f65fd6ca7c7c53624a5e76fa752881ee5a9d342",
+    "src/fvgraph/rollout_value.py": "3070b9feff98daf8ee356126e31a67dd63067ea2ac3ffd88d90a9b20cb0a53f9",
+    "src/fvgraph/verify.py": "edc31bd50468e076847008c548e1ec18164fd8d05dcc9ed286f7cda4d645b255",
+    "src/fvgraph/__init__.py": "3bb689a390ec2fa3e218a63d486be52b4beb5ee7b125f789a72df7a3d2bf7a20"
+  }
+}

@@ -1,0 +1,97 @@
+[
+  {
+    "epoch": 0,
+    "validation": {
+      "reads": 1.0,
+      "lookups": 1.2222222222222223,
+      "steps": 3.2222222222222223,
+      "cost": 0.03477777777777779,
+      "ndcg": 0.3888888888888889,
+      "recall": 0.3888888888888889,
+      "false_fraction": 0.0,
+      "reward": 0.9374444444444442,
+      "feasible_ndcg": 0.0,
+      "any_hit": 0.0,
+      "episodes": 180
+    },
+    "updates": 0,
+    "steps_seen": 0,
+    "loss": null
+  },
+  {
+    "epoch": 1,
+    "validation": {
+      "reads": 1.2222222222222223,
+      "lookups": 3.5555555555555554,
+      "steps": 5.777777777777778,
+      "cost": 0.059000000000000004,
+      "ndcg": 0.39764813449982406,
+      "recall": 0.40555555555555556,
+      "false_fraction": 0.0,
+      "reward": 0.9390740467774259,
+      "feasible_ndcg": 0.014333310999712013,
+      "any_hit": 0.05454545454545454,
+      "episodes": 180
+    },
+    "updates": 280,
+    "steps_seen": 2704,
+    "loss": 0.739918963611126
+  },
+  {
+    "epoch": 2,
+    "validation": {
+      "reads": 1.0,
+      "lookups": 5.5,
+      "steps": 7.5,
+      "cost": 0.069,
+      "ndcg": 0.3888888888888889,
+      "recall": 0.3888888888888889,
+      "false_fraction": 0.0,
+      "reward": 0.9032222222222223,
+      "feasible_ndcg": 0.0,
+      "any_hit": 0.0,
+      "episodes": 180
+    },
+    "updates": 568,
+    "steps_seen": 5395,
+    "loss": 0.6232851219053069
+  },
+  {
+    "epoch": 3,
+    "validation": {
+      "reads": 1.0,
+      "lookups": 4.666666666666667,
+      "steps": 6.666666666666667,
+      "cost": 0.062333333333333345,
+      "ndcg": 0.3888888888888889,
+      "recall": 0.3888888888888889,
+      "false_fraction": 0.0,
+      "reward": 0.9098888888888887,
+      "feasible_ndcg": 0.0,
+      "any_hit": 0.0,
+      "episodes": 180
+    },
+    "updates": 856,
+    "steps_seen": 8130,
+    "loss": 0.5834494915066494
+  },
+  {
+    "epoch": 4,
+    "validation": {
+      "reads": 1.2777777777777777,
+      "lookups": 3.888888888888889,
+      "steps": 6.166666666666667,
+      "cost": 0.06305555555555556,
+      "ndcg": 0.40555555555555556,
+      "recall": 0.40555555555555556,
+      "false_fraction": 0.0,
+      "reward": 0.9508333333333332,
+      "feasible_ndcg": 0.02727272727272727,
+      "any_hit": 0.02727272727272727,
+      "episodes": 180
+    },
+    "updates": 1144,
+    "steps_seen": 10766,
+    "loss": 0.5129293503964113
+  }
+]

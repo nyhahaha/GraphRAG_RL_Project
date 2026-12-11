@@ -1,0 +1,276 @@
+{
+  "request": {
+    "id": "syn-82f17fe08",
+    "query": "alloy_A temperature<=180C strength>=500MPa",
+    "candidates": {
+      "c82f17fe081": 1.0,
+      "c82f17fe080": 0.9,
+      "c82f17fe082": 0.8,
+      "c82f17fe083": 0.7
+    },
+    "conditions": [
+      {
+        "key": "material",
+        "kind": "category",
+        "target": "alloy_A",
+        "op": "eq",
+        "unit": "",
+        "context": "default",
+        "hard": true
+      },
+      {
+        "key": "temperature",
+        "kind": "number",
+        "target": 180,
+        "op": "le",
+        "unit": "C",
+        "context": "default",
+        "hard": true
+      },
+      {
+        "key": "strength",
+        "kind": "number",
+        "target": 500,
+        "op": "ge",
+        "unit": "MPa",
+        "context": "default",
+        "hard": true
+      }
+    ],
+    "seeds": [
+      "topic:82f17fe08"
+    ],
+    "query_keys": [
+      "topic",
+      "strength",
+      "temperature",
+      "material"
+    ],
+    "k": 2,
+    "min_groups": 2
+  },
+  "sources": {
+    "s82f17fe0800": {
+      "id": "s82f17fe0800",
+      "title": "c82f17fe081 overview",
+      "candidates": [
+        "c82f17fe081"
+      ],
+      "group": "s82f17fe0800",
+      "hints": [
+        "material",
+        "temperature"
+      ],
+      "relevance": 0.95
+    },
+    "s82f17fe0801": {
+      "id": "s82f17fe0801",
+      "title": "c82f17fe081 measured strength",
+      "candidates": [
+        "c82f17fe081"
+      ],
+      "group": "s82f17fe0801",
+      "hints": [
+        "strength"
+      ],
+      "relevance": 0.4
+    },
+    "s82f17fe0810": {
+      "id": "s82f17fe0810",
+      "title": "c82f17fe080 overview",
+      "candidates": [
+        "c82f17fe080"
+      ],
+      "group": "s82f17fe0810",
+      "hints": [
+        "material",
+        "temperature"
+      ],
+      "relevance": 0.8999999999999999
+    },
+    "s82f17fe0811": {
+      "id": "s82f17fe0811",
+      "title": "c82f17fe080 measured strength",
+      "candidates": [
+        "c82f17fe080"
+      ],
+      "group": "s82f17fe0811",
+      "hints": [
+        "strength"
+      ],
+      "relevance": 0.37
+    },
+    "s82f17fe0820": {
+      "id": "s82f17fe0820",
+      "title": "c82f17fe082 overview",
+      "candidates": [
+        "c82f17fe082"
+      ],
+      "group": "s82f17fe0820",
+      "hints": [
+        "material",
+        "temperature"
+      ],
+      "relevance": 0.85
+    },
+    "s82f17fe0821": {
+      "id": "s82f17fe0821",
+      "title": "c82f17fe082 measured strength",
+      "candidates": [
+        "c82f17fe082"
+      ],
+      "group": "s82f17fe0821",
+      "hints": [
+        "strength"
+      ],
+      "relevance": 0.34
+    },
+    "s82f17fe0830": {
+      "id": "s82f17fe0830",
+      "title": "c82f17fe083 overview",
+      "candidates": [
+        "c82f17fe083"
+      ],
+      "group": "s82f17fe0830",
+      "hints": [
+        "material",
+        "temperature"
+      ],
+      "relevance": 0.7999999999999999
+    },
+    "s82f17fe0831": {
+      "id": "s82f17fe0831",
+      "title": "c82f17fe083 measured strength",
+      "candidates": [
+        "c82f17fe083"
+      ],
+      "group": "s82f17fe0831",
+      "hints": [
+        "strength"
+      ],
+      "relevance": 0.31000000000000005
+    }
+  },
+  "postings": {
+    "bridge:c82f17fe081": [],
+    "candidate:c82f17fe081": [
+      "s82f17fe0800",
+      "s82f17fe0801"
+    ],
+    "bridge:c82f17fe080": [],
+    "candidate:c82f17fe080": [
+      "s82f17fe0810",
+      "s82f17fe0811"
+    ],
+    "bridge:c82f17fe082": [],
+    "candidate:c82f17fe082": [
+      "s82f17fe0820",
+      "s82f17fe0821"
+    ],
+    "bridge:c82f17fe083": [],
+    "candidate:c82f17fe083": [
+      "s82f17fe0830",
+      "s82f17fe0831"
+    ],
+    "topic:82f17fe08": [
+      "s82f17fe0800",
+      "s82f17fe0810",
+      "s82f17fe0820",
+      "s82f17fe0830"
+    ]
+  },
+  "neighbors": {
+    "bridge:c82f17fe081": [
+      "candidate:c82f17fe081"
+    ],
+    "candidate:c82f17fe081": [],
+    "bridge:c82f17fe080": [
+      "candidate:c82f17fe080"
+    ],
+    "candidate:c82f17fe080": [],
+    "bridge:c82f17fe082": [
+      "candidate:c82f17fe082"
+    ],
+    "candidate:c82f17fe082": [],
+    "bridge:c82f17fe083": [
+      "candidate:c82f17fe083"
+    ],
+    "candidate:c82f17fe083": [],
+    "topic:82f17fe08": [
+      "bridge:c82f17fe081",
+      "bridge:c82f17fe080",
+      "bridge:c82f17fe082",
+      "bridge:c82f17fe083"
+    ]
+  },
+  "retrieval": {
+    "topic": [
+      "s82f17fe0800",
+      "s82f17fe0810",
+      "s82f17fe0820",
+      "s82f17fe0830",
+      "s82f17fe0801",
+      "s82f17fe0811",
+      "s82f17fe0821",
+      "s82f17fe0831"
+    ],
+    "strength": [
+      "s82f17fe0801",
+      "s82f17fe0811",
+      "s82f17fe0821",
+      "s82f17fe0831",
+      "s82f17fe0800",
+      "s82f17fe0810",
+      "s82f17fe0820",
+      "s82f17fe0830"
+    ],
+    "temperature": [
+      "s82f17fe0800",
+      "s82f17fe0810",
+      "s82f17fe0820",
+      "s82f17fe0830",
+      "s82f17fe0801",
+      "s82f17fe0811",
+      "s82f17fe0821",
+      "s82f17fe0831"
+    ],
+    "material": [
+      "s82f17fe0800",
+      "s82f17fe0810",
+      "s82f17fe0820",
+      "s82f17fe0830",
+      "s82f17fe0801",
+      "s82f17fe0811",
+      "s82f17fe0821",
+      "s82f17fe0831"
+    ]
+  },
+  "source_entities": {
+    "s82f17fe0800": [
+      "bridge:c82f17fe081"
+    ],
+    "s82f17fe0801": [
+      "bridge:c82f17fe081"
+    ],
+    "s82f17fe0810": [
+      "bridge:c82f17fe080"
+    ],
+    "s82f17fe0811": [
+      "bridge:c82f17fe080"
+    ],
+    "s82f17fe0820": [
+      "bridge:c82f17fe082"
+    ],
+    "s82f17fe0821": [
+      "bridge:c82f17fe082"
+    ],
+    "s82f17fe0830": [
+      "bridge:c82f17fe083"
+    ],
+    "s82f17fe0831": [
+      "bridge:c82f17fe083"
+    ]
+  },
+  "split": "train",
+  "family": "bridge"
+}

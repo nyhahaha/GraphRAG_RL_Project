@@ -1,0 +1,66 @@
+test_candidate_cannot_borrow_another_candidate_evidence (test_fvgraph.BoundEvidenceTests) ... ok
+test_conflict_survives_later_support (test_fvgraph.BoundEvidenceTests) ... ok
+test_duplicate_groups_cannot_complete_two_source_requirement (test_fvgraph.BoundEvidenceTests) ... ok
+test_kelvin_and_celsius_compare_in_same_dimension (test_fvgraph.BoundEvidenceTests) ... ok
+test_new_conflict_withdraws_previously_supported_candidate (test_fvgraph.BoundEvidenceTests) ... ok
+test_wrong_dimension_and_unquoted_number_fail (test_fvgraph.BoundEvidenceTests) ... ok
+test_wrong_scope_is_unknown (test_fvgraph.BoundEvidenceTests) ... ok
+test_all_retrieval_tools_obey_allowlist (test_fvgraph.FeedbackEnvironmentTests) ... ok
+test_bridge_action_can_have_delayed_value_without_a_read (test_fvgraph.FeedbackEnvironmentTests) ... ok
+test_budget_exhaustion_terminates_with_actual_read_counts (test_fvgraph.FeedbackEnvironmentTests) ... ok
+test_cross_source_certificate_requires_actual_two_reads (test_fvgraph.FeedbackEnvironmentTests) ... ok
+test_private_terminal_grades_never_change_initial_features (test_fvgraph.FeedbackEnvironmentTests) ... ok
+test_terminal_judge_only_called_after_stop (test_fvgraph.FeedbackEnvironmentTests) ... ok
+test_inference_stop_value_is_zero_not_second_learned_prediction (test_fvgraph.StopRelativeFeedbackTests) ... ok
+test_no_feedback_contains_no_hidden_positive_quality_target (test_fvgraph.StopRelativeFeedbackTests) ... ok
+test_prefix_feedback_is_only_scored_after_actual_termination (test_fvgraph.StopRelativeFeedbackTests) ... ok
+test_budget_and_bridge_rollout (test_planning.PlanningTests) ... ok
+test_does_not_stop_with_unresolved_better_candidate (test_planning.PlanningTests) ... ok
+test_duplicate_catalog_groups_cannot_meet_requirement (test_planning.PlanningTests) ... ok
+test_fit_rejects_validation_and_test (test_planning.PlanningTests) ... ok
+test_hard_conflict_is_pruned_but_soft_conflict_is_not (test_planning.PlanningTests) ... ok
+test_inference_ignores_future_packets_and_grades (test_planning.PlanningTests) ... ok
+test_missing_hints_do_not_prove_impossibility (test_planning.PlanningTests) ... ok
+test_priors_roundtrip_and_no_grades_needed (test_planning.PlanningTests) ... ok
+test_critic_loss_does_not_update_actor (test_ppo.PPOTests) ... ok
+test_feedback_only_after_termination_and_reward_telescopes (test_ppo.PPOTests) ... ok
+test_gae_lambda_one_equals_monte_carlo_minus_baseline (test_ppo.PPOTests) ... ok
+test_inference_never_calls_rules_and_stop_is_network_selected (test_ppo.PPOTests) ... ok
+test_masking_and_batch_padding_do_not_change_action_distribution (test_ppo.PPOTests) ... ok
+test_no_feedback_calls_no_judge_and_has_cost_only_reward (test_ppo.PPOTests) ... ok
+PPO rich=True feedback=True seed=7 epoch=0 ndcg=0.0000 reads=2.000 updates=0
+PPO rich=True feedback=True seed=7 epoch=1 ndcg=0.0000 reads=6.000 updates=4
+test_real_training_updates_weights_and_checkpoint_roundtrips (test_ppo.PPOTests) ... C:\Users\nyha\Documents\Codex\2026-12-11\jie\work\GraphRAG_RL_Project-main\.venv\lib\site-packages\torch\_utils.py:776: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+ok
+test_schema_has_no_future_packet_or_grade_dependency (test_ppo.PPOTests) ... ok
+test_branch_targets_execute_all_actions_without_expert_policy (test_qlearning.DoubleQTests) ... ok
+test_evaluator_never_enters_collection_and_no_feedback_has_no_judge (test_qlearning.DoubleQTests) ... ok
+test_multistep_targets_equal_executed_return_at_terminal (test_qlearning.DoubleQTests) ... ok
+test_single_step_replay_has_legal_next_action_features (test_qlearning.DoubleQTests) ... ok
+test_stop_is_exact_zero_with_zero_parameter_gradient (test_qlearning.DoubleQTests) ... ok
+DoubleQ rich=True feedback=True seed=7 epoch=0 ndcg=1.0000 reads=6.000 updates=0
+DoubleQ rich=True feedback=True seed=7 epoch=1 ndcg=1.0000 reads=6.000 updates=0
+test_train_split_guard_and_restored_checkpoint (test_qlearning.DoubleQTests) ... ok
+test_annotation_targets_are_excluded_from_neural_input (test_raw_agent.RawAgentTests) ... ok
+test_deduplicated_text_matches_outputs_and_gradients (test_raw_agent.RawAgentTests) ... ok
+test_ensemble_repeats_same_member_policy_and_uses_legal_actions (test_raw_agent.RawAgentTests) ... ok
+test_feasible_candidate_without_two_read_sources_is_penalized (test_raw_agent.RawAgentTests) ... ok
+test_final_candidate_is_selected_by_agent_without_fixed_gate (test_raw_agent.RawAgentTests) ... ok
+test_future_facts_and_grades_cannot_change_initial_observation (test_raw_agent.RawAgentTests) ... ok
+test_integer_sequence_keys_match_full_row_deduplication (test_raw_agent.RawAgentTests) ... ok
+test_no_feedback_control_does_not_judge_or_annotate (test_raw_agent.RawAgentTests) ... ok
+test_original_text_callback_is_once_per_actual_read (test_raw_agent.RawAgentTests) ... ok
+test_padding_preserves_logits_and_no_nan_on_unread_documents (test_raw_agent.RawAgentTests) ... ok
+test_raw_interface_contains_no_structured_conditions_or_fact_objects (test_raw_agent.RawAgentTests) ... ok
+test_same_corpus_different_query_requires_different_answers (test_raw_agent.RawAgentTests) ... ok
+test_terminal_reward_matrix_matches_independent_actual_submission (test_raw_agent.RawAgentTests) ... ok
+test_text_graph_and_q_receive_gradients_from_rl_loss (test_raw_agent.RawAgentTests) ... ok
+test_train_annotations_and_judging_only_after_collection (test_raw_agent.RawAgentTests) ... ok
+test_vectorized_evaluation_matches_independent_trajectories (test_raw_agent.RawAgentTests) ... ok
+test_zero_initialized_semantic_branch_preserves_parent_and_can_learn (test_raw_agent.RawAgentTests) ... ok
+
+----------------------------------------------------------------------
+Ran 55 tests in 0.619s
+
+OK

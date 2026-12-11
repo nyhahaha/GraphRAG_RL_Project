@@ -1,0 +1,23 @@
+C:\Users\nyha\Documents\Codex\2026-12-11\jie\work\GraphRAG_RL_Project-main\.venv\lib\site-packages\torch\_utils.py:776: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+RawAgent False 7 0 ndcg 0.0 false 0.0 reads 1.0
+RawAgent False 7 1 ndcg 0.3399 false 0.0 reads 4.039
+RawAgent False 7 2 ndcg 0.5682 false 0.0 reads 4.617
+RawAgent False 7 3 ndcg 0.3496 false 0.0 reads 4.861
+RawAgent False 7 4 ndcg 0.1919 false 0.0 reads 5.156
+RawAgent False 7 5 ndcg 0.3111 false 0.0 reads 3.828
+RawAgent False 7 6 ndcg 0.4492 false 0.0 reads 4.456
+RawAgent False 7 7 ndcg 0.3924 false 0.0 reads 3.856
+RawAgent False 7 8 ndcg 0.5276 false 0.0 reads 3.706
+RawAgent False 7 9 ndcg 0.4912 false 0.0 reads 2.911
+RawAgent False 7 10 ndcg 0.5242 false 0.0 reads 5.061
+RawAgent False 7 11 ndcg 0.4776 false 0.0 reads 4.906
+RawAgent False 7 12 ndcg 0.3411 false 0.0 reads 3.872
+RawAgent False 7 13 ndcg 0.4044 false 0.0 reads 4.444
+RawAgent False 7 14 ndcg 0.6605 false 0.0 reads 3.3
+RawAgent False 7 15 ndcg 0.4887 false 0.0 reads 4.05
+RawAgent False 7 16 ndcg 0.5106 false 0.0 reads 4.089
+RawAgent False 7 17 ndcg 0.4375 false 0.0 reads 5.361
+RawAgent False 7 18 ndcg 0.4413 false 0.0 reads 4.483
+RawAgent False 7 19 ndcg 0.4698 false 0.0 reads 4.517
+RawAgent False 7 20 ndcg 0.5384 false 0.0 reads 4.35

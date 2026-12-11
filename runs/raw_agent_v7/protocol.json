@@ -1,0 +1,54 @@
+{
+  "train_parents": 192,
+  "train_tasks": 576,
+  "validation_parents": 60,
+  "validation_tasks": 180,
+  "seeds": [
+    7,
+    19,
+    37
+  ],
+  "epochs": 20,
+  "pretrain_epochs": 16,
+  "fresh_parent_offset": 20261211000,
+  "fresh_parent_count": 120,
+  "train_goal_strength": [
+    500,
+    300,
+    700
+  ],
+  "heldout_goal_strength": [
+    500,
+    325,
+    675
+  ],
+  "train_strict_temperature": 150,
+  "heldout_strict_temperature": 155,
+  "train_templates": [
+    0,
+    1,
+    2,
+    3,
+    6
+  ],
+  "heldout_templates": [
+    4,
+    5,
+    7
+  ],
+  "selection": "validation reward, then feasible NDCG; freeze all models before tests",
+  "raw_input": "query text + public index + actually read source text, no Fact/Condition/Ledger inputs",
+  "training_supervision": "source/candidate perception labels and immediate terminal action rewards on training only; joint RL fine tuning",
+  "warning": "limited numerical synthetic domain; additional terminal reward queries; not an LLM or real-world benchmark",
+  "n_step": 1,
+  "exploration": "epsilon over whole episodes; uniformly sampled read budget 1..6, random type-balanced navigation, random terminal submission; no deployment exploration",
+  "warmstart": "training-only 16-epoch perception and immediate terminal-reward pretraining",
+  "mc_weight": 0.0,
+  "mc_mixture_control": "runs/raw_agent_v7/mc_control/seed7",
+  "implementation": "integer-key text deduplication, numerically equivalent forward and gradients",
+  "refinement": "runs/raw_agent_v7/refinement/seed37",
+  "refinement_epochs": 10,
+  "refinement_parent_sha256": "9b54247ce61bcc60038c4c745f4e4cdba31bab3b0d17e0306bc40ad4916b925b",
+  "refinement_learning_rate": 0.0002,
+  "refinement_note": "Extra validation-only candidate; learned soft evidence branch, zero-initialized; additional training not matched-budget ablation"
+}
